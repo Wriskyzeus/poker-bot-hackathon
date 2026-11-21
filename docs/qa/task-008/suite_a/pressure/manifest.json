@@ -1,0 +1,127 @@
+{
+  "assumptions": [
+    "Seeds are the unit of analysis: the two matches of one seed share the same cards, so they are NOT independent. Every interval resamples whole seeds (pairs) with replacement and treats different seeds as independent and identically distributed.",
+    "Match win-rate intervals (overall and per seat) are percentile cluster-bootstrap intervals over pairs (2000 resamples, fixed RNG seed). No claim is made that they are conservative or anti-conservative; they are only as good as the i.i.d.-seeds assumption.",
+    "Pair-score intervals are percentile bootstrap over pairs with the same settings. With fewer than 20 pairs, or when every pair has the same outcome, the interval is degenerate or unreliable and is flagged.",
+    "Only matches with status 'ok' are scored. A nonzero play.py exit code (status 'error:exit_code=N'), an inconsistent log or a missing match_end makes the match, and therefore its pair, excluded and visible.",
+    "Team pair score = (wins + 0.5 x draws) / pairs is OUR comparison convention. The organiser's documented rule only defines a win/draw/loss per pairing; how draws are weighted in the final ranking is not stated in the source, so this number is not the organiser's ranking score."
+  ],
+  "blinds": "standard",
+  "bot_a": {
+    "bot_py_sha256": "e887f6a38ef936300a0c2a556863d5da61b6fc6e1dcc4b23a036ff1ec5801040",
+    "path": "/tmp/v34/uo_monte_v34"
+  },
+  "bot_b": {
+    "bot_py_sha256": "efe5ddca76754794a75bab795bb4c1a3287d45e5b2022ca1c58a4c0dda89e4a7",
+    "path": "benchmarks/opponents/pressure"
+  },
+  "core_hashes_seen": [
+    "2687febda342c653"
+  ],
+  "deterministic_digest_sha256": "e576ebc7e86a36e33651675a1c6934e6f638124df2ea517861e1262e6a2dde5d",
+  "docker": false,
+  "generated_at_utc": "2026-11-21T21:03:24Z",
+  "git_branch": "alwaleed/exploit-and-testing",
+  "git_head": "c524e2c12941e9ad407e00dbae700b0e7832effc",
+  "git_status_short": [
+    "M benchmarks/opponents/_adversary_src.py",
+    " M benchmarks/opponents/adaptive/bot.py",
+    " M benchmarks/opponents/bluffer_high/bot.py",
+    " M benchmarks/opponents/bluffer_low/bot.py",
+    " M benchmarks/opponents/bluffer_mid/bot.py",
+    " M benchmarks/opponents/pressure/bot.py",
+    " M benchmarks/opponents/rangebot/bot.py",
+    " M tests/test_adversary_opponents.py",
+    " M tests/test_rangebot.py",
+    "?? benchmarks/compare_candidates.py",
+    "?? benchmarks/run_suite.sh",
+    "?? tests/fixtures/"
+  ],
+  "invocation": [
+    "benchmarks/paired_eval.py",
+    "/tmp/v34/uo_monte_v34",
+    "benchmarks/opponents/pressure",
+    "--seeds",
+    "801-802",
+    "--blinds",
+    "standard",
+    "--stack",
+    "10000",
+    "--jobs",
+    "2",
+    "--keep-logs",
+    "--out-dir",
+    "/tmp/t008/suite_a/pressure"
+  ],
+  "platform": "Linux-6.18.44-fc-v726-x86_64-with-glibc2.39",
+  "python": "3.10.20",
+  "seeds": [
+    801,
+    802
+  ],
+  "starting_stack": 10000,
+  "summary": {
+    "A_in_first_seat": {
+      "ci95": [
+        0.0,
+        1.0
+      ],
+      "ci_method": "cluster bootstrap over seeds",
+      "n": 2,
+      "rate": 0.5,
+      "seeds": 2,
+      "wins": 1
+    },
+    "A_in_second_seat": {
+      "ci95": [
+        1.0,
+        1.0
+      ],
+      "ci_method": "cluster bootstrap over seeds",
+      "n": 2,
+      "rate": 1.0,
+      "seeds": 2,
+      "wins": 2
+    },
+    "incomplete_reasons": [],
+    "match_wins_A": {
+      "ci95": [
+        0.5,
+        1.0
+      ],
+      "ci_method": "cluster bootstrap over seeds",
+      "n": 4,
+      "rate": 0.75,
+      "seeds": 2,
+      "wins": 3
+    },
+    "matches_complete": 4,
+    "matches_error": 0,
+    "matches_incomplete": 0,
+    "matches_total": 4,
+    "pair_score_ci95": [
+      0.5,
+      1.0
+    ],
+    "pair_score_ci_note": "fewer than 20 complete pairs: interval is unreliable",
+    "pair_score_for_A": 0.75,
+    "pair_wdl_for_A": {
+      "D": 1,
+      "L": 0,
+      "W": 1
+    },
+    "pairs_complete": 2,
+    "pairs_incomplete": 0,
+    "pairs_total": 2,
+    "problem_counts_both_bots": {
+      "errors": 0,
+      "restarts": 0,
+      "timeouts": 0
+    }
+  },
+  "unavailable_fields": [
+    "p95/p99 decision time (the runner reports only average and maximum per bot)",
+    "per-decision latency (only in the optional --keep-logs event logs)",
+    "bb/100 is not recorded: duplicate scoring uses match winners, not chip counts"
+  ]
+}

@@ -1,0 +1,1086 @@
+{
+ "flat10bb|adaptive|flop|medium<=0.8|pair": {
+  "fold": 1,
+  "call": 2
+ },
+ "flat10bb|adaptive|flop|medium<=0.8|twopair+": {
+  "fold": 1,
+  "call": 3
+ },
+ "flat10bb|adaptive|flop|pot<=1.2|twopair+": {
+  "call": 1
+ },
+ "flat10bb|adaptive|flop|small<=0.4|pair": {
+  "call": 3,
+  "raise": 1
+ },
+ "flat10bb|adaptive|river|medium<=0.8|twopair+": {
+  "fold": 5
+ },
+ "flat10bb|adaptive|river|pot<=1.2|twopair+": {
+  "fold": 1
+ },
+ "flat10bb|adaptive|river|small<=0.4|pair": {
+  "fold": 1
+ },
+ "flat10bb|adaptive|river|small<=0.4|twopair+": {
+  "fold": 3,
+  "call": 2
+ },
+ "flat10bb|adaptive|turn|medium<=0.8|pair": {
+  "call": 1
+ },
+ "flat10bb|adaptive|turn|medium<=0.8|twopair+": {
+  "call": 2,
+  "fold": 2
+ },
+ "flat10bb|adaptive|turn|small<=0.4|pair": {
+  "call": 3,
+  "fold": 1
+ },
+ "flat10bb|adaptive|turn|small<=0.4|twopair+": {
+  "fold": 1,
+  "call": 2
+ },
+ "flat10bb|bluffer_high|flop|medium<=0.8|air": {
+  "call": 7
+ },
+ "flat10bb|bluffer_high|flop|medium<=0.8|pair": {
+  "call": 3
+ },
+ "flat10bb|bluffer_high|flop|medium<=0.8|twopair+": {
+  "raise": 2,
+  "call": 3,
+  "fold": 1
+ },
+ "flat10bb|bluffer_high|flop|pot<=1.2|twopair+": {
+  "call": 1
+ },
+ "flat10bb|bluffer_high|flop|small<=0.4|air": {
+  "call": 1
+ },
+ "flat10bb|bluffer_high|flop|small<=0.4|pair": {
+  "call": 5
+ },
+ "flat10bb|bluffer_high|flop|small<=0.4|twopair+": {
+  "call": 2
+ },
+ "flat10bb|bluffer_high|river|medium<=0.8|pair": {
+  "fold": 1
+ },
+ "flat10bb|bluffer_high|river|medium<=0.8|twopair+": {
+  "fold": 16
+ },
+ "flat10bb|bluffer_high|river|pot<=1.2|twopair+": {
+  "fold": 1
+ },
+ "flat10bb|bluffer_high|river|small<=0.4|pair": {
+  "fold": 4
+ },
+ "flat10bb|bluffer_high|river|small<=0.4|twopair+": {
+  "fold": 3,
+  "call": 1
+ },
+ "flat10bb|bluffer_high|turn|medium<=0.8|air": {
+  "fold": 3,
+  "call": 2
+ },
+ "flat10bb|bluffer_high|turn|medium<=0.8|pair": {
+  "call": 2,
+  "fold": 3
+ },
+ "flat10bb|bluffer_high|turn|medium<=0.8|twopair+": {
+  "call": 4,
+  "fold": 3
+ },
+ "flat10bb|bluffer_high|turn|pot<=1.2|twopair+": {
+  "fold": 1
+ },
+ "flat10bb|bluffer_high|turn|small<=0.4|air": {
+  "call": 1,
+  "fold": 1
+ },
+ "flat10bb|bluffer_high|turn|small<=0.4|pair": {
+  "fold": 1,
+  "call": 1
+ },
+ "flat10bb|bluffer_high|turn|small<=0.4|twopair+": {
+  "call": 7
+ },
+ "flat10bb|bluffer_low|flop|medium<=0.8|air": {
+  "call": 4
+ },
+ "flat10bb|bluffer_low|flop|medium<=0.8|pair": {
+  "call": 3
+ },
+ "flat10bb|bluffer_low|flop|medium<=0.8|twopair+": {
+  "raise": 2,
+  "call": 3,
+  "fold": 1
+ },
+ "flat10bb|bluffer_low|flop|pot<=1.2|twopair+": {
+  "call": 1
+ },
+ "flat10bb|bluffer_low|flop|small<=0.4|pair": {
+  "call": 5
+ },
+ "flat10bb|bluffer_low|flop|small<=0.4|twopair+": {
+  "call": 2
+ },
+ "flat10bb|bluffer_low|river|medium<=0.8|twopair+": {
+  "fold": 18
+ },
+ "flat10bb|bluffer_low|river|pot<=1.2|twopair+": {
+  "fold": 1
+ },
+ "flat10bb|bluffer_low|river|small<=0.4|pair": {
+  "fold": 4
+ },
+ "flat10bb|bluffer_low|river|small<=0.4|twopair+": {
+  "fold": 3,
+  "call": 1
+ },
+ "flat10bb|bluffer_low|turn|medium<=0.8|air": {
+  "fold": 2,
+  "call": 1
+ },
+ "flat10bb|bluffer_low|turn|medium<=0.8|pair": {
+  "call": 2,
+  "fold": 2
+ },
+ "flat10bb|bluffer_low|turn|medium<=0.8|twopair+": {
+  "call": 5,
+  "fold": 3
+ },
+ "flat10bb|bluffer_low|turn|pot<=1.2|twopair+": {
+  "fold": 1
+ },
+ "flat10bb|bluffer_low|turn|small<=0.4|air": {
+  "call": 1
+ },
+ "flat10bb|bluffer_low|turn|small<=0.4|pair": {
+  "fold": 1,
+  "call": 1
+ },
+ "flat10bb|bluffer_low|turn|small<=0.4|twopair+": {
+  "call": 6
+ },
+ "flat10bb|bluffer_mid|flop|medium<=0.8|air": {
+  "call": 6
+ },
+ "flat10bb|bluffer_mid|flop|medium<=0.8|pair": {
+  "call": 3
+ },
+ "flat10bb|bluffer_mid|flop|medium<=0.8|twopair+": {
+  "raise": 2,
+  "call": 3,
+  "fold": 1
+ },
+ "flat10bb|bluffer_mid|flop|pot<=1.2|twopair+": {
+  "call": 1
+ },
+ "flat10bb|bluffer_mid|flop|small<=0.4|pair": {
+  "call": 5
+ },
+ "flat10bb|bluffer_mid|flop|small<=0.4|twopair+": {
+  "call": 2
+ },
+ "flat10bb|bluffer_mid|river|medium<=0.8|twopair+": {
+  "fold": 16
+ },
+ "flat10bb|bluffer_mid|river|pot<=1.2|twopair+": {
+  "fold": 1
+ },
+ "flat10bb|bluffer_mid|river|small<=0.4|pair": {
+  "fold": 4
+ },
+ "flat10bb|bluffer_mid|river|small<=0.4|twopair+": {
+  "fold": 3,
+  "call": 1
+ },
+ "flat10bb|bluffer_mid|turn|medium<=0.8|air": {
+  "fold": 2,
+  "call": 1
+ },
+ "flat10bb|bluffer_mid|turn|medium<=0.8|pair": {
+  "call": 2,
+  "fold": 2
+ },
+ "flat10bb|bluffer_mid|turn|medium<=0.8|twopair+": {
+  "call": 4,
+  "fold": 3
+ },
+ "flat10bb|bluffer_mid|turn|pot<=1.2|twopair+": {
+  "fold": 1
+ },
+ "flat10bb|bluffer_mid|turn|small<=0.4|air": {
+  "call": 1,
+  "fold": 1
+ },
+ "flat10bb|bluffer_mid|turn|small<=0.4|pair": {
+  "fold": 1,
+  "call": 1
+ },
+ "flat10bb|bluffer_mid|turn|small<=0.4|twopair+": {
+  "call": 6
+ },
+ "flat10bb|pressure|flop|medium<=0.8|pair": {
+  "fold": 5,
+  "call": 6
+ },
+ "flat10bb|pressure|flop|medium<=0.8|twopair+": {
+  "fold": 1,
+  "call": 5
+ },
+ "flat10bb|pressure|flop|small<=0.4|pair": {
+  "call": 1
+ },
+ "flat10bb|pressure|flop|small<=0.4|twopair+": {
+  "call": 1
+ },
+ "flat10bb|pressure|river|medium<=0.8|twopair+": {
+  "fold": 3,
+  "call": 1
+ },
+ "flat10bb|pressure|river|small<=0.4|pair": {
+  "fold": 1
+ },
+ "flat10bb|pressure|river|small<=0.4|twopair+": {
+  "fold": 1
+ },
+ "flat10bb|pressure|turn|medium<=0.8|pair": {
+  "fold": 2,
+  "call": 1
+ },
+ "flat10bb|pressure|turn|medium<=0.8|twopair+": {
+  "fold": 2,
+  "call": 1
+ },
+ "flat10bb|pressure|turn|small<=0.4|pair": {
+  "call": 1,
+  "fold": 1
+ },
+ "flat10bb|pressure|turn|small<=0.4|twopair+": {
+  "call": 2
+ },
+ "standard|adaptive|flop|medium<=0.8|air": {
+  "call": 171,
+  "raise": 2,
+  "fold": 8,
+  "all_in": 1
+ },
+ "standard|adaptive|flop|medium<=0.8|pair": {
+  "call": 42
+ },
+ "standard|adaptive|flop|medium<=0.8|twopair+": {
+  "call": 92,
+  "raise": 11,
+  "fold": 12
+ },
+ "standard|adaptive|flop|small<=0.4|pair": {
+  "call": 106,
+  "raise": 2,
+  "fold": 2
+ },
+ "standard|adaptive|flop|small<=0.4|twopair+": {
+  "call": 17
+ },
+ "standard|adaptive|river|medium<=0.8|air": {
+  "fold": 2
+ },
+ "standard|adaptive|river|medium<=0.8|pair": {
+  "fold": 13
+ },
+ "standard|adaptive|river|medium<=0.8|twopair+": {
+  "fold": 260,
+  "raise": 12,
+  "call": 94,
+  "all_in": 3
+ },
+ "standard|adaptive|river|over>1.2|air": {
+  "fold": 1
+ },
+ "standard|adaptive|river|over>1.2|pair": {
+  "fold": 2,
+  "call": 1
+ },
+ "standard|adaptive|river|over>1.2|twopair+": {
+  "fold": 41,
+  "raise": 2,
+  "call": 4
+ },
+ "standard|adaptive|river|pot<=1.2|pair": {
+  "fold": 1,
+  "call": 1
+ },
+ "standard|adaptive|river|pot<=1.2|twopair+": {
+  "call": 1,
+  "fold": 5
+ },
+ "standard|adaptive|river|small<=0.4|pair": {
+  "fold": 51,
+  "call": 11,
+  "raise": 2
+ },
+ "standard|adaptive|river|small<=0.4|twopair+": {
+  "call": 9,
+  "fold": 2
+ },
+ "standard|adaptive|turn|medium<=0.8|air": {
+  "call": 47,
+  "fold": 28
+ },
+ "standard|adaptive|turn|medium<=0.8|pair": {
+  "fold": 15,
+  "call": 42,
+  "raise": 2
+ },
+ "standard|adaptive|turn|medium<=0.8|twopair+": {
+  "call": 155,
+  "fold": 56,
+  "raise": 15,
+  "all_in": 2
+ },
+ "standard|adaptive|turn|small<=0.4|pair": {
+  "call": 76,
+  "fold": 14,
+  "all_in": 1,
+  "raise": 1
+ },
+ "standard|adaptive|turn|small<=0.4|twopair+": {
+  "call": 39,
+  "fold": 6
+ },
+ "standard|bluffer_high|flop|medium<=0.8|air": {
+  "call": 229,
+  "all_in": 2,
+  "raise": 3,
+  "fold": 13
+ },
+ "standard|bluffer_high|flop|medium<=0.8|pair": {
+  "call": 55
+ },
+ "standard|bluffer_high|flop|medium<=0.8|twopair+": {
+  "call": 87,
+  "raise": 9,
+  "fold": 12
+ },
+ "standard|bluffer_high|flop|pot<=1.2|twopair+": {
+  "fold": 1
+ },
+ "standard|bluffer_high|flop|small<=0.4|pair": {
+  "call": 114,
+  "raise": 2,
+  "fold": 2
+ },
+ "standard|bluffer_high|flop|small<=0.4|twopair+": {
+  "call": 16
+ },
+ "standard|bluffer_high|river|medium<=0.8|air": {
+  "fold": 7
+ },
+ "standard|bluffer_high|river|medium<=0.8|pair": {
+  "fold": 18,
+  "call": 1
+ },
+ "standard|bluffer_high|river|medium<=0.8|twopair+": {
+  "fold": 251,
+  "raise": 13,
+  "call": 96,
+  "all_in": 4
+ },
+ "standard|bluffer_high|river|over>1.2|air": {
+  "fold": 4
+ },
+ "standard|bluffer_high|river|over>1.2|pair": {
+  "fold": 5,
+  "call": 3
+ },
+ "standard|bluffer_high|river|over>1.2|twopair+": {
+  "fold": 42,
+  "call": 6,
+  "raise": 2
+ },
+ "standard|bluffer_high|river|pot<=1.2|pair": {
+  "fold": 2
+ },
+ "standard|bluffer_high|river|pot<=1.2|twopair+": {
+  "fold": 1,
+  "call": 1
+ },
+ "standard|bluffer_high|river|small<=0.4|air": {
+  "fold": 1
+ },
+ "standard|bluffer_high|river|small<=0.4|pair": {
+  "fold": 46,
+  "call": 16,
+  "raise": 2
+ },
+ "standard|bluffer_high|river|small<=0.4|twopair+": {
+  "fold": 4,
+  "call": 9
+ },
+ "standard|bluffer_high|turn|medium<=0.8|air": {
+  "call": 57,
+  "fold": 34
+ },
+ "standard|bluffer_high|turn|medium<=0.8|pair": {
+  "fold": 15,
+  "call": 46,
+  "raise": 2
+ },
+ "standard|bluffer_high|turn|medium<=0.8|twopair+": {
+  "call": 151,
+  "fold": 51,
+  "raise": 16,
+  "all_in": 3
+ },
+ "standard|bluffer_high|turn|small<=0.4|air": {
+  "call": 4
+ },
+ "standard|bluffer_high|turn|small<=0.4|pair": {
+  "call": 71,
+  "fold": 14,
+  "all_in": 1,
+  "raise": 2
+ },
+ "standard|bluffer_high|turn|small<=0.4|twopair+": {
+  "call": 36,
+  "fold": 5,
+  "raise": 1
+ },
+ "standard|bluffer_low|flop|medium<=0.8|air": {
+  "call": 120,
+  "raise": 1,
+  "fold": 7,
+  "all_in": 1
+ },
+ "standard|bluffer_low|flop|medium<=0.8|pair": {
+  "call": 32
+ },
+ "standard|bluffer_low|flop|medium<=0.8|twopair+": {
+  "call": 95,
+  "raise": 9,
+  "fold": 14
+ },
+ "standard|bluffer_low|flop|small<=0.4|pair": {
+  "call": 110,
+  "raise": 2,
+  "fold": 2
+ },
+ "standard|bluffer_low|flop|small<=0.4|twopair+": {
+  "call": 15
+ },
+ "standard|bluffer_low|river|medium<=0.8|air": {
+  "fold": 1
+ },
+ "standard|bluffer_low|river|medium<=0.8|pair": {
+  "fold": 8
+ },
+ "standard|bluffer_low|river|medium<=0.8|twopair+": {
+  "fold": 281,
+  "raise": 12,
+  "call": 89,
+  "all_in": 4
+ },
+ "standard|bluffer_low|river|over>1.2|air": {
+  "fold": 1
+ },
+ "standard|bluffer_low|river|over>1.2|pair": {
+  "fold": 1
+ },
+ "standard|bluffer_low|river|over>1.2|twopair+": {
+  "fold": 47,
+  "call": 5,
+  "raise": 2
+ },
+ "standard|bluffer_low|river|pot<=1.2|twopair+": {
+  "call": 2,
+  "fold": 3
+ },
+ "standard|bluffer_low|river|small<=0.4|pair": {
+  "fold": 55,
+  "call": 12,
+  "raise": 2
+ },
+ "standard|bluffer_low|river|small<=0.4|twopair+": {
+  "call": 12,
+  "fold": 2
+ },
+ "standard|bluffer_low|turn|medium<=0.8|air": {
+  "call": 42,
+  "fold": 23
+ },
+ "standard|bluffer_low|turn|medium<=0.8|pair": {
+  "call": 36,
+  "fold": 9
+ },
+ "standard|bluffer_low|turn|medium<=0.8|twopair+": {
+  "call": 155,
+  "fold": 56,
+  "raise": 16,
+  "all_in": 2
+ },
+ "standard|bluffer_low|turn|small<=0.4|pair": {
+  "call": 78,
+  "fold": 17,
+  "all_in": 1,
+  "raise": 2
+ },
+ "standard|bluffer_low|turn|small<=0.4|twopair+": {
+  "call": 39,
+  "fold": 7,
+  "raise": 1
+ },
+ "standard|bluffer_mid|flop|medium<=0.8|air": {
+  "call": 173,
+  "raise": 2,
+  "fold": 10,
+  "all_in": 1
+ },
+ "standard|bluffer_mid|flop|medium<=0.8|pair": {
+  "call": 40
+ },
+ "standard|bluffer_mid|flop|medium<=0.8|twopair+": {
+  "call": 91,
+  "raise": 10,
+  "fold": 12
+ },
+ "standard|bluffer_mid|flop|small<=0.4|pair": {
+  "call": 110,
+  "raise": 3,
+  "fold": 2
+ },
+ "standard|bluffer_mid|flop|small<=0.4|twopair+": {
+  "call": 17
+ },
+ "standard|bluffer_mid|river|medium<=0.8|air": {
+  "fold": 2
+ },
+ "standard|bluffer_mid|river|medium<=0.8|pair": {
+  "fold": 12
+ },
+ "standard|bluffer_mid|river|medium<=0.8|twopair+": {
+  "fold": 263,
+  "raise": 12,
+  "call": 94,
+  "all_in": 3
+ },
+ "standard|bluffer_mid|river|over>1.2|air": {
+  "fold": 1
+ },
+ "standard|bluffer_mid|river|over>1.2|pair": {
+  "fold": 2,
+  "call": 1
+ },
+ "standard|bluffer_mid|river|over>1.2|twopair+": {
+  "fold": 42,
+  "call": 5,
+  "raise": 2
+ },
+ "standard|bluffer_mid|river|pot<=1.2|pair": {
+  "fold": 1,
+  "call": 1
+ },
+ "standard|bluffer_mid|river|pot<=1.2|twopair+": {
+  "call": 1,
+  "fold": 4
+ },
+ "standard|bluffer_mid|river|small<=0.4|pair": {
+  "fold": 54,
+  "call": 13,
+  "raise": 2
+ },
+ "standard|bluffer_mid|river|small<=0.4|twopair+": {
+  "call": 14,
+  "fold": 2
+ },
+ "standard|bluffer_mid|turn|medium<=0.8|air": {
+  "call": 46,
+  "fold": 28
+ },
+ "standard|bluffer_mid|turn|medium<=0.8|pair": {
+  "fold": 15,
+  "call": 42,
+  "raise": 2
+ },
+ "standard|bluffer_mid|turn|medium<=0.8|twopair+": {
+  "call": 158,
+  "fold": 53,
+  "raise": 15,
+  "all_in": 4
+ },
+ "standard|bluffer_mid|turn|small<=0.4|air": {
+  "call": 1,
+  "fold": 1
+ },
+ "standard|bluffer_mid|turn|small<=0.4|pair": {
+  "call": 76,
+  "fold": 16,
+  "all_in": 1,
+  "raise": 1
+ },
+ "standard|bluffer_mid|turn|small<=0.4|twopair+": {
+  "call": 34,
+  "fold": 6
+ },
+ "standard|pressure|flop|medium<=0.8|air": {
+  "call": 230,
+  "raise": 5,
+  "fold": 9,
+  "all_in": 1
+ },
+ "standard|pressure|flop|medium<=0.8|pair": {
+  "call": 224,
+  "raise": 8,
+  "fold": 17,
+  "all_in": 2
+ },
+ "standard|pressure|flop|medium<=0.8|twopair+": {
+  "call": 133,
+  "raise": 7,
+  "fold": 15
+ },
+ "standard|pressure|flop|small<=0.4|twopair+": {
+  "call": 1
+ },
+ "standard|pressure|river|medium<=0.8|pair": {
+  "fold": 50,
+  "call": 18,
+  "all_in": 1,
+  "raise": 3
+ },
+ "standard|pressure|river|medium<=0.8|twopair+": {
+  "fold": 316,
+  "raise": 12,
+  "call": 125,
+  "all_in": 2
+ },
+ "standard|pressure|river|pot<=1.2|twopair+": {
+  "fold": 1
+ },
+ "standard|pressure|river|small<=0.4|pair": {
+  "call": 1,
+  "fold": 2
+ },
+ "standard|pressure|river|small<=0.4|twopair+": {
+  "fold": 9,
+  "call": 6
+ },
+ "standard|pressure|turn|medium<=0.8|pair": {
+  "fold": 36,
+  "call": 88,
+  "raise": 7
+ },
+ "standard|pressure|turn|medium<=0.8|twopair+": {
+  "call": 216,
+  "fold": 58,
+  "raise": 11,
+  "all_in": 5
+ },
+ "standard|pressure|turn|small<=0.4|pair": {
+  "call": 4
+ },
+ "standard|pressure|turn|small<=0.4|twopair+": {
+  "call": 5
+ },
+ "turbo|adaptive|flop|medium<=0.8|air": {
+  "call": 109,
+  "raise": 1,
+  "fold": 5,
+  "all_in": 1
+ },
+ "turbo|adaptive|flop|medium<=0.8|pair": {
+  "call": 25
+ },
+ "turbo|adaptive|flop|medium<=0.8|twopair+": {
+  "call": 53,
+  "raise": 6,
+  "all_in": 1,
+  "fold": 7
+ },
+ "turbo|adaptive|flop|small<=0.4|pair": {
+  "call": 62,
+  "all_in": 1,
+  "raise": 1,
+  "fold": 1
+ },
+ "turbo|adaptive|flop|small<=0.4|twopair+": {
+  "call": 7
+ },
+ "turbo|adaptive|river|medium<=0.8|air": {
+  "fold": 1
+ },
+ "turbo|adaptive|river|medium<=0.8|pair": {
+  "fold": 9
+ },
+ "turbo|adaptive|river|medium<=0.8|twopair+": {
+  "fold": 163,
+  "raise": 7,
+  "call": 51,
+  "all_in": 4
+ },
+ "turbo|adaptive|river|over>1.2|pair": {
+  "fold": 2,
+  "call": 1
+ },
+ "turbo|adaptive|river|over>1.2|twopair+": {
+  "fold": 25,
+  "call": 4,
+  "raise": 1
+ },
+ "turbo|adaptive|river|pot<=1.2|twopair+": {
+  "fold": 2
+ },
+ "turbo|adaptive|river|small<=0.4|pair": {
+  "fold": 32,
+  "call": 5,
+  "raise": 1
+ },
+ "turbo|adaptive|river|small<=0.4|twopair+": {
+  "call": 9,
+  "fold": 5,
+  "all_in": 1
+ },
+ "turbo|adaptive|turn|medium<=0.8|air": {
+  "call": 34,
+  "fold": 17
+ },
+ "turbo|adaptive|turn|medium<=0.8|pair": {
+  "fold": 12,
+  "call": 24,
+  "raise": 3,
+  "all_in": 1
+ },
+ "turbo|adaptive|turn|medium<=0.8|twopair+": {
+  "call": 99,
+  "fold": 27,
+  "raise": 6,
+  "all_in": 1
+ },
+ "turbo|adaptive|turn|small<=0.4|pair": {
+  "call": 49,
+  "fold": 6,
+  "raise": 1
+ },
+ "turbo|adaptive|turn|small<=0.4|twopair+": {
+  "fold": 4,
+  "call": 21
+ },
+ "turbo|bluffer_high|flop|medium<=0.8|air": {
+  "call": 158,
+  "fold": 9,
+  "raise": 2,
+  "all_in": 1
+ },
+ "turbo|bluffer_high|flop|medium<=0.8|pair": {
+  "call": 41
+ },
+ "turbo|bluffer_high|flop|medium<=0.8|twopair+": {
+  "call": 55,
+  "raise": 5,
+  "all_in": 2,
+  "fold": 5
+ },
+ "turbo|bluffer_high|flop|small<=0.4|air": {
+  "call": 2
+ },
+ "turbo|bluffer_high|flop|small<=0.4|pair": {
+  "call": 67,
+  "all_in": 1,
+  "fold": 1
+ },
+ "turbo|bluffer_high|flop|small<=0.4|twopair+": {
+  "call": 8
+ },
+ "turbo|bluffer_high|river|medium<=0.8|air": {
+  "fold": 5,
+  "call": 1
+ },
+ "turbo|bluffer_high|river|medium<=0.8|pair": {
+  "fold": 14
+ },
+ "turbo|bluffer_high|river|medium<=0.8|twopair+": {
+  "fold": 170,
+  "raise": 9,
+  "call": 57,
+  "all_in": 3
+ },
+ "turbo|bluffer_high|river|over>1.2|air": {
+  "fold": 2
+ },
+ "turbo|bluffer_high|river|over>1.2|pair": {
+  "fold": 5,
+  "call": 2
+ },
+ "turbo|bluffer_high|river|over>1.2|twopair+": {
+  "fold": 24,
+  "call": 5,
+  "raise": 1
+ },
+ "turbo|bluffer_high|river|pot<=1.2|twopair+": {
+  "call": 1,
+  "fold": 1
+ },
+ "turbo|bluffer_high|river|small<=0.4|pair": {
+  "fold": 32,
+  "call": 9,
+  "raise": 1
+ },
+ "turbo|bluffer_high|river|small<=0.4|twopair+": {
+  "all_in": 1,
+  "call": 7,
+  "fold": 3
+ },
+ "turbo|bluffer_high|turn|medium<=0.8|air": {
+  "call": 45,
+  "fold": 20
+ },
+ "turbo|bluffer_high|turn|medium<=0.8|pair": {
+  "fold": 10,
+  "call": 33,
+  "raise": 3
+ },
+ "turbo|bluffer_high|turn|medium<=0.8|twopair+": {
+  "call": 97,
+  "fold": 29,
+  "raise": 6,
+  "all_in": 3
+ },
+ "turbo|bluffer_high|turn|small<=0.4|air": {
+  "fold": 1
+ },
+ "turbo|bluffer_high|turn|small<=0.4|pair": {
+  "call": 53,
+  "fold": 7,
+  "raise": 1
+ },
+ "turbo|bluffer_high|turn|small<=0.4|twopair+": {
+  "fold": 6,
+  "call": 22
+ },
+ "turbo|bluffer_low|flop|medium<=0.8|air": {
+  "call": 79,
+  "raise": 1,
+  "fold": 4
+ },
+ "turbo|bluffer_low|flop|medium<=0.8|pair": {
+  "call": 23
+ },
+ "turbo|bluffer_low|flop|medium<=0.8|twopair+": {
+  "call": 59,
+  "raise": 6,
+  "all_in": 1,
+  "fold": 8
+ },
+ "turbo|bluffer_low|flop|small<=0.4|air": {
+  "call": 1
+ },
+ "turbo|bluffer_low|flop|small<=0.4|pair": {
+  "call": 74,
+  "all_in": 1,
+  "fold": 1
+ },
+ "turbo|bluffer_low|flop|small<=0.4|twopair+": {
+  "call": 11
+ },
+ "turbo|bluffer_low|river|medium<=0.8|air": {
+  "fold": 1
+ },
+ "turbo|bluffer_low|river|medium<=0.8|pair": {
+  "fold": 4
+ },
+ "turbo|bluffer_low|river|medium<=0.8|twopair+": {
+  "fold": 192,
+  "raise": 8,
+  "call": 51,
+  "all_in": 3
+ },
+ "turbo|bluffer_low|river|over>1.2|pair": {
+  "fold": 1
+ },
+ "turbo|bluffer_low|river|over>1.2|twopair+": {
+  "fold": 28,
+  "raise": 2,
+  "call": 4
+ },
+ "turbo|bluffer_low|river|pot<=1.2|twopair+": {
+  "fold": 1
+ },
+ "turbo|bluffer_low|river|small<=0.4|pair": {
+  "fold": 36,
+  "call": 4,
+  "raise": 1
+ },
+ "turbo|bluffer_low|river|small<=0.4|twopair+": {
+  "call": 9,
+  "fold": 9,
+  "all_in": 1
+ },
+ "turbo|bluffer_low|turn|medium<=0.8|air": {
+  "call": 30,
+  "fold": 16
+ },
+ "turbo|bluffer_low|turn|medium<=0.8|pair": {
+  "call": 22,
+  "raise": 1,
+  "fold": 7,
+  "all_in": 1
+ },
+ "turbo|bluffer_low|turn|medium<=0.8|twopair+": {
+  "call": 101,
+  "fold": 37,
+  "raise": 6,
+  "all_in": 3
+ },
+ "turbo|bluffer_low|turn|small<=0.4|pair": {
+  "call": 54,
+  "fold": 8,
+  "raise": 1
+ },
+ "turbo|bluffer_low|turn|small<=0.4|twopair+": {
+  "fold": 5,
+  "call": 25
+ },
+ "turbo|bluffer_mid|flop|medium<=0.8|air": {
+  "call": 109,
+  "fold": 8,
+  "raise": 1,
+  "all_in": 1
+ },
+ "turbo|bluffer_mid|flop|medium<=0.8|pair": {
+  "call": 27
+ },
+ "turbo|bluffer_mid|flop|medium<=0.8|twopair+": {
+  "call": 58,
+  "raise": 6,
+  "all_in": 1,
+  "fold": 8
+ },
+ "turbo|bluffer_mid|flop|small<=0.4|pair": {
+  "call": 69,
+  "all_in": 1,
+  "fold": 1
+ },
+ "turbo|bluffer_mid|flop|small<=0.4|twopair+": {
+  "call": 9
+ },
+ "turbo|bluffer_mid|river|medium<=0.8|air": {
+  "fold": 1
+ },
+ "turbo|bluffer_mid|river|medium<=0.8|pair": {
+  "fold": 10
+ },
+ "turbo|bluffer_mid|river|medium<=0.8|twopair+": {
+  "fold": 173,
+  "raise": 7,
+  "call": 57,
+  "all_in": 4
+ },
+ "turbo|bluffer_mid|river|over>1.2|pair": {
+  "fold": 2,
+  "call": 1
+ },
+ "turbo|bluffer_mid|river|over>1.2|twopair+": {
+  "fold": 25,
+  "call": 4,
+  "raise": 1
+ },
+ "turbo|bluffer_mid|river|pot<=1.2|twopair+": {
+  "fold": 3
+ },
+ "turbo|bluffer_mid|river|small<=0.4|pair": {
+  "fold": 35,
+  "call": 6,
+  "raise": 1
+ },
+ "turbo|bluffer_mid|river|small<=0.4|twopair+": {
+  "call": 8,
+  "fold": 6,
+  "all_in": 1
+ },
+ "turbo|bluffer_mid|turn|medium<=0.8|air": {
+  "call": 36,
+  "fold": 18
+ },
+ "turbo|bluffer_mid|turn|medium<=0.8|pair": {
+  "fold": 11,
+  "call": 25,
+  "raise": 3,
+  "all_in": 1
+ },
+ "turbo|bluffer_mid|turn|medium<=0.8|twopair+": {
+  "call": 102,
+  "fold": 33,
+  "raise": 7,
+  "all_in": 3
+ },
+ "turbo|bluffer_mid|turn|small<=0.4|pair": {
+  "call": 52,
+  "fold": 6,
+  "raise": 1
+ },
+ "turbo|bluffer_mid|turn|small<=0.4|twopair+": {
+  "fold": 5,
+  "call": 22
+ },
+ "turbo|pressure|flop|medium<=0.8|air": {
+  "call": 153,
+  "raise": 3,
+  "fold": 6
+ },
+ "turbo|pressure|flop|medium<=0.8|pair": {
+  "call": 147,
+  "raise": 7,
+  "all_in": 2,
+  "fold": 9
+ },
+ "turbo|pressure|flop|medium<=0.8|twopair+": {
+  "call": 85,
+  "raise": 6,
+  "fold": 8
+ },
+ "turbo|pressure|flop|small<=0.4|pair": {
+  "call": 1
+ },
+ "turbo|pressure|flop|small<=0.4|twopair+": {
+  "call": 1
+ },
+ "turbo|pressure|river|medium<=0.8|pair": {
+  "fold": 24,
+  "call": 10,
+  "raise": 2
+ },
+ "turbo|pressure|river|medium<=0.8|twopair+": {
+  "fold": 218,
+  "raise": 7,
+  "call": 67,
+  "all_in": 3
+ },
+ "turbo|pressure|river|small<=0.4|pair": {
+  "fold": 1,
+  "call": 2
+ },
+ "turbo|pressure|river|small<=0.4|twopair+": {
+  "call": 6,
+  "raise": 1,
+  "fold": 1
+ },
+ "turbo|pressure|turn|medium<=0.8|pair": {
+  "fold": 27,
+  "call": 48,
+  "raise": 6
+ },
+ "turbo|pressure|turn|medium<=0.8|twopair+": {
+  "call": 140,
+  "fold": 42,
+  "raise": 6,
+  "all_in": 2
+ },
+ "turbo|pressure|turn|small<=0.4|pair": {
+  "call": 2
+ },
+ "turbo|pressure|turn|small<=0.4|twopair+": {
+  "call": 2
+ }
+}

@@ -1,0 +1,15 @@
+Paired-seat results: A = /tmp/t008/names/uo_monte_v5r_candidate   B = benchmarks/opponents/adaptive
+
+Duplicate pairs (2 complete, 0 incomplete, 2 total)
+  A: 0 won, 2 drawn, 0 lost
+  pair score 0.500 (bootstrap over pairs, 95% 0.500-0.500; 0.5 = even; team convention W+0.5D, not the organiser's ranking rule)
+  WARNING: fewer than 20 complete pairs: interval is unreliable
+
+Single matches (4 complete of 4)
+  A wins, overall        2/4  50.0%  (95% cluster bootstrap over seeds 50.0%-50.0%)
+  A wins, seat 0         1/2  50.0%  (95% cluster bootstrap over seeds 0.0%-100.0%)
+  A wins, seat 1         1/2  50.0%  (95% cluster bootstrap over seeds 0.0%-100.0%)
+
+Runner-reported problems (both bots): 0 timeouts, 0 errors, 0 restarts
+
+Intervals resample whole seeds; small samples give wide or unreliable intervals. See benchmarks/README.md.

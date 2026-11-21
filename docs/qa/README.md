@@ -9,6 +9,9 @@ during the event; this folder preserves those deliverables in the repository.
 The tournament bot itself (`my_bots/uo_monte/bot.py`, released as V3.4) was owned by the other teammate and
 Codex. Nothing in this workstream modified the bot, `pokercore/` or `main`.
 
+Start with [`COMBINED-REPORT.md`](COMBINED-REPORT.md) for the whole story in one document, and
+[`UO_Monte_Final_Technical_Report.pdf`](UO_Monte_Final_Technical_Report.pdf) for the team's final technical report.
+
 ## What each task did
 
 | Folder | Task | Main result |
@@ -29,7 +32,8 @@ minimum-defence figures).
 
 ## Notes on the evidence
 - Results are CSV/JSON summaries (`matches.csv`, `pairs.csv`, `manifest.json`, `summary.txt`) with SHA-256
-  manifests. Raw per-hand logs (about 150 MB per task) are not included; rerun the scripts to regenerate them.
+  manifests. The full per-hand event logs (about 1.3 GB) are in `raw-logs/` as xz-compressed tar archives
+  (41 MB); extract one with `tar -xJf raw-logs/<file>`.
 - Paths such as `/tmp/...` and `/home/claude/...` in command columns are from the sandbox where the work ran.
   Use `benchmarks/run_suite.sh` and `benchmarks/compare_candidates.py` for portable reruns.
 - `original-package-SHA256SUMS.txt` lists checksums of each package as delivered (including code now kept in
