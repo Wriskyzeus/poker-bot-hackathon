@@ -1,0 +1,107 @@
+{
+ "flat10bb|adaptive|BB_vs_jam|eff8-15": {
+  "call,nash=call": 18,
+  "notcall,nash=call": 96,
+  "notcall,nash=fold": 117
+ },
+ "flat10bb|adaptive|BB_vs_jam|eff<=8": {
+  "notcall,nash=fold": 84,
+  "notcall,nash=call": 126,
+  "call,nash=call": 24
+ },
+ "flat10bb|bluffer_high|BB_vs_jam|eff<=8": {
+  "notcall,nash=call": 180,
+  "call,nash=call": 31,
+  "notcall,nash=fold": 117
+ },
+ "flat10bb|bluffer_low|BB_vs_jam|eff<=8": {
+  "notcall,nash=call": 161,
+  "call,nash=call": 36,
+  "notcall,nash=fold": 107
+ },
+ "flat10bb|bluffer_mid|BB_vs_jam|eff<=8": {
+  "notcall,nash=call": 174,
+  "call,nash=call": 34,
+  "notcall,nash=fold": 111
+ },
+ "flat10bb|pressure|BB_vs_jam|eff8-15": {
+  "call,nash=call": 19,
+  "notcall,nash=call": 86,
+  "notcall,nash=fold": 104
+ },
+ "flat10bb|pressure|BB_vs_jam|eff<=8": {
+  "notcall,nash=fold": 87,
+  "call,nash=call": 22,
+  "notcall,nash=call": 129
+ },
+ "standard|adaptive|BB_vs_jam|eff8-15": {
+  "notcall,nash=fold": 56,
+  "notcall,nash=call": 19,
+  "call,nash=call": 13
+ },
+ "standard|adaptive|BB_vs_jam|eff<=8": {
+  "notcall,nash=call": 59,
+  "notcall,nash=fold": 48,
+  "call,nash=call": 7
+ },
+ "standard|bluffer_high|BB_vs_jam|eff<=8": {
+  "call,nash=call": 12,
+  "notcall,nash=fold": 34,
+  "notcall,nash=call": 42
+ },
+ "standard|bluffer_low|BB_vs_jam|eff<=8": {
+  "call,nash=call": 16,
+  "notcall,nash=call": 47,
+  "notcall,nash=fold": 28
+ },
+ "standard|bluffer_mid|BB_vs_jam|eff<=8": {
+  "notcall,nash=call": 59,
+  "notcall,nash=fold": 41,
+  "call,nash=call": 11
+ },
+ "standard|pressure|BB_vs_jam|eff8-15": {
+  "notcall,nash=fold": 82,
+  "notcall,nash=call": 29,
+  "call,nash=call": 21
+ },
+ "standard|pressure|BB_vs_jam|eff<=8": {
+  "call,nash=call": 14,
+  "notcall,nash=fold": 29,
+  "notcall,nash=call": 35
+ },
+ "turbo|adaptive|BB_vs_jam|eff<=8": {
+  "notcall,nash=call": 74,
+  "notcall,nash=fold": 44,
+  "call,nash=call": 16
+ },
+ "turbo|adaptive|BB_vs_jam|eff8-15": {
+  "call,nash=call": 14,
+  "notcall,nash=fold": 83,
+  "notcall,nash=call": 40
+ },
+ "turbo|bluffer_high|BB_vs_jam|eff<=8": {
+  "notcall,nash=call": 72,
+  "notcall,nash=fold": 44,
+  "call,nash=call": 26
+ },
+ "turbo|bluffer_low|BB_vs_jam|eff<=8": {
+  "call,nash=call": 15,
+  "notcall,nash=call": 104,
+  "notcall,nash=fold": 53
+ },
+ "turbo|bluffer_mid|BB_vs_jam|eff<=8": {
+  "notcall,nash=fold": 45,
+  "notcall,nash=call": 94,
+  "call,nash=call": 18
+ },
+ "turbo|pressure|BB_vs_jam|eff8-15": {
+  "call,nash=call": 18,
+  "notcall,nash=fold": 100,
+  "notcall,nash=call": 47
+ },
+ "turbo|pressure|BB_vs_jam|eff<=8": {
+  "call,nash=call": 18,
+  "notcall,nash=fold": 37,
+  "notcall,nash=call": 54
+ }
+}

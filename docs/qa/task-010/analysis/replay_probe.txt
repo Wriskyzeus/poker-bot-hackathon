@@ -1,0 +1,110 @@
+
+=== pressure: 4185 checked-to spots replayed (all of them, V3.4's hand irrelevant to the opponent)
+    V3.4 hand mix in ALL spots: {'no pair': '42%', 'one pair': '44%', 'two pair+': '14%'} | in spots where V3.4 actually bet: {'no pair': '0%', 'one pair': '57%', 'two pair+': '43%'}
+    V3.4 actually bet@0.5  no (checked back)  n= 3542  fold  99.9%  call   0.1%  raise   0.0%
+    V3.4 actually bet@0.5  yes                n=  643  fold  99.8%  call   0.2%  raise   0.0%
+    V3.4 hand@0.5          no pair            n= 1755  fold  99.9%  call   0.1%  raise   0.0%
+    V3.4 hand@0.5          one pair           n= 1838  fold  99.8%  call   0.2%  raise   0.0%
+    V3.4 hand@0.5          two pair+          n=  592  fold  99.8%  call   0.2%  raise   0.0%
+    size                   0.33               n= 4185  fold  73.7%  call  26.3%  raise   0.0%
+    size                   0.5                n= 4185  fold  99.9%  call   0.1%  raise   0.0%
+    size                   0.75               n= 4185  fold  99.9%  call   0.1%  raise   0.0%
+    size                   1.0                n= 4185  fold  99.9%  call   0.1%  raise   0.0%
+    stack@0.5              20-50bb            n= 1325  fold  99.9%  call   0.1%  raise   0.0%
+    stack@0.5              <=20bb             n=  430  fold  99.1%  call   0.9%  raise   0.0%
+    stack@0.5              >50bb              n= 2430  fold 100.0%  call   0.0%  raise   0.0%
+    street@0.5             flop               n= 1838  fold 100.0%  call   0.0%  raise   0.0%
+    street@0.5             river              n=  954  fold  99.5%  call   0.5%  raise   0.0%
+    street@0.5             turn               n= 1393  fold 100.0%  call   0.0%  raise   0.0%
+    texture@0.5            3+suited           n=  503  fold  99.8%  call   0.2%  raise   0.0%
+    texture@0.5            connected          n=  934  fold  99.6%  call   0.4%  raise   0.0%
+    texture@0.5            dry                n= 1660  fold 100.0%  call   0.0%  raise   0.0%
+    texture@0.5            paired             n= 1088  fold 100.0%  call   0.0%  raise   0.0%
+
+=== rangebot: 1537 checked-to spots replayed (all of them, V3.4's hand irrelevant to the opponent)
+    V3.4 hand mix in ALL spots: {'no pair': '36%', 'one pair': '47%', 'two pair+': '17%'} | in spots where V3.4 actually bet: {'one pair': '57%', 'two pair+': '43%'}
+    V3.4 actually bet@0.5  no (checked back)  n= 1217  fold  52.3%  call  41.2%  raise   6.6%
+    V3.4 actually bet@0.5  yes                n=  320  fold  40.9%  call  50.6%  raise   8.4%
+    V3.4 hand@0.5          no pair            n=  554  fold  44.6%  call  46.9%  raise   8.5%
+    V3.4 hand@0.5          one pair           n=  715  fold  49.1%  call  44.6%  raise   6.3%
+    V3.4 hand@0.5          two pair+          n=  268  fold  63.1%  call  31.3%  raise   5.6%
+    size                   0.33               n= 1537  fold  27.7%  call  65.0%  raise   7.4%
+    size                   0.5                n= 1537  fold  49.9%  call  43.1%  raise   7.0%
+    size                   0.75               n= 1537  fold  66.4%  call  27.9%  raise   5.7%
+    size                   1.0                n= 1537  fold  79.5%  call  17.0%  raise   3.5%
+    stack@0.5              20-50bb            n=  347  fold  49.9%  call  41.2%  raise   8.9%
+    stack@0.5              <=20bb             n=  299  fold  54.8%  call  40.1%  raise   5.0%
+    stack@0.5              >50bb              n=  891  fold  48.3%  call  44.9%  raise   6.8%
+    street@0.5             flop               n=  646  fold  29.1%  call  66.1%  raise   4.8%
+    street@0.5             river              n=  340  fold  98.5%  call   1.5%  raise   0.0%
+    street@0.5             turn               n=  551  fold  44.3%  call  41.9%  raise  13.8%
+    texture@0.5            3+suited           n=  164  fold  57.9%  call  34.8%  raise   7.3%
+    texture@0.5            connected          n=  333  fold  58.3%  call  34.2%  raise   7.5%
+    texture@0.5            dry                n=  584  fold  36.8%  call  55.3%  raise   7.9%
+    texture@0.5            paired             n=  456  fold  57.7%  call  37.1%  raise   5.3%
+
+=== bluffer_mid: 4051 checked-to spots replayed (all of them, V3.4's hand irrelevant to the opponent)
+    V3.4 hand mix in ALL spots: {'no pair': '41%', 'one pair': '45%', 'two pair+': '14%'} | in spots where V3.4 actually bet: {'no pair': '0%', 'one pair': '58%', 'two pair+': '42%'}
+    V3.4 actually bet@0.5  no (checked back)  n= 3282  fold  65.0%  call  31.6%  raise   3.5%
+    V3.4 actually bet@0.5  yes                n=  769  fold  52.5%  call  43.3%  raise   4.2%
+    V3.4 hand@0.5          no pair            n= 1669  fold  58.3%  call  38.8%  raise   2.9%
+    V3.4 hand@0.5          one pair           n= 1810  fold  63.6%  call  32.3%  raise   4.1%
+    V3.4 hand@0.5          two pair+          n=  572  fold  72.0%  call  24.0%  raise   4.0%
+    size                   0.33               n= 4051  fold  48.7%  call  45.8%  raise   5.6%
+    size                   0.5                n= 4051  fold  62.6%  call  33.8%  raise   3.6%
+    size                   0.75               n= 4051  fold  69.5%  call  26.9%  raise   3.5%
+    size                   1.0                n= 4051  fold  80.2%  call  16.3%  raise   3.5%
+    stack@0.5              20-50bb            n= 1261  fold  63.8%  call  32.7%  raise   3.6%
+    stack@0.5              <=20bb             n=  658  fold  60.8%  call  35.4%  raise   3.8%
+    stack@0.5              >50bb              n= 2132  fold  62.5%  call  34.0%  raise   3.6%
+    street@0.5             flop               n= 1807  fold  58.6%  call  38.6%  raise   2.9%
+    street@0.5             river              n=  824  fold  83.5%  call  16.5%  raise   0.0%
+    street@0.5             turn               n= 1420  fold  55.6%  call  37.7%  raise   6.6%
+    texture@0.5            3+suited           n=  512  fold  60.2%  call  35.7%  raise   4.1%
+    texture@0.5            connected          n=  957  fold  60.8%  call  35.2%  raise   4.0%
+    texture@0.5            dry                n= 1656  fold  52.4%  call  45.6%  raise   2.1%
+    texture@0.5            paired             n=  926  fold  84.1%  call  10.2%  raise   5.7%
+
+=== bluffer_high: 4216 checked-to spots replayed (all of them, V3.4's hand irrelevant to the opponent)
+    V3.4 hand mix in ALL spots: {'no pair': '42%', 'one pair': '45%', 'two pair+': '13%'} | in spots where V3.4 actually bet: {'no pair': '0%', 'one pair': '59%', 'two pair+': '41%'}
+    V3.4 actually bet@0.5  no (checked back)  n= 3425  fold  63.9%  call  31.0%  raise   5.1%
+    V3.4 actually bet@0.5  yes                n=  791  fold  54.6%  call  40.6%  raise   4.8%
+    V3.4 hand@0.5          no pair            n= 1766  fold  57.0%  call  38.2%  raise   4.9%
+    V3.4 hand@0.5          one pair           n= 1883  fold  64.2%  call  30.7%  raise   5.1%
+    V3.4 hand@0.5          two pair+          n=  567  fold  71.4%  call  23.3%  raise   5.3%
+    size                   0.33               n= 4216  fold  47.1%  call  44.6%  raise   8.3%
+    size                   0.5                n= 4216  fold  62.1%  call  32.8%  raise   5.0%
+    size                   0.75               n= 4216  fold  68.9%  call  26.1%  raise   5.0%
+    size                   1.0                n= 4216  fold  79.1%  call  15.9%  raise   5.0%
+    stack@0.5              20-50bb            n= 1260  fold  63.5%  call  31.3%  raise   5.2%
+    stack@0.5              <=20bb             n=  679  fold  62.9%  call  31.7%  raise   5.4%
+    stack@0.5              >50bb              n= 2277  fold  61.2%  call  34.0%  raise   4.8%
+    street@0.5             flop               n= 1923  fold  59.6%  call  36.4%  raise   4.0%
+    street@0.5             river              n=  769  fold  80.9%  call  19.1%  raise   0.0%
+    street@0.5             turn               n= 1524  fold  55.8%  call  35.2%  raise   8.9%
+    texture@0.5            3+suited           n=  507  fold  59.0%  call  33.9%  raise   7.1%
+    texture@0.5            connected          n= 1001  fold  59.9%  call  33.4%  raise   6.7%
+    texture@0.5            dry                n= 1774  fold  53.4%  call  43.7%  raise   2.9%
+    texture@0.5            paired             n=  934  fold  82.9%  call  11.0%  raise   6.1%
+
+=== trapper: 252 checked-to spots replayed (all of them, V3.4's hand irrelevant to the opponent)
+    V3.4 hand mix in ALL spots: {'no pair': '39%', 'one pair': '49%', 'two pair+': '12%'} | in spots where V3.4 actually bet: {'one pair': '65%', 'two pair+': '35%'}
+    V3.4 actually bet@0.5  no (checked back)  n=  212  fold  91.0%  call   9.0%  raise   0.0%
+    V3.4 actually bet@0.5  yes                n=   40  fold  92.5%  call   7.5%  raise   0.0%
+    V3.4 hand@0.5          no pair            n=   98  fold  94.9%  call   5.1%  raise   0.0%
+    V3.4 hand@0.5          one pair           n=  124  fold  87.9%  call  12.1%  raise   0.0%
+    V3.4 hand@0.5          two pair+          n=   30  fold  93.3%  call   6.7%  raise   0.0%
+    size                   0.33               n=  252  fold  91.3%  call   8.7%  raise   0.0%
+    size                   0.5                n=  252  fold  91.3%  call   8.7%  raise   0.0%
+    size                   0.75               n=  252  fold  91.3%  call   8.7%  raise   0.0%
+    size                   1.0                n=  252  fold  91.3%  call   8.7%  raise   0.0%
+    stack@0.5              20-50bb            n=   85  fold  91.8%  call   8.2%  raise   0.0%
+    stack@0.5              <=20bb             n=   72  fold  90.3%  call   9.7%  raise   0.0%
+    stack@0.5              >50bb              n=   95  fold  91.6%  call   8.4%  raise   0.0%
+    street@0.5             flop               n=  127  fold  83.5%  call  16.5%  raise   0.0%
+    street@0.5             river              n=   53  fold  98.1%  call   1.9%  raise   0.0%
+    street@0.5             turn               n=   72  fold 100.0%  call   0.0%  raise   0.0%
+    texture@0.5            3+suited           n=   27  fold  88.9%  call  11.1%  raise   0.0%
+    texture@0.5            connected          n=   61  fold  90.2%  call   9.8%  raise   0.0%
+    texture@0.5            dry                n=   87  fold 100.0%  call   0.0%  raise   0.0%
+    texture@0.5            paired             n=   77  fold  83.1%  call  16.9%  raise   0.0%

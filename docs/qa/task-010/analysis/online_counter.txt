@@ -1,0 +1,4 @@
+matches 120 | online counts {'opportunity': 2535, 'stab': 435, 'reply_fold': 299, 'reply_call': 124, 'reply_raise': 12}
+ground truth for the same completed hands {'opportunity': 2535, 'stab': 435, 'reply_fold': 299, 'reply_call': 124, 'reply_raise': 12}
+online == truth: True | hands skipped because cut by the 200-entry window: 0
+public entries per hand: mean 6.1, max 18 | hands visible in a 200-entry window: median 30, min 1

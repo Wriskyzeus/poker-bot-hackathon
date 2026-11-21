@@ -1,0 +1,193 @@
+{
+ "flat10bb|adaptive|early(0-39)": {
+  "faced_bet_call": 21,
+  "faced_bet_fold": 16,
+  "faced_bet_raise": 1
+ },
+ "flat10bb|adaptive|mid(40-99)": {
+  "faced_bet_fold": 3
+ },
+ "flat10bb|bluffer_high|early(0-39)": {
+  "faced_bet_fold": 44,
+  "faced_bet_call": 40,
+  "faced_bet_raise": 1
+ },
+ "flat10bb|bluffer_high|mid(40-99)": {
+  "faced_bet_fold": 7,
+  "faced_bet_call": 5
+ },
+ "flat10bb|bluffer_low|early(0-39)": {
+  "faced_bet_fold": 38,
+  "faced_bet_call": 33,
+  "faced_bet_raise": 1
+ },
+ "flat10bb|bluffer_low|mid(40-99)": {
+  "faced_bet_call": 5,
+  "faced_bet_fold": 2
+ },
+ "flat10bb|bluffer_mid|early(0-39)": {
+  "faced_bet_fold": 40,
+  "faced_bet_call": 38,
+  "faced_bet_raise": 1
+ },
+ "flat10bb|bluffer_mid|mid(40-99)": {
+  "faced_bet_call": 4,
+  "faced_bet_fold": 2
+ },
+ "flat10bb|pressure|early(0-39)": {
+  "faced_bet_fold": 15,
+  "faced_bet_call": 17
+ },
+ "flat10bb|pressure|mid(40-99)": {
+  "faced_bet_call": 2,
+  "faced_bet_fold": 1
+ },
+ "standard|adaptive|early(0-39)": {
+  "faced_bet_fold": 299,
+  "faced_bet_call": 536,
+  "faced_bet_raise": 32,
+  "faced_bet_all_in": 5
+ },
+ "standard|adaptive|late(100+)": {
+  "faced_bet_call": 39,
+  "faced_bet_fold": 22,
+  "faced_bet_raise": 2
+ },
+ "standard|adaptive|mid(40-99)": {
+  "faced_bet_call": 395,
+  "faced_bet_fold": 255,
+  "faced_bet_raise": 12,
+  "faced_bet_all_in": 3
+ },
+ "standard|bluffer_high|early(0-39)": {
+  "faced_bet_fold": 337,
+  "faced_bet_call": 631,
+  "faced_bet_raise": 39,
+  "faced_bet_all_in": 4
+ },
+ "standard|bluffer_high|late(100+)": {
+  "faced_bet_call": 40,
+  "faced_bet_fold": 32,
+  "faced_bet_all_in": 1,
+  "faced_bet_raise": 1
+ },
+ "standard|bluffer_high|mid(40-99)": {
+  "faced_bet_call": 431,
+  "faced_bet_fold": 242,
+  "faced_bet_raise": 13,
+  "faced_bet_all_in": 6
+ },
+ "standard|bluffer_low|early(0-39)": {
+  "faced_bet_fold": 281,
+  "faced_bet_call": 446,
+  "faced_bet_raise": 31,
+  "faced_bet_all_in": 5
+ },
+ "standard|bluffer_low|late(100+)": {
+  "faced_bet_call": 59,
+  "faced_bet_fold": 60,
+  "faced_bet_all_in": 2,
+  "faced_bet_raise": 1
+ },
+ "standard|bluffer_low|mid(40-99)": {
+  "faced_bet_fold": 266,
+  "faced_bet_raise": 16,
+  "faced_bet_call": 387,
+  "faced_bet_all_in": 3
+ },
+ "standard|bluffer_mid|early(0-39)": {
+  "faced_bet_fold": 298,
+  "faced_bet_call": 536,
+  "faced_bet_raise": 32,
+  "faced_bet_all_in": 5
+ },
+ "standard|bluffer_mid|late(100+)": {
+  "faced_bet_call": 38,
+  "faced_bet_fold": 33,
+  "faced_bet_raise": 2,
+  "faced_bet_all_in": 1
+ },
+ "standard|bluffer_mid|mid(40-99)": {
+  "faced_bet_call": 416,
+  "faced_bet_fold": 270,
+  "faced_bet_raise": 13,
+  "faced_bet_all_in": 3
+ },
+ "standard|pressure|early(0-39)": {
+  "faced_bet_call": 566,
+  "faced_bet_fold": 279,
+  "faced_bet_raise": 35,
+  "faced_bet_all_in": 2
+ },
+ "standard|pressure|late(100+)": {
+  "faced_bet_fold": 15,
+  "faced_bet_call": 34,
+  "faced_bet_all_in": 2
+ },
+ "standard|pressure|mid(40-99)": {
+  "faced_bet_call": 451,
+  "faced_bet_fold": 219,
+  "faced_bet_raise": 18,
+  "faced_bet_all_in": 7
+ },
+ "turbo|adaptive|early(0-39)": {
+  "faced_bet_fold": 276,
+  "faced_bet_call": 479,
+  "faced_bet_raise": 24,
+  "faced_bet_all_in": 9
+ },
+ "turbo|adaptive|mid(40-99)": {
+  "faced_bet_call": 137,
+  "faced_bet_fold": 85,
+  "faced_bet_raise": 4,
+  "faced_bet_all_in": 3
+ },
+ "turbo|bluffer_high|early(0-39)": {
+  "faced_bet_fold": 322,
+  "faced_bet_call": 590,
+  "faced_bet_raise": 29,
+  "faced_bet_all_in": 7
+ },
+ "turbo|bluffer_high|mid(40-99)": {
+  "faced_bet_call": 153,
+  "faced_bet_fold": 92,
+  "faced_bet_raise": 4,
+  "faced_bet_all_in": 3
+ },
+ "turbo|bluffer_low|early(0-39)": {
+  "faced_bet_fold": 268,
+  "faced_bet_call": 414,
+  "faced_bet_raise": 25,
+  "faced_bet_all_in": 8
+ },
+ "turbo|bluffer_low|mid(40-99)": {
+  "faced_bet_fold": 121,
+  "faced_bet_raise": 7,
+  "faced_bet_call": 142,
+  "faced_bet_all_in": 1
+ },
+ "turbo|bluffer_mid|early(0-39)": {
+  "faced_bet_fold": 280,
+  "faced_bet_call": 481,
+  "faced_bet_raise": 24,
+  "faced_bet_all_in": 9
+ },
+ "turbo|bluffer_mid|mid(40-99)": {
+  "faced_bet_call": 156,
+  "faced_bet_fold": 112,
+  "faced_bet_raise": 4,
+  "faced_bet_all_in": 3
+ },
+ "turbo|pressure|early(0-39)": {
+  "faced_bet_call": 520,
+  "faced_bet_fold": 265,
+  "faced_bet_raise": 29,
+  "faced_bet_all_in": 6
+ },
+ "turbo|pressure|mid(40-99)": {
+  "faced_bet_call": 144,
+  "faced_bet_fold": 71,
+  "faced_bet_raise": 9,
+  "faced_bet_all_in": 1
+ }
+}

@@ -1,0 +1,24 @@
+.................................................error: [Errno 2] No such file or directory: '/tmp/tmp_u9pwvwg/missing.csv'
+......Paired-seat results: A = bots/caller   B = bots/template
+
+Duplicate pairs (1 complete, 0 incomplete, 1 total)
+  A: 0 won, 0 drawn, 1 lost
+  pair score 0.000 (bootstrap over pairs, 95% 0.000-0.000; 0.5 = even; team convention W+0.5D, not the organiser's ranking rule)
+  WARNING: fewer than 20 complete pairs: interval is unreliable
+
+Single matches (2 complete of 2)
+  A wins, overall        0/2  0.0%  (95% cluster bootstrap over seeds 0.0%-0.0%)
+  A wins, seat 0         0/1  0.0%  (95% cluster bootstrap over seeds 0.0%-0.0%)
+  A wins, seat 1         0/1  0.0%  (95% cluster bootstrap over seeds 0.0%-0.0%)
+
+Runner-reported problems (both bots): 0 timeouts, 0 errors, 0 restarts
+
+Intervals resample whole seeds; small samples give wide or unreliable intervals. See benchmarks/README.md.
+
+Wrote matches.csv, pairs.csv, manifest.json, summary.txt to /tmp/tmp5rfdzby1
+Deterministic digest: de640163f9e2baab0e1ab37af346edbd4f9f366b6fcbd1b438a6f1b0bcec997f
+.................................................................
+----------------------------------------------------------------------
+Ran 120 tests in 8.282s
+
+OK

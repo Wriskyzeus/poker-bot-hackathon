@@ -1,0 +1,120 @@
+{
+  "assumptions": [
+    "Seeds are the unit of analysis: the two matches of one seed share the same cards, so they are NOT independent. Every interval resamples whole seeds (pairs) with replacement and treats different seeds as independent and identically distributed.",
+    "Match win-rate intervals (overall and per seat) are percentile cluster-bootstrap intervals over pairs (2000 resamples, fixed RNG seed). No claim is made that they are conservative or anti-conservative; they are only as good as the i.i.d.-seeds assumption.",
+    "Pair-score intervals are percentile bootstrap over pairs with the same settings. With fewer than 20 pairs, or when every pair has the same outcome, the interval is degenerate or unreliable and is flagged.",
+    "Only matches with status 'ok' are scored. A nonzero play.py exit code (status 'error:exit_code=N'), an inconsistent log or a missing match_end makes the match, and therefore its pair, excluded and visible.",
+    "Team pair score = (wins + 0.5 x draws) / pairs is OUR comparison convention. The organiser's documented rule only defines a win/draw/loss per pairing; how draws are weighted in the final ranking is not stated in the source, so this number is not the organiser's ranking score."
+  ],
+  "blinds": "100/200/20",
+  "bot_a": {
+    "bot_py_sha256": "e887f6a38ef936300a0c2a556863d5da61b6fc6e1dcc4b23a036ff1ec5801040",
+    "path": "/tmp/gate/main/my_bots/uo_monte"
+  },
+  "bot_b": {
+    "bot_py_sha256": "91b8bb8113b743fff81583e8d5a25d8a6a8fd333be4fb330da51fc5780bffea2",
+    "path": "benchmarks/opponents/pressure"
+  },
+  "core_hashes_seen": [
+    "2687febda342c653"
+  ],
+  "deterministic_digest_sha256": "ef270653f88e55698e1d8d3955bea45162847853885ebb65f92caaa13164183e",
+  "docker": false,
+  "generated_at_utc": "2026-11-21T20:49:33Z",
+  "git_branch": "alwaleed/exploit-and-testing",
+  "git_head": "8f7e61a603eddd14946764cde2cf6eefa29c849f",
+  "git_status_short": [
+    "?? benchmarks/opponents/rangebot/",
+    "?? tests/test_rangebot.py"
+  ],
+  "invocation": [
+    "benchmarks/paired_eval.py",
+    "/tmp/gate/main/my_bots/uo_monte",
+    "benchmarks/opponents/pressure",
+    "--seeds",
+    "801-805",
+    "--blinds",
+    "100/200/20",
+    "--stack",
+    "2000",
+    "--jobs",
+    "2",
+    "--keep-logs",
+    "--out-dir",
+    "/tmp/gate/results/flat10bb_pressure"
+  ],
+  "platform": "Linux-6.18.44-fc-v726-x86_64-with-glibc2.39",
+  "python": "3.10.20",
+  "seeds": [
+    801,
+    802,
+    803,
+    804,
+    805
+  ],
+  "starting_stack": 2000,
+  "summary": {
+    "A_in_first_seat": {
+      "ci95": [
+        0.0,
+        0.8
+      ],
+      "ci_method": "cluster bootstrap over seeds",
+      "n": 5,
+      "rate": 0.4,
+      "seeds": 5,
+      "wins": 2
+    },
+    "A_in_second_seat": {
+      "ci95": [
+        0.0,
+        0.8
+      ],
+      "ci_method": "cluster bootstrap over seeds",
+      "n": 5,
+      "rate": 0.4,
+      "seeds": 5,
+      "wins": 2
+    },
+    "incomplete_reasons": [],
+    "match_wins_A": {
+      "ci95": [
+        0.2,
+        0.5
+      ],
+      "ci_method": "cluster bootstrap over seeds",
+      "n": 10,
+      "rate": 0.4,
+      "seeds": 5,
+      "wins": 4
+    },
+    "matches_complete": 10,
+    "matches_error": 0,
+    "matches_incomplete": 0,
+    "matches_total": 10,
+    "pair_score_ci95": [
+      0.2,
+      0.5
+    ],
+    "pair_score_ci_note": "fewer than 20 complete pairs: interval is unreliable",
+    "pair_score_for_A": 0.4,
+    "pair_wdl_for_A": {
+      "D": 4,
+      "L": 1,
+      "W": 0
+    },
+    "pairs_complete": 5,
+    "pairs_incomplete": 0,
+    "pairs_total": 5,
+    "problem_counts_both_bots": {
+      "errors": 0,
+      "restarts": 0,
+      "timeouts": 0
+    }
+  },
+  "unavailable_fields": [
+    "p95/p99 decision time (the runner reports only average and maximum per bot)",
+    "per-decision latency (only in the optional --keep-logs event logs)",
+    "bb/100 is not recorded: duplicate scoring uses match winners, not chip counts"
+  ]
+}

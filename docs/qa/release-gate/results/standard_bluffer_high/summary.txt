@@ -1,0 +1,15 @@
+Paired-seat results: A = /tmp/gate/main/my_bots/uo_monte   B = benchmarks/opponents/bluffer_high
+
+Duplicate pairs (10 complete, 0 incomplete, 10 total)
+  A: 2 won, 6 drawn, 2 lost
+  pair score 0.500 (bootstrap over pairs, 95% 0.300-0.700; 0.5 = even; team convention W+0.5D, not the organiser's ranking rule)
+  WARNING: fewer than 20 complete pairs: interval is unreliable
+
+Single matches (20 complete of 20)
+  A wins, overall        10/20  50.0%  (95% cluster bootstrap over seeds 30.0%-70.0%)
+  A wins, seat 0         5/10  50.0%  (95% cluster bootstrap over seeds 20.0%-80.0%)
+  A wins, seat 1         5/10  50.0%  (95% cluster bootstrap over seeds 20.0%-80.0%)
+
+Runner-reported problems (both bots): 0 timeouts, 0 errors, 0 restarts
+
+Intervals resample whole seeds; small samples give wide or unreliable intervals. See benchmarks/README.md.

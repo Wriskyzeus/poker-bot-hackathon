@@ -1,0 +1,25 @@
+=== TRACE A: V3.4 folds the river to a pure-air bluff (hindsight: V3.4 would have won)
+{'opp': 'bluffer_high', 'hand': 71, 'file': 'seed609_order1.jsonl', 'hero': ['Qs', '6d'], 'opp_hand': ['6s', '8c'], 'board': ['5s', 'As', 'Jd', 'Td', '4s'], 'pot': 8352, 'owed': 3712, 'opp_type': 'High Card', 'hero_would_win': 1.0, 'ev_call_bb': 41.76}
+HAND 71 blinds {'sb': 100, 'bb': 200, 'ante': 0} stacks {'uo_monte_v34': 8834, 'bluffer_high': 11166}  hole {'uo_monte_v34': ['Qs', '6d'], 'bluffer_high': ['6s', '8c']}
+  preflop  bluffer_high   pot   300 owed   100 board                  -> raise to 500
+  preflop  uo_monte_v34   pot   700 owed   300 board                  -> call
+  flop     uo_monte_v34   pot  1000 owed     0 board 5s As Jd         -> check
+  flop     bluffer_high   pot  1000 owed     0 board 5s As Jd         -> raise to 500
+  flop     uo_monte_v34   pot  1500 owed   500 board 5s As Jd         -> call
+  turn     uo_monte_v34   pot  2000 owed     0 board 5s As Jd Td      -> check
+  turn     bluffer_high   pot  2000 owed     0 board 5s As Jd Td      -> raise to 1320
+  turn     uo_monte_v34   pot  3320 owed  1320 board 5s As Jd Td      -> call
+  river    uo_monte_v34   pot  4640 owed     0 board 5s As Jd Td 4s   -> check
+  river    bluffer_high   pot  4640 owed     0 board 5s As Jd Td 4s   -> raise to 3712
+  river    uo_monte_v34   pot  8352 owed  3712 board 5s As Jd Td 4s   -> fold
+  END board 5s As Jd Td 4s deltas {'uo_monte_v34': -2320, 'bluffer_high': 2320}
+
+=== TRACE B: float-and-fold: flop+turn calls, then river fold (vs bluffer_mid)
+
+=== TRACE C: pressure steal + 3-bet pressure vs V3.4 (hero folds the SB open to a 3-bet)
+/tmp/t006/results/dev_standard_pressure/logs/seed601_order1.jsonl 49
+HAND 49 blinds {'sb': 75, 'bb': 150, 'ante': 0} stacks {'uo_monte_v34': 8184, 'pressure': 11816}  hole {'uo_monte_v34': ['3s', 'Jd'], 'pressure': ['Js', 'Tc']}
+  preflop  uo_monte_v34   pot   225 owed    75 board                  -> raise to 330
+  preflop  pressure       pot   480 owed   180 board                  -> raise to 990
+  preflop  uo_monte_v34   pot  1320 owed   660 board                  -> fold
+  END board  deltas {'uo_monte_v34': -330, 'pressure': 330}

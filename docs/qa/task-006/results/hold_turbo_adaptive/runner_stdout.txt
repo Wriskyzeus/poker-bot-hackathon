@@ -1,0 +1,17 @@
+Paired-seat results: A = /tmp/v34/uo_monte_v34   B = benchmarks/opponents/adaptive
+
+Duplicate pairs (20 complete, 0 incomplete, 20 total)
+  A: 2 won, 13 drawn, 5 lost
+  pair score 0.425 (bootstrap over pairs, 95% 0.300-0.550; 0.5 = even; team convention W+0.5D, not the organiser's ranking rule)
+
+Single matches (40 complete of 40)
+  A wins, overall        17/40  42.5%  (95% cluster bootstrap over seeds 30.0%-55.0%)
+  A wins, seat 0         7/20  35.0%  (95% cluster bootstrap over seeds 15.0%-55.0%)
+  A wins, seat 1         10/20  50.0%  (95% cluster bootstrap over seeds 30.0%-70.0%)
+
+Runner-reported problems (both bots): 0 timeouts, 0 errors, 0 restarts
+
+Intervals resample whole seeds; small samples give wide or unreliable intervals. See benchmarks/README.md.
+
+Wrote matches.csv, pairs.csv, manifest.json, summary.txt to /tmp/t006/results/hold_turbo_adaptive
+Deterministic digest: b215b2b40dc7a857293f27854e3c59361325faa86721dcc009e17e52c078365e

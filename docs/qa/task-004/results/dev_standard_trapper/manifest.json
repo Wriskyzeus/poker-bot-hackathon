@@ -1,0 +1,134 @@
+{
+  "assumptions": [
+    "Seeds are the unit of analysis: the two matches of one seed share the same cards, so they are NOT independent. Every interval resamples whole seeds (pairs) with replacement and treats different seeds as independent and identically distributed.",
+    "Match win-rate intervals (overall and per seat) are percentile cluster-bootstrap intervals over pairs (2000 resamples, fixed RNG seed). No claim is made that they are conservative or anti-conservative; they are only as good as the i.i.d.-seeds assumption.",
+    "Pair-score intervals are percentile bootstrap over pairs with the same settings. With fewer than 20 pairs, or when every pair has the same outcome, the interval is degenerate or unreliable and is flagged.",
+    "Only matches with status 'ok' are scored. A nonzero play.py exit code (status 'error:exit_code=N'), an inconsistent log or a missing match_end makes the match, and therefore its pair, excluded and visible.",
+    "Team pair score = (wins + 0.5 x draws) / pairs is OUR comparison convention. The organiser's documented rule only defines a win/draw/loss per pairing; how draws are weighted in the final ranking is not stated in the source, so this number is not the organiser's ranking score."
+  ],
+  "blinds": "standard",
+  "bot_a": {
+    "bot_py_sha256": "e887f6a38ef936300a0c2a556863d5da61b6fc6e1dcc4b23a036ff1ec5801040",
+    "path": "/tmp/v34/uo_monte_v34"
+  },
+  "bot_b": {
+    "bot_py_sha256": "efa2c680397518c4f4653b7876a5a85cbfabe6dc69cfa3f450f0fb836720d055",
+    "path": "benchmarks/opponents/trapper"
+  },
+  "core_hashes_seen": [
+    "2687febda342c653"
+  ],
+  "deterministic_digest_sha256": "b7336e1ab2d506d1e98968297f9234306c60cdaa9546dffddf7e3040766b6702",
+  "docker": false,
+  "generated_at_utc": "2026-11-21T19:05:57Z",
+  "git_branch": "alwaleed/exploit-and-testing",
+  "git_head": "2b1181fd776c273b66cff85d70710563cb868ebc",
+  "git_status_short": [
+    "?? benchmarks/",
+    "?? tests/test_benchmark_opponents.py",
+    "?? tests/test_paired_eval.py"
+  ],
+  "invocation": [
+    "benchmarks/paired_eval.py",
+    "/tmp/v34/uo_monte_v34",
+    "benchmarks/opponents/trapper",
+    "--seeds",
+    "301-320",
+    "--blinds",
+    "standard",
+    "--stack",
+    "10000",
+    "--keep-logs",
+    "--out-dir",
+    "/tmp/t004/results/dev_standard_trapper"
+  ],
+  "platform": "Linux-6.18.44-fc-v726-x86_64-with-glibc2.39",
+  "python": "3.10.20",
+  "seeds": [
+    301,
+    302,
+    303,
+    304,
+    305,
+    306,
+    307,
+    308,
+    309,
+    310,
+    311,
+    312,
+    313,
+    314,
+    315,
+    316,
+    317,
+    318,
+    319,
+    320
+  ],
+  "starting_stack": 10000,
+  "summary": {
+    "A_in_first_seat": {
+      "ci95": [
+        0.75,
+        1.0
+      ],
+      "ci_method": "cluster bootstrap over seeds",
+      "n": 20,
+      "rate": 0.9,
+      "seeds": 20,
+      "wins": 18
+    },
+    "A_in_second_seat": {
+      "ci95": [
+        0.85,
+        1.0
+      ],
+      "ci_method": "cluster bootstrap over seeds",
+      "n": 20,
+      "rate": 0.95,
+      "seeds": 20,
+      "wins": 19
+    },
+    "incomplete_reasons": [],
+    "match_wins_A": {
+      "ci95": [
+        0.8,
+        1.0
+      ],
+      "ci_method": "cluster bootstrap over seeds",
+      "n": 40,
+      "rate": 0.925,
+      "seeds": 20,
+      "wins": 37
+    },
+    "matches_complete": 40,
+    "matches_error": 0,
+    "matches_incomplete": 0,
+    "matches_total": 40,
+    "pair_score_ci95": [
+      0.8,
+      1.0
+    ],
+    "pair_score_ci_note": "",
+    "pair_score_for_A": 0.925,
+    "pair_wdl_for_A": {
+      "D": 1,
+      "L": 1,
+      "W": 18
+    },
+    "pairs_complete": 20,
+    "pairs_incomplete": 0,
+    "pairs_total": 20,
+    "problem_counts_both_bots": {
+      "errors": 0,
+      "restarts": 0,
+      "timeouts": 0
+    }
+  },
+  "unavailable_fields": [
+    "p95/p99 decision time (the runner reports only average and maximum per bot)",
+    "per-decision latency (only in the optional --keep-logs event logs)",
+    "bb/100 is not recorded: duplicate scoring uses match winners, not chip counts"
+  ]
+}

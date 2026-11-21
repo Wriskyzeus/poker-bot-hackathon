@@ -1,0 +1,17 @@
+Paired-seat results: A = /tmp/v34/uo_monte_v34   B = benchmarks/opponents/bluffer_mid
+
+Duplicate pairs (20 complete, 0 incomplete, 20 total)
+  A: 2 won, 11 drawn, 7 lost
+  pair score 0.375 (bootstrap over pairs, 95% 0.250-0.525; 0.5 = even; team convention W+0.5D, not the organiser's ranking rule)
+
+Single matches (40 complete of 40)
+  A wins, overall        15/40  37.5%  (95% cluster bootstrap over seeds 25.0%-52.5%)
+  A wins, seat 0         7/20  35.0%  (95% cluster bootstrap over seeds 15.0%-55.0%)
+  A wins, seat 1         8/20  40.0%  (95% cluster bootstrap over seeds 20.0%-60.0%)
+
+Runner-reported problems (both bots): 0 timeouts, 0 errors, 0 restarts
+
+Intervals resample whole seeds; small samples give wide or unreliable intervals. See benchmarks/README.md.
+
+Wrote matches.csv, pairs.csv, manifest.json, summary.txt to /tmp/t006/results/dev_turbo_bluffer_mid
+Deterministic digest: d8a1c7016b2d02010be5847fd900f2f61d5872a961a107791081e5474d32ab39

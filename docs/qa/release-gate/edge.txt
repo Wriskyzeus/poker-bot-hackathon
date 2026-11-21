@@ -1,0 +1,5 @@
+fuzz 20000: actions {'all_in': 1470, 'check': 3046, 'fold': 6798, 'call': 8152, 'raise': 534} | exceptions 0 | illegal 0 | check-while-owing 0 | fold-when-free 0 | raise-when-short 0 | worst 70.8 ms
+warmup -> {'action': 'check'}
+no match log -> {'action': 'call'}
+empty -> EXCEPTION ValueError('postflop equity requires two hole cards and a 3-5 card board')
+decision with 5000-entry match log: 0.0 ms

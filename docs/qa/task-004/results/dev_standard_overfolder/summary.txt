@@ -1,0 +1,14 @@
+Paired-seat results: A = /tmp/v34/uo_monte_v34   B = benchmarks/opponents/overfolder
+
+Duplicate pairs (20 complete, 0 incomplete, 20 total)
+  A: 16 won, 3 drawn, 1 lost
+  pair score 0.875 (bootstrap over pairs, 95% 0.750-0.975; 0.5 = even; team convention W+0.5D, not the organiser's ranking rule)
+
+Single matches (40 complete of 40)
+  A wins, overall        35/40  87.5%  (95% cluster bootstrap over seeds 75.0%-97.5%)
+  A wins, seat 0         18/20  90.0%  (95% cluster bootstrap over seeds 75.0%-100.0%)
+  A wins, seat 1         17/20  85.0%  (95% cluster bootstrap over seeds 70.0%-100.0%)
+
+Runner-reported problems (both bots): 0 timeouts, 0 errors, 0 restarts
+
+Intervals resample whole seeds; small samples give wide or unreliable intervals. See benchmarks/README.md.

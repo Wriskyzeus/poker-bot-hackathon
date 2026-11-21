@@ -1,0 +1,124 @@
+{
+ "open": [
+  {
+   "size": 2.0,
+   "ante": 0.0,
+   "bb_call_price": 1.0,
+   "bb_required_equity": 0.25,
+   "opener_bluff_breakeven_fold": 0.5,
+   "bb_MDF": 0.5
+  },
+  {
+   "size": 2.0,
+   "ante": 0.1,
+   "bb_call_price": 1.0,
+   "bb_required_equity": 0.23809523809523808,
+   "opener_bluff_breakeven_fold": 0.46875,
+   "bb_MDF": 0.53125
+  },
+  {
+   "size": 2.2,
+   "ante": 0.0,
+   "bb_call_price": 1.2000000000000002,
+   "bb_required_equity": 0.27272727272727276,
+   "opener_bluff_breakeven_fold": 0.53125,
+   "bb_MDF": 0.46875
+  },
+  {
+   "size": 2.2,
+   "ante": 0.1,
+   "bb_call_price": 1.2000000000000002,
+   "bb_required_equity": 0.2608695652173913,
+   "opener_bluff_breakeven_fold": 0.5,
+   "bb_MDF": 0.5
+  },
+  {
+   "size": 2.5,
+   "ante": 0.0,
+   "bb_call_price": 1.5,
+   "bb_required_equity": 0.3,
+   "opener_bluff_breakeven_fold": 0.5714285714285714,
+   "bb_MDF": 0.4285714285714286
+  },
+  {
+   "size": 2.5,
+   "ante": 0.1,
+   "bb_call_price": 1.5,
+   "bb_required_equity": 0.28846153846153844,
+   "opener_bluff_breakeven_fold": 0.5405405405405405,
+   "bb_MDF": 0.45945945945945954
+  },
+  {
+   "size": 3.0,
+   "ante": 0.0,
+   "bb_call_price": 2.0,
+   "bb_required_equity": 0.3333333333333333,
+   "opener_bluff_breakeven_fold": 0.625,
+   "bb_MDF": 0.375
+  },
+  {
+   "size": 3.0,
+   "ante": 0.1,
+   "bb_call_price": 2.0,
+   "bb_required_equity": 0.3225806451612903,
+   "opener_bluff_breakeven_fold": 0.5952380952380952,
+   "bb_MDF": 0.40476190476190477
+  }
+ ],
+ "threebet": [
+  {
+   "open": 2.2,
+   "threebet": 6.6,
+   "ante": 0.0,
+   "sb_call_price": 4.3999999999999995,
+   "sb_required_equity": 0.3333333333333333,
+   "threebettor_bluff_breakeven_fold": 0.6363636363636362,
+   "sb_MDF": 0.36363636363636376
+  },
+  {
+   "open": 2.2,
+   "threebet": 6.6,
+   "ante": 0.1,
+   "sb_call_price": 4.3999999999999995,
+   "sb_required_equity": 0.3283582089552239,
+   "threebettor_bluff_breakeven_fold": 0.6222222222222222,
+   "sb_MDF": 0.37777777777777777
+  },
+  {
+   "open": 2.5,
+   "threebet": 7.5,
+   "ante": 0.0,
+   "sb_call_price": 5.0,
+   "sb_required_equity": 0.3333333333333333,
+   "threebettor_bluff_breakeven_fold": 0.65,
+   "sb_MDF": 0.35
+  },
+  {
+   "open": 2.5,
+   "threebet": 7.5,
+   "ante": 0.1,
+   "sb_call_price": 5.0,
+   "sb_required_equity": 0.32894736842105265,
+   "threebettor_bluff_breakeven_fold": 0.6372549019607844,
+   "sb_MDF": 0.3627450980392156
+  },
+  {
+   "open": 2.2,
+   "threebet": 5.5,
+   "ante": 0.0,
+   "sb_call_price": 3.3,
+   "sb_required_equity": 0.3,
+   "threebettor_bluff_breakeven_fold": 0.5844155844155844,
+   "sb_MDF": 0.4155844155844156
+  },
+  {
+   "open": 2.2,
+   "threebet": 5.5,
+   "ante": 0.1,
+   "sb_call_price": 3.3,
+   "sb_required_equity": 0.29464285714285715,
+   "threebettor_bluff_breakeven_fold": 0.5696202531645569,
+   "sb_MDF": 0.4303797468354431
+  }
+ ]
+}

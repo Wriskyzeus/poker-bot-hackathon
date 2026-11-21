@@ -1,0 +1,17 @@
+Paired-seat results: A = /tmp/v34/uo_monte_v34   B = benchmarks/opponents/pressure
+
+Duplicate pairs (20 complete, 0 incomplete, 20 total)
+  A: 2 won, 11 drawn, 7 lost
+  pair score 0.375 (bootstrap over pairs, 95% 0.250-0.500; 0.5 = even; team convention W+0.5D, not the organiser's ranking rule)
+
+Single matches (40 complete of 40)
+  A wins, overall        15/40  37.5%  (95% cluster bootstrap over seeds 25.0%-50.0%)
+  A wins, seat 0         6/20  30.0%  (95% cluster bootstrap over seeds 10.0%-50.0%)
+  A wins, seat 1         9/20  45.0%  (95% cluster bootstrap over seeds 25.0%-70.0%)
+
+Runner-reported problems (both bots): 0 timeouts, 0 errors, 0 restarts
+
+Intervals resample whole seeds; small samples give wide or unreliable intervals. See benchmarks/README.md.
+
+Wrote matches.csv, pairs.csv, manifest.json, summary.txt to /tmp/t006/results/hold_standard_pressure
+Deterministic digest: fc889f8e444ef5e3088277d4ad34437fd4ab5c3cd3d7b244ad2e76f929e70bfb

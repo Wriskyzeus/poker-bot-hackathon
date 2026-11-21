@@ -1,0 +1,9 @@
+opp                    calls   equity    price    EV(call) bb  laterfold
+ALL                     2360    39.3%    25.2%           2.10        51%
+ALL|later_fold          1199    33.1%    25.4%           0.95       100%
+ALL|no_later_fold       1161    45.7%    25.0%           3.29         0%
+adaptive                 429    38.7%    24.9%           1.99        54%
+bluffer_high             509    43.1%    24.9%           3.12        57%
+bluffer_low              392    34.9%    24.9%           1.61        55%
+bluffer_mid              442    38.1%    24.9%           1.95        54%
+pressure                 588    40.3%    26.1%           1.75        39%
