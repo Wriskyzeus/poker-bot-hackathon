@@ -213,6 +213,11 @@ The submission is V3.4 on public `main` of `Wriskyzeus/poker-bot-hackathon`, at 
 
 The QA work lives on `alwaleed/exploit-and-testing`. During the event, pushes from the Claude session were refused by GitHub, so each publication went through a patch file that Alwaleed applied with `git am` and pushed. Nothing was committed to `main`, `my_bots/`, `pokercore/` or Codex's branches by the QA workstream.
 
+After the event, the QA history was re-authored so every commit lists Alwaleed Aljumaah as author with Claude as
+co-author, and the reports, results and raw logs were added under `docs/qa/` with `CONTRIBUTIONS.md`. Because the
+old QA branch still carried pre-release bot files, a clean branch `alwaleed/qa-contributions` was built on top of
+current `main` (`889b668`) containing only QA files, for a pull request into `main` (143 tests pass; bot unchanged).
+
 | Seeds | Used for |
 | --- | --- |
 | 301–340 | TASK-004 stress test |
