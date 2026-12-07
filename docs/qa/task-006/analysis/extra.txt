@@ -1,0 +1,27 @@
+pressure shoves <=15bb, V3.4 in BB: (bucket, V3.4 called?, Nash call?) counts: {('8-15', False, False): 82, ('<=8', True, True): 14, ('8-15', False, True): 29, ('<=8', False, False): 29, ('<=8', False, True): 35, ('8-15', True, True): 21}
+missed Nash calls: n=53  avg EV gain from calling instead of folding = 0.94 bb  total 50 bb over 80 standard matches
+examples [('seed601_order2.jsonl', 73, 9.7, ['Ad', '8s'], 2.19), ('seed601_order2.jsonl', 81, 3.2, ['3c', 'Js'], 0.42), ('seed601_order2.jsonl', 83, 1.7, ['9s', '3c'], 0.08), ('seed602_order2.jsonl', 116, 13.0, ['9s', 'Kd'], 1.45)]
+
+flop-call hands net (standard):
+  adaptive      hands with a flop call  429  avg net -4.85 bb/hand  total -2082 bb
+  bluffer_high  hands with a flop call  509  avg net -4.21 bb/hand  total -2142 bb
+  bluffer_low   hands with a flop call  392  avg net -5.21 bb/hand  total -2042 bb
+  bluffer_mid   hands with a flop call  442  avg net -4.83 bb/hand  total -2134 bb
+  pressure      hands with a flop call  588  avg net -3.36 bb/hand  total -1975 bb
+
+stage avg V3.4 bb/hand (standard):
+  adaptive      early<40  n= 3126 +0.046
+  adaptive      late100+  n=  487 -0.030
+  adaptive      mid40-99  n= 2697 -0.231
+  bluffer_high  early<40  n= 3104 -0.073
+  bluffer_high  late100+  n=  334 -0.184
+  bluffer_high  mid40-99  n= 2308 -0.302
+  bluffer_low   early<40  n= 3141 +0.034
+  bluffer_low   late100+  n=  735 -0.014
+  bluffer_low   mid40-99  n= 2829 -0.210
+  bluffer_mid   early<40  n= 3122 +0.048
+  bluffer_mid   late100+  n=  479 +0.158
+  bluffer_mid   mid40-99  n= 2697 -0.248
+  pressure      early<40  n= 3100 -0.051
+  pressure      late100+  n=  506 -0.275
+  pressure      mid40-99  n= 2777 -0.294

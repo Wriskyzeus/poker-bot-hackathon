@@ -1,0 +1,10097 @@
+{
+ "adaptive|flop|pair|call": [
+  {
+   "match": "seed605_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 25,
+   "hero": [
+    "Jd",
+    "Qc"
+   ],
+   "opp": [
+    "Ks",
+    "4s"
+   ],
+   "board": [
+    "4c",
+    "2c",
+    "3s"
+   ],
+   "pot": 1288,
+   "owed": 368,
+   "action": "call",
+   "hero_net_chips": -828
+  },
+  {
+   "match": "seed601_order1.jsonl",
+   "setting": "standard",
+   "hand": 39,
+   "hero": [
+    "2d",
+    "Jc"
+   ],
+   "opp": [
+    "6s",
+    "7h"
+   ],
+   "board": [
+    "2c",
+    "3c",
+    "7d"
+   ],
+   "pot": 616,
+   "owed": 176,
+   "action": "call",
+   "hero_net_chips": -396
+  },
+  {
+   "match": "seed601_order1.jsonl",
+   "setting": "standard",
+   "hand": 52,
+   "hero": [
+    "6c",
+    "Ac"
+   ],
+   "opp": [
+    "9h",
+    "Ah"
+   ],
+   "board": [
+    "Kh",
+    "5d",
+    "5s"
+   ],
+   "pot": 1125,
+   "owed": 375,
+   "action": "call",
+   "hero_net_chips": 2494
+  }
+ ],
+ "adaptive|turn|twopair+|fold": [
+  {
+   "match": "seed605_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 25,
+   "hero": [
+    "Jd",
+    "Qc"
+   ],
+   "opp": [
+    "Ks",
+    "4s"
+   ],
+   "board": [
+    "4c",
+    "2c",
+    "3s",
+    "Kd"
+   ],
+   "pot": 2188,
+   "owed": 532,
+   "action": "fold",
+   "hero_net_chips": -828
+  },
+  {
+   "match": "seed619_order2.jsonl",
+   "setting": "flat10bb",
+   "hand": 4,
+   "hero": [
+    "Ts",
+    "Qh"
+   ],
+   "opp": [
+    "4s",
+    "4c"
+   ],
+   "board": [
+    "5c",
+    "3h",
+    "Jd",
+    "5d"
+   ],
+   "pot": 1380,
+   "owed": 460,
+   "action": "fold",
+   "hero_net_chips": -460
+  },
+  {
+   "match": "seed602_order1.jsonl",
+   "setting": "standard",
+   "hand": 18,
+   "hero": [
+    "Jd",
+    "5d"
+   ],
+   "opp": [
+    "5c",
+    "6s"
+   ],
+   "board": [
+    "7c",
+    "Qs",
+    "3h",
+    "4d"
+   ],
+   "pot": 365,
+   "owed": 145,
+   "action": "fold",
+   "hero_net_chips": -110
+  }
+ ],
+ "adaptive|turn|pair|call": [
+  {
+   "match": "seed605_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 35,
+   "hero": [
+    "8c",
+    "Ah"
+   ],
+   "opp": [
+    "Ts",
+    "Kd"
+   ],
+   "board": [
+    "3c",
+    "7s",
+    "4h",
+    "Th"
+   ],
+   "pot": 928,
+   "owed": 8,
+   "action": "call",
+   "hero_net_chips": -468
+  },
+  {
+   "match": "seed615_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 34,
+   "hero": [
+    "8h",
+    "6s"
+   ],
+   "opp": [
+    "Ad",
+    "4s"
+   ],
+   "board": [
+    "Tc",
+    "9d",
+    "As",
+    "2h"
+   ],
+   "pot": 1288,
+   "owed": 368,
+   "action": "call",
+   "hero_net_chips": -828
+  },
+  {
+   "match": "seed616_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 30,
+   "hero": [
+    "3d",
+    "Th"
+   ],
+   "opp": [
+    "7h",
+    "Ks"
+   ],
+   "board": [
+    "2d",
+    "5d",
+    "Jh",
+    "Kd"
+   ],
+   "pot": 1220,
+   "owed": 300,
+   "action": "call",
+   "hero_net_chips": -760
+  }
+ ],
+ "adaptive|river|twopair+|fold": [
+  {
+   "match": "seed605_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 63,
+   "hero": [
+    "Kc",
+    "7s"
+   ],
+   "opp": [
+    "Ad",
+    "5d"
+   ],
+   "board": [
+    "Td",
+    "4d",
+    "Qd",
+    "4h",
+    "4s"
+   ],
+   "pot": 1712,
+   "owed": 792,
+   "action": "fold",
+   "hero_net_chips": -460
+  },
+  {
+   "match": "seed607_order2.jsonl",
+   "setting": "flat10bb",
+   "hand": 6,
+   "hero": [
+    "4h",
+    "As"
+   ],
+   "opp": [
+    "Kh",
+    "Qc"
+   ],
+   "board": [
+    "7h",
+    "9d",
+    "7d",
+    "9c",
+    "Qh"
+   ],
+   "pot": 1160,
+   "owed": 240,
+   "action": "fold",
+   "hero_net_chips": -460
+  },
+  {
+   "match": "seed608_order2.jsonl",
+   "setting": "flat10bb",
+   "hand": 7,
+   "hero": [
+    "5h",
+    "Kc"
+   ],
+   "opp": [
+    "Ac",
+    "8c"
+   ],
+   "board": [
+    "Th",
+    "8s",
+    "6s",
+    "2s",
+    "6h"
+   ],
+   "pot": 1527,
+   "owed": 607,
+   "action": "fold",
+   "hero_net_chips": -460
+  }
+ ],
+ "adaptive|flop|pair|fold": [
+  {
+   "match": "seed606_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 31,
+   "hero": [
+    "Jd",
+    "Tc"
+   ],
+   "opp": [
+    "8d",
+    "6c"
+   ],
+   "board": [
+    "5d",
+    "8s",
+    "2s"
+   ],
+   "pot": 1400,
+   "owed": 480,
+   "action": "fold",
+   "hero_net_chips": -460
+  },
+  {
+   "match": "seed633_order2.jsonl",
+   "setting": "standard",
+   "hand": 3,
+   "hero": [
+    "2d",
+    "Jd"
+   ],
+   "opp": [
+    "5d",
+    "5h"
+   ],
+   "board": [
+    "4c",
+    "6c",
+    "7h"
+   ],
+   "pot": 332,
+   "owed": 82,
+   "action": "fold",
+   "hero_net_chips": -125
+  },
+  {
+   "match": "seed633_order2.jsonl",
+   "setting": "turbo",
+   "hand": 3,
+   "hero": [
+    "2d",
+    "Jd"
+   ],
+   "opp": [
+    "5d",
+    "5h"
+   ],
+   "board": [
+    "4c",
+    "6c",
+    "7h"
+   ],
+   "pot": 332,
+   "owed": 82,
+   "action": "fold",
+   "hero_net_chips": -125
+  }
+ ],
+ "adaptive|river|air|fold": [
+  {
+   "match": "seed607_order2.jsonl",
+   "setting": "flat10bb",
+   "hand": 18,
+   "hero": [
+    "Jh",
+    "6d"
+   ],
+   "opp": [
+    "Js",
+    "8s"
+   ],
+   "board": [
+    "5c",
+    "4c",
+    "7h",
+    "9d",
+    "Qh"
+   ],
+   "pot": 1656,
+   "owed": 736,
+   "action": "fold",
+   "hero_net_chips": -460
+  },
+  {
+   "match": "seed604_order1.jsonl",
+   "setting": "standard",
+   "hand": 24,
+   "hero": [
+    "Jc",
+    "7c"
+   ],
+   "opp": [
+    "7s",
+    "4s"
+   ],
+   "board": [
+    "Qd",
+    "5s",
+    "Ac",
+    "2c",
+    "Kh"
+   ],
+   "pot": 1800,
+   "owed": 800,
+   "action": "fold",
+   "hero_net_chips": -500
+  },
+  {
+   "match": "seed606_order2.jsonl",
+   "setting": "standard",
+   "hand": 12,
+   "hero": [
+    "Ad",
+    "6s"
+   ],
+   "opp": [
+    "Qs",
+    "2s"
+   ],
+   "board": [
+    "Tc",
+    "5c",
+    "6d",
+    "8h",
+    "4s"
+   ],
+   "pot": 396,
+   "owed": 176,
+   "action": "fold",
+   "hero_net_chips": -110
+  }
+ ],
+ "adaptive|river|twopair+|call": [
+  {
+   "match": "seed608_order2.jsonl",
+   "setting": "flat10bb",
+   "hand": 5,
+   "hero": [
+    "3c",
+    "3h"
+   ],
+   "opp": [
+    "4c",
+    "Kc"
+   ],
+   "board": [
+    "7d",
+    "7c",
+    "Qd",
+    "Qc",
+    "Qs"
+   ],
+   "pot": 1656,
+   "owed": 736,
+   "action": "call",
+   "hero_net_chips": 0
+  },
+  {
+   "match": "seed616_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 36,
+   "hero": [
+    "Jd",
+    "4c"
+   ],
+   "opp": [
+    "Ad",
+    "Qc"
+   ],
+   "board": [
+    "Qd",
+    "Th",
+    "Ks",
+    "9c",
+    "As"
+   ],
+   "pot": 2412,
+   "owed": 388,
+   "action": "call",
+   "hero_net_chips": 1400
+  },
+  {
+   "match": "seed601_order2.jsonl",
+   "setting": "standard",
+   "hand": 61,
+   "hero": [
+    "4h",
+    "Kh"
+   ],
+   "opp": [
+    "Qd",
+    "Ad"
+   ],
+   "board": [
+    "Jd",
+    "5s",
+    "7c",
+    "4d",
+    "Kd"
+   ],
+   "pot": 3780,
+   "owed": 1680,
+   "action": "call",
+   "hero_net_chips": -2730
+  }
+ ],
+ "adaptive|turn|twopair+|call": [
+  {
+   "match": "seed612_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 37,
+   "hero": [
+    "Kc",
+    "Jc"
+   ],
+   "opp": [
+    "Qh",
+    "Qc"
+   ],
+   "board": [
+    "Qs",
+    "As",
+    "7d",
+    "Kh"
+   ],
+   "pot": 1140,
+   "owed": 220,
+   "action": "call",
+   "hero_net_chips": -680
+  },
+  {
+   "match": "seed618_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 3,
+   "hero": [
+    "Ac",
+    "Jh"
+   ],
+   "opp": [
+    "Kc",
+    "Td"
+   ],
+   "board": [
+    "7d",
+    "Kd",
+    "8h",
+    "Ts"
+   ],
+   "pot": 1527,
+   "owed": 607,
+   "action": "call",
+   "hero_net_chips": -1067
+  },
+  {
+   "match": "seed601_order1.jsonl",
+   "setting": "standard",
+   "hand": 11,
+   "hero": [
+    "Ad",
+    "6s"
+   ],
+   "opp": [
+    "5d",
+    "8d"
+   ],
+   "board": [
+    "9s",
+    "8c",
+    "9d",
+    "2c"
+   ],
+   "pot": 846,
+   "owed": 336,
+   "action": "call",
+   "hero_net_chips": -591
+  }
+ ],
+ "adaptive|flop|pair|raise": [
+  {
+   "match": "seed612_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 39,
+   "hero": [
+    "5s",
+    "5d"
+   ],
+   "opp": [
+    "Qs",
+    "Ks"
+   ],
+   "board": [
+    "Qh",
+    "8d",
+    "5c"
+   ],
+   "pot": 1288,
+   "owed": 368,
+   "action": "raise",
+   "hero_net_chips": 1240
+  },
+  {
+   "match": "seed612_order1.jsonl",
+   "setting": "standard",
+   "hand": 39,
+   "hero": [
+    "5s",
+    "5d"
+   ],
+   "opp": [
+    "Qs",
+    "Ks"
+   ],
+   "board": [
+    "Qh",
+    "8d",
+    "5c"
+   ],
+   "pot": 1848,
+   "owed": 528,
+   "action": "raise",
+   "hero_net_chips": 6192
+  },
+  {
+   "match": "seed618_order1.jsonl",
+   "setting": "standard",
+   "hand": 81,
+   "hero": [
+    "4d",
+    "4c"
+   ],
+   "opp": [
+    "Kd",
+    "Qh"
+   ],
+   "board": [
+    "7s",
+    "Kh",
+    "4h"
+   ],
+   "pot": 5544,
+   "owed": 1584,
+   "action": "raise",
+   "hero_net_chips": 9743
+  }
+ ],
+ "adaptive|turn|pair|fold": [
+  {
+   "match": "seed615_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 16,
+   "hero": [
+    "Jh",
+    "6h"
+   ],
+   "opp": [
+    "9s",
+    "Th"
+   ],
+   "board": [
+    "8s",
+    "7s",
+    "3c",
+    "Tc"
+   ],
+   "pot": 1288,
+   "owed": 368,
+   "action": "fold",
+   "hero_net_chips": -460
+  },
+  {
+   "match": "seed602_order1.jsonl",
+   "setting": "standard",
+   "hand": 7,
+   "hero": [
+    "Js",
+    "3s"
+   ],
+   "opp": [
+    "Ac",
+    "7h"
+   ],
+   "board": [
+    "6d",
+    "2s",
+    "2d",
+    "Kh"
+   ],
+   "pot": 830,
+   "owed": 330,
+   "action": "fold",
+   "hero_net_chips": -250
+  },
+  {
+   "match": "seed606_order1.jsonl",
+   "setting": "standard",
+   "hand": 31,
+   "hero": [
+    "Jd",
+    "Tc"
+   ],
+   "opp": [
+    "8d",
+    "6c"
+   ],
+   "board": [
+    "5d",
+    "8s",
+    "2s",
+    "4h"
+   ],
+   "pot": 1108,
+   "owed": 316,
+   "action": "fold",
+   "hero_net_chips": -396
+  }
+ ],
+ "adaptive|flop|twopair+|fold": [
+  {
+   "match": "seed615_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 18,
+   "hero": [
+    "2h",
+    "Jc"
+   ],
+   "opp": [
+    "8d",
+    "9h"
+   ],
+   "board": [
+    "9d",
+    "6s",
+    "8h"
+   ],
+   "pot": 1527,
+   "owed": 607,
+   "action": "fold",
+   "hero_net_chips": -460
+  },
+  {
+   "match": "seed602_order1.jsonl",
+   "setting": "standard",
+   "hand": 20,
+   "hero": [
+    "Kc",
+    "Qh"
+   ],
+   "opp": [
+    "7s",
+    "7d"
+   ],
+   "board": [
+    "9c",
+    "7c",
+    "8h"
+   ],
+   "pot": 730,
+   "owed": 290,
+   "action": "fold",
+   "hero_net_chips": -220
+  },
+  {
+   "match": "seed609_order2.jsonl",
+   "setting": "standard",
+   "hand": 110,
+   "hero": [
+    "Ks",
+    "3h"
+   ],
+   "opp": [
+    "8c",
+    "Qd"
+   ],
+   "board": [
+    "Qc",
+    "9s",
+    "8d"
+   ],
+   "pot": 3452,
+   "owed": 1372,
+   "action": "fold",
+   "hero_net_chips": -1040
+  }
+ ],
+ "adaptive|flop|twopair+|call": [
+  {
+   "match": "seed617_order2.jsonl",
+   "setting": "flat10bb",
+   "hand": 25,
+   "hero": [
+    "As",
+    "9d"
+   ],
+   "opp": [
+    "Tc",
+    "Td"
+   ],
+   "board": [
+    "5h",
+    "Jd",
+    "5c"
+   ],
+   "pot": 1460,
+   "owed": 540,
+   "action": "call",
+   "hero_net_chips": -1000
+  },
+  {
+   "match": "seed601_order1.jsonl",
+   "setting": "standard",
+   "hand": 11,
+   "hero": [
+    "Ad",
+    "6s"
+   ],
+   "opp": [
+    "5d",
+    "8d"
+   ],
+   "board": [
+    "9s",
+    "8c",
+    "9d"
+   ],
+   "pot": 365,
+   "owed": 145,
+   "action": "call",
+   "hero_net_chips": -591
+  },
+  {
+   "match": "seed601_order1.jsonl",
+   "setting": "standard",
+   "hand": 18,
+   "hero": [
+    "Js",
+    "Qd"
+   ],
+   "opp": [
+    "Tc",
+    "Th"
+   ],
+   "board": [
+    "5h",
+    "8s",
+    "8c"
+   ],
+   "pot": 415,
+   "owed": 165,
+   "action": "call",
+   "hero_net_chips": -672
+  }
+ ],
+ "bluffer_high|river|pair|fold": [
+  {
+   "match": "seed601_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 2,
+   "hero": [
+    "Ad",
+    "3d"
+   ],
+   "opp": [
+    "7s",
+    "7h"
+   ],
+   "board": [
+    "9c",
+    "Kc",
+    "Qs",
+    "4s",
+    "6d"
+   ],
+   "pot": 1383,
+   "owed": 343,
+   "action": "fold",
+   "hero_net_chips": -520
+  },
+  {
+   "match": "seed610_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 8,
+   "hero": [
+    "6c",
+    "Ac"
+   ],
+   "opp": [
+    "7d",
+    "4d"
+   ],
+   "board": [
+    "8d",
+    "Jh",
+    "Kc",
+    "Js",
+    "Tc"
+   ],
+   "pot": 1656,
+   "owed": 736,
+   "action": "fold",
+   "hero_net_chips": -460
+  },
+  {
+   "match": "seed618_order2.jsonl",
+   "setting": "flat10bb",
+   "hand": 0,
+   "hero": [
+    "Th",
+    "4h"
+   ],
+   "opp": [
+    "Jc",
+    "8s"
+   ],
+   "board": [
+    "9s",
+    "Ad",
+    "7c",
+    "Kh",
+    "Ks"
+   ],
+   "pot": 1656,
+   "owed": 736,
+   "action": "fold",
+   "hero_net_chips": -460
+  }
+ ],
+ "bluffer_high|flop|air|call": [
+  {
+   "match": "seed602_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 9,
+   "hero": [
+    "Ad",
+    "2c"
+   ],
+   "opp": [
+    "4c",
+    "6s"
+   ],
+   "board": [
+    "Kc",
+    "Th",
+    "Jd"
+   ],
+   "pot": 1560,
+   "owed": 520,
+   "action": "call",
+   "hero_net_chips": 2000
+  },
+  {
+   "match": "seed602_order2.jsonl",
+   "setting": "flat10bb",
+   "hand": 4,
+   "hero": [
+    "2c",
+    "Ad"
+   ],
+   "opp": [
+    "8s",
+    "Ah"
+   ],
+   "board": [
+    "Ts",
+    "3s",
+    "Kh"
+   ],
+   "pot": 1560,
+   "owed": 520,
+   "action": "call",
+   "hero_net_chips": -1040
+  },
+  {
+   "match": "seed613_order2.jsonl",
+   "setting": "flat10bb",
+   "hand": 7,
+   "hero": [
+    "7h",
+    "Ad"
+   ],
+   "opp": [
+    "9h",
+    "8h"
+   ],
+   "board": [
+    "5h",
+    "6d",
+    "4d"
+   ],
+   "pot": 1612,
+   "owed": 572,
+   "action": "call",
+   "hero_net_chips": 1780
+  }
+ ],
+ "bluffer_high|turn|pair|call": [
+  {
+   "match": "seed602_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 9,
+   "hero": [
+    "Ad",
+    "2c"
+   ],
+   "opp": [
+    "4c",
+    "6s"
+   ],
+   "board": [
+    "Kc",
+    "Th",
+    "Jd",
+    "Js"
+   ],
+   "pot": 3040,
+   "owed": 960,
+   "action": "call",
+   "hero_net_chips": 2000
+  },
+  {
+   "match": "seed615_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 34,
+   "hero": [
+    "8h",
+    "6s"
+   ],
+   "opp": [
+    "Ad",
+    "4s"
+   ],
+   "board": [
+    "Tc",
+    "9d",
+    "As",
+    "2h"
+   ],
+   "pot": 1288,
+   "owed": 368,
+   "action": "call",
+   "hero_net_chips": -828
+  },
+  {
+   "match": "seed601_order2.jsonl",
+   "setting": "standard",
+   "hand": 27,
+   "hero": [
+    "Qc",
+    "9d"
+   ],
+   "opp": [
+    "6c",
+    "Ad"
+   ],
+   "board": [
+    "7d",
+    "Th",
+    "As",
+    "Kd"
+   ],
+   "pot": 1260,
+   "owed": 360,
+   "action": "call",
+   "hero_net_chips": 1944
+  }
+ ],
+ "bluffer_high|turn|pair|fold": [
+  {
+   "match": "seed602_order2.jsonl",
+   "setting": "flat10bb",
+   "hand": 4,
+   "hero": [
+    "2c",
+    "Ad"
+   ],
+   "opp": [
+    "8s",
+    "Ah"
+   ],
+   "board": [
+    "Ts",
+    "3s",
+    "Kh",
+    "3c"
+   ],
+   "pot": 3040,
+   "owed": 960,
+   "action": "fold",
+   "hero_net_chips": -1040
+  },
+  {
+   "match": "seed610_order2.jsonl",
+   "setting": "flat10bb",
+   "hand": 6,
+   "hero": [
+    "9h",
+    "Kc"
+   ],
+   "opp": [
+    "4d",
+    "Ac"
+   ],
+   "board": [
+    "As",
+    "2s",
+    "Js",
+    "3h"
+   ],
+   "pot": 2716,
+   "owed": 844,
+   "action": "fold",
+   "hero_net_chips": -936
+  },
+  {
+   "match": "seed615_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 16,
+   "hero": [
+    "Jh",
+    "6h"
+   ],
+   "opp": [
+    "9s",
+    "Th"
+   ],
+   "board": [
+    "8s",
+    "7s",
+    "3c",
+    "Tc"
+   ],
+   "pot": 1288,
+   "owed": 368,
+   "action": "fold",
+   "hero_net_chips": -460
+  }
+ ],
+ "bluffer_high|flop|twopair+|raise": [
+  {
+   "match": "seed605_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 11,
+   "hero": [
+    "2s",
+    "Jc"
+   ],
+   "opp": [
+    "2c",
+    "4c"
+   ],
+   "board": [
+    "Jd",
+    "2h",
+    "Js"
+   ],
+   "pot": 1527,
+   "owed": 607,
+   "action": "raise",
+   "hero_net_chips": 1860
+  },
+  {
+   "match": "seed601_order1.jsonl",
+   "setting": "standard",
+   "hand": 30,
+   "hero": [
+    "Qc",
+    "8s"
+   ],
+   "opp": [
+    "7c",
+    "8c"
+   ],
+   "board": [
+    "9h",
+    "Jd",
+    "Tc"
+   ],
+   "pot": 1580,
+   "owed": 480,
+   "action": "raise",
+   "hero_net_chips": 8958
+  },
+  {
+   "match": "seed601_order1.jsonl",
+   "setting": "standard",
+   "hand": 30,
+   "hero": [
+    "Qc",
+    "8s"
+   ],
+   "opp": [
+    "7c",
+    "8c"
+   ],
+   "board": [
+    "9h",
+    "Jd",
+    "Tc"
+   ],
+   "pot": 4749,
+   "owed": 1571,
+   "action": "raise",
+   "hero_net_chips": 8958
+  }
+ ],
+ "bluffer_high|turn|twopair+|call": [
+  {
+   "match": "seed605_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 11,
+   "hero": [
+    "2s",
+    "Jc"
+   ],
+   "opp": [
+    "2c",
+    "4c"
+   ],
+   "board": [
+    "Jd",
+    "2h",
+    "Js",
+    "5s"
+   ],
+   "pot": 3987,
+   "owed": 293,
+   "action": "call",
+   "hero_net_chips": 1860
+  },
+  {
+   "match": "seed606_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 10,
+   "hero": [
+    "Qh",
+    "8h"
+   ],
+   "opp": [
+    "Kd",
+    "Kc"
+   ],
+   "board": [
+    "5c",
+    "Tc",
+    "Ts",
+    "Js"
+   ],
+   "pot": 3078,
+   "owed": 666,
+   "action": "call",
+   "hero_net_chips": -1872
+  },
+  {
+   "match": "seed606_order2.jsonl",
+   "setting": "flat10bb",
+   "hand": 0,
+   "hero": [
+    "Qc",
+    "4h"
+   ],
+   "opp": [
+    "9s",
+    "6s"
+   ],
+   "board": [
+    "Kh",
+    "6c",
+    "Ad",
+    "Kd"
+   ],
+   "pot": 1527,
+   "owed": 607,
+   "action": "call",
+   "hero_net_chips": -1067
+  }
+ ],
+ "bluffer_high|flop|pair|call": [
+  {
+   "match": "seed606_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 2,
+   "hero": [
+    "7h",
+    "Qh"
+   ],
+   "opp": [
+    "Kh",
+    "Jc"
+   ],
+   "board": [
+    "5s",
+    "Jh",
+    "7s"
+   ],
+   "pot": 1456,
+   "owed": 416,
+   "action": "call",
+   "hero_net_chips": -936
+  },
+  {
+   "match": "seed607_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 1,
+   "hero": [
+    "4c",
+    "4h"
+   ],
+   "opp": [
+    "Ah",
+    "Ad"
+   ],
+   "board": [
+    "2c",
+    "Kh",
+    "5h"
+   ],
+   "pot": 3220,
+   "owed": 540,
+   "action": "call",
+   "hero_net_chips": -1880
+  },
+  {
+   "match": "seed607_order2.jsonl",
+   "setting": "flat10bb",
+   "hand": 2,
+   "hero": [
+    "Kh",
+    "Ad"
+   ],
+   "opp": [
+    "Qd",
+    "As"
+   ],
+   "board": [
+    "3s",
+    "4d",
+    "Qs"
+   ],
+   "pot": 1288,
+   "owed": 368,
+   "action": "call",
+   "hero_net_chips": -828
+  }
+ ],
+ "bluffer_high|flop|twopair+|call": [
+  {
+   "match": "seed606_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 10,
+   "hero": [
+    "Qh",
+    "8h"
+   ],
+   "opp": [
+    "Kd",
+    "Kc"
+   ],
+   "board": [
+    "5c",
+    "Tc",
+    "Ts"
+   ],
+   "pot": 1726,
+   "owed": 686,
+   "action": "call",
+   "hero_net_chips": -1872
+  },
+  {
+   "match": "seed614_order2.jsonl",
+   "setting": "flat10bb",
+   "hand": 6,
+   "hero": [
+    "7d",
+    "Kc"
+   ],
+   "opp": [
+    "2d",
+    "Ac"
+   ],
+   "board": [
+    "2s",
+    "Ad",
+    "Ks"
+   ],
+   "pot": 1527,
+   "owed": 607,
+   "action": "call",
+   "hero_net_chips": -1600
+  },
+  {
+   "match": "seed618_order2.jsonl",
+   "setting": "flat10bb",
+   "hand": 6,
+   "hero": [
+    "Kd",
+    "5c"
+   ],
+   "opp": [
+    "Tc",
+    "Td"
+   ],
+   "board": [
+    "3d",
+    "Ts",
+    "6d"
+   ],
+   "pot": 1288,
+   "owed": 368,
+   "action": "call",
+   "hero_net_chips": -828
+  }
+ ],
+ "bluffer_high|river|twopair+|fold": [
+  {
+   "match": "seed606_order2.jsonl",
+   "setting": "flat10bb",
+   "hand": 0,
+   "hero": [
+    "Qc",
+    "4h"
+   ],
+   "opp": [
+    "9s",
+    "6s"
+   ],
+   "board": [
+    "Kh",
+    "6c",
+    "Ad",
+    "Kd",
+    "5c"
+   ],
+   "pot": 3067,
+   "owed": 933,
+   "action": "fold",
+   "hero_net_chips": -1067
+  },
+  {
+   "match": "seed607_order2.jsonl",
+   "setting": "flat10bb",
+   "hand": 2,
+   "hero": [
+    "Kh",
+    "Ad"
+   ],
+   "opp": [
+    "Qd",
+    "As"
+   ],
+   "board": [
+    "3s",
+    "4d",
+    "Qs",
+    "7s",
+    "3d"
+   ],
+   "pot": 2428,
+   "owed": 772,
+   "action": "fold",
+   "hero_net_chips": -828
+  },
+  {
+   "match": "seed608_order2.jsonl",
+   "setting": "flat10bb",
+   "hand": 7,
+   "hero": [
+    "5h",
+    "Kc"
+   ],
+   "opp": [
+    "Ac",
+    "8c"
+   ],
+   "board": [
+    "Th",
+    "8s",
+    "6s",
+    "2s",
+    "6h"
+   ],
+   "pot": 1527,
+   "owed": 607,
+   "action": "fold",
+   "hero_net_chips": -460
+  }
+ ],
+ "bluffer_high|river|twopair+|call": [
+  {
+   "match": "seed608_order2.jsonl",
+   "setting": "flat10bb",
+   "hand": 5,
+   "hero": [
+    "3c",
+    "3h"
+   ],
+   "opp": [
+    "4c",
+    "Kc"
+   ],
+   "board": [
+    "7d",
+    "7c",
+    "Qd",
+    "Qc",
+    "Qs"
+   ],
+   "pot": 1656,
+   "owed": 736,
+   "action": "call",
+   "hero_net_chips": 0
+  },
+  {
+   "match": "seed601_order2.jsonl",
+   "setting": "standard",
+   "hand": 61,
+   "hero": [
+    "4h",
+    "Kh"
+   ],
+   "opp": [
+    "Qd",
+    "Ad"
+   ],
+   "board": [
+    "Jd",
+    "5s",
+    "7c",
+    "4d",
+    "Kd"
+   ],
+   "pot": 3780,
+   "owed": 1680,
+   "action": "call",
+   "hero_net_chips": -2730
+  },
+  {
+   "match": "seed602_order1.jsonl",
+   "setting": "standard",
+   "hand": 28,
+   "hero": [
+    "Ac",
+    "7h"
+   ],
+   "opp": [
+    "Th",
+    "Jd"
+   ],
+   "board": [
+    "Qh",
+    "4h",
+    "4d",
+    "8h",
+    "2h"
+   ],
+   "pot": 792,
+   "owed": 352,
+   "action": "call",
+   "hero_net_chips": -572
+  }
+ ],
+ "bluffer_high|river|air|fold": [
+  {
+   "match": "seed611_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 0,
+   "hero": [
+    "Tc",
+    "9s"
+   ],
+   "opp": [
+    "7h",
+    "4h"
+   ],
+   "board": [
+    "3c",
+    "Js",
+    "Kd",
+    "6s",
+    "2h"
+   ],
+   "pot": 1656,
+   "owed": 736,
+   "action": "fold",
+   "hero_net_chips": -460
+  },
+  {
+   "match": "seed615_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 6,
+   "hero": [
+    "4h",
+    "Kd"
+   ],
+   "opp": [
+    "Kc",
+    "7c"
+   ],
+   "board": [
+    "9s",
+    "Qd",
+    "8d",
+    "5h",
+    "Js"
+   ],
+   "pot": 1656,
+   "owed": 736,
+   "action": "fold",
+   "hero_net_chips": -460
+  },
+  {
+   "match": "seed602_order1.jsonl",
+   "setting": "standard",
+   "hand": 13,
+   "hero": [
+    "As",
+    "3s"
+   ],
+   "opp": [
+    "Tc",
+    "7s"
+   ],
+   "board": [
+    "Ks",
+    "3d",
+    "2c",
+    "8d",
+    "5d"
+   ],
+   "pot": 2668,
+   "owed": 1508,
+   "action": "fold",
+   "hero_net_chips": -580
+  }
+ ],
+ "bluffer_high|turn|air|call": [
+  {
+   "match": "seed611_order2.jsonl",
+   "setting": "flat10bb",
+   "hand": 31,
+   "hero": [
+    "Ah",
+    "8c"
+   ],
+   "opp": [
+    "Jh",
+    "9s"
+   ],
+   "board": [
+    "Td",
+    "4s",
+    "8h",
+    "Ac"
+   ],
+   "pot": 2907,
+   "owed": 883,
+   "action": "call",
+   "hero_net_chips": 1888
+  },
+  {
+   "match": "seed613_order2.jsonl",
+   "setting": "flat10bb",
+   "hand": 7,
+   "hero": [
+    "7h",
+    "Ad"
+   ],
+   "opp": [
+    "9h",
+    "8h"
+   ],
+   "board": [
+    "5h",
+    "6d",
+    "4d",
+    "Qs"
+   ],
+   "pot": 2872,
+   "owed": 688,
+   "action": "call",
+   "hero_net_chips": 1780
+  },
+  {
+   "match": "seed601_order1.jsonl",
+   "setting": "standard",
+   "hand": 36,
+   "hero": [
+    "3h",
+    "3d"
+   ],
+   "opp": [
+    "Ts",
+    "Js"
+   ],
+   "board": [
+    "2h",
+    "4d",
+    "9s",
+    "Qd"
+   ],
+   "pot": 1550,
+   "owed": 550,
+   "action": "call",
+   "hero_net_chips": 2730
+  }
+ ],
+ "bluffer_high|turn|air|fold": [
+  {
+   "match": "seed614_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 16,
+   "hero": [
+    "4s",
+    "Ah"
+   ],
+   "opp": [
+    "Ks",
+    "3s"
+   ],
+   "board": [
+    "Tc",
+    "6c",
+    "9s",
+    "2c"
+   ],
+   "pot": 2840,
+   "owed": 760,
+   "action": "fold",
+   "hero_net_chips": -1040
+  },
+  {
+   "match": "seed615_order2.jsonl",
+   "setting": "flat10bb",
+   "hand": 6,
+   "hero": [
+    "Kc",
+    "7c"
+   ],
+   "opp": [
+    "4h",
+    "Kd"
+   ],
+   "board": [
+    "9s",
+    "Qd",
+    "8d",
+    "5h"
+   ],
+   "pot": 2980,
+   "owed": 900,
+   "action": "fold",
+   "hero_net_chips": -1040
+  },
+  {
+   "match": "seed603_order2.jsonl",
+   "setting": "standard",
+   "hand": 20,
+   "hero": [
+    "Qc",
+    "8c"
+   ],
+   "opp": [
+    "Qd",
+    "Ks"
+   ],
+   "board": [
+    "6h",
+    "As",
+    "3h",
+    "9h"
+   ],
+   "pot": 1660,
+   "owed": 660,
+   "action": "fold",
+   "hero_net_chips": -500
+  }
+ ],
+ "bluffer_high|flop|twopair+|fold": [
+  {
+   "match": "seed615_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 18,
+   "hero": [
+    "2h",
+    "Jc"
+   ],
+   "opp": [
+    "8d",
+    "9h"
+   ],
+   "board": [
+    "9d",
+    "6s",
+    "8h"
+   ],
+   "pot": 1527,
+   "owed": 607,
+   "action": "fold",
+   "hero_net_chips": -460
+  },
+  {
+   "match": "seed609_order2.jsonl",
+   "setting": "standard",
+   "hand": 110,
+   "hero": [
+    "Ks",
+    "3h"
+   ],
+   "opp": [
+    "8c",
+    "Qd"
+   ],
+   "board": [
+    "Qc",
+    "9s",
+    "8d"
+   ],
+   "pot": 3452,
+   "owed": 1372,
+   "action": "fold",
+   "hero_net_chips": -1040
+  },
+  {
+   "match": "seed613_order1.jsonl",
+   "setting": "standard",
+   "hand": 107,
+   "hero": [
+    "7c",
+    "8c"
+   ],
+   "opp": [
+    "6s",
+    "6h"
+   ],
+   "board": [
+    "5d",
+    "3h",
+    "3d"
+   ],
+   "pot": 3054,
+   "owed": 1214,
+   "action": "fold",
+   "hero_net_chips": -920
+  }
+ ],
+ "bluffer_high|river|air|call": [
+  {
+   "match": "seed617_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 0,
+   "hero": [
+    "4s",
+    "4h"
+   ],
+   "opp": [
+    "6c",
+    "Kc"
+   ],
+   "board": [
+    "Tc",
+    "Jh",
+    "9d",
+    "7h",
+    "4d"
+   ],
+   "pot": 1656,
+   "owed": 736,
+   "action": "call",
+   "hero_net_chips": 1196
+  },
+  {
+   "match": "seed601_order1.jsonl",
+   "setting": "standard",
+   "hand": 17,
+   "hero": [
+    "Qh",
+    "9h"
+   ],
+   "opp": [
+    "8h",
+    "Ah"
+   ],
+   "board": [
+    "Ks",
+    "5h",
+    "2h",
+    "7s",
+    "Qc"
+   ],
+   "pot": 396,
+   "owed": 176,
+   "action": "call",
+   "hero_net_chips": 286
+  },
+  {
+   "match": "seed609_order2.jsonl",
+   "setting": "standard",
+   "hand": 36,
+   "hero": [
+    "As",
+    "Kc"
+   ],
+   "opp": [
+    "3h",
+    "Ah"
+   ],
+   "board": [
+    "8d",
+    "Js",
+    "9c",
+    "4c",
+    "Kh"
+   ],
+   "pot": 3150,
+   "owed": 1400,
+   "action": "call",
+   "hero_net_chips": 2275
+  }
+ ],
+ "bluffer_high|turn|twopair+|fold": [
+  {
+   "match": "seed618_order2.jsonl",
+   "setting": "flat10bb",
+   "hand": 6,
+   "hero": [
+    "Kd",
+    "5c"
+   ],
+   "opp": [
+    "Tc",
+    "Td"
+   ],
+   "board": [
+    "3d",
+    "Ts",
+    "6d",
+    "3h"
+   ],
+   "pot": 2428,
+   "owed": 772,
+   "action": "fold",
+   "hero_net_chips": -828
+  },
+  {
+   "match": "seed602_order2.jsonl",
+   "setting": "standard",
+   "hand": 43,
+   "hero": [
+    "As",
+    "4d"
+   ],
+   "opp": [
+    "Kd",
+    "Jc"
+   ],
+   "board": [
+    "Kc",
+    "8c",
+    "8d",
+    "2c"
+   ],
+   "pot": 2539,
+   "owed": 1009,
+   "action": "fold",
+   "hero_net_chips": -765
+  },
+  {
+   "match": "seed602_order2.jsonl",
+   "setting": "standard",
+   "hand": 49,
+   "hero": [
+    "8c",
+    "6s"
+   ],
+   "opp": [
+    "4d",
+    "4h"
+   ],
+   "board": [
+    "4c",
+    "Jc",
+    "Kh",
+    "Ks"
+   ],
+   "pot": 924,
+   "owed": 264,
+   "action": "fold",
+   "hero_net_chips": -330
+  }
+ ],
+ "bluffer_low|river|pair|fold": [
+  {
+   "match": "seed601_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 2,
+   "hero": [
+    "Ad",
+    "3d"
+   ],
+   "opp": [
+    "7s",
+    "7h"
+   ],
+   "board": [
+    "9c",
+    "Kc",
+    "Qs",
+    "4s",
+    "6d"
+   ],
+   "pot": 1383,
+   "owed": 343,
+   "action": "fold",
+   "hero_net_chips": -520
+  },
+  {
+   "match": "seed602_order2.jsonl",
+   "setting": "flat10bb",
+   "hand": 4,
+   "hero": [
+    "2c",
+    "Ad"
+   ],
+   "opp": [
+    "8s",
+    "Ah"
+   ],
+   "board": [
+    "Ts",
+    "3s",
+    "Kh",
+    "3c",
+    "4d"
+   ],
+   "pot": 1872,
+   "owed": 832,
+   "action": "fold",
+   "hero_net_chips": -520
+  },
+  {
+   "match": "seed610_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 8,
+   "hero": [
+    "6c",
+    "Ac"
+   ],
+   "opp": [
+    "7d",
+    "4d"
+   ],
+   "board": [
+    "8d",
+    "Jh",
+    "Kc",
+    "Js",
+    "Tc"
+   ],
+   "pot": 1656,
+   "owed": 736,
+   "action": "fold",
+   "hero_net_chips": -460
+  }
+ ],
+ "bluffer_low|flop|air|call": [
+  {
+   "match": "seed602_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 9,
+   "hero": [
+    "Ad",
+    "2c"
+   ],
+   "opp": [
+    "4c",
+    "6s"
+   ],
+   "board": [
+    "Kc",
+    "Th",
+    "Jd"
+   ],
+   "pot": 1560,
+   "owed": 520,
+   "action": "call",
+   "hero_net_chips": 2000
+  },
+  {
+   "match": "seed613_order2.jsonl",
+   "setting": "flat10bb",
+   "hand": 7,
+   "hero": [
+    "7h",
+    "Ad"
+   ],
+   "opp": [
+    "9h",
+    "8h"
+   ],
+   "board": [
+    "5h",
+    "6d",
+    "4d"
+   ],
+   "pot": 1612,
+   "owed": 572,
+   "action": "call",
+   "hero_net_chips": 1780
+  },
+  {
+   "match": "seed601_order2.jsonl",
+   "setting": "standard",
+   "hand": 17,
+   "hero": [
+    "8h",
+    "Ah"
+   ],
+   "opp": [
+    "Qh",
+    "9h"
+   ],
+   "board": [
+    "Ks",
+    "5h",
+    "2h"
+   ],
+   "pot": 387,
+   "owed": 137,
+   "action": "call",
+   "hero_net_chips": -550
+  }
+ ],
+ "bluffer_low|turn|pair|call": [
+  {
+   "match": "seed602_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 9,
+   "hero": [
+    "Ad",
+    "2c"
+   ],
+   "opp": [
+    "4c",
+    "6s"
+   ],
+   "board": [
+    "Kc",
+    "Th",
+    "Jd",
+    "Js"
+   ],
+   "pot": 3040,
+   "owed": 960,
+   "action": "call",
+   "hero_net_chips": 2000
+  },
+  {
+   "match": "seed615_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 34,
+   "hero": [
+    "8h",
+    "6s"
+   ],
+   "opp": [
+    "Ad",
+    "4s"
+   ],
+   "board": [
+    "Tc",
+    "9d",
+    "As",
+    "2h"
+   ],
+   "pot": 1288,
+   "owed": 368,
+   "action": "call",
+   "hero_net_chips": -828
+  },
+  {
+   "match": "seed601_order2.jsonl",
+   "setting": "standard",
+   "hand": 27,
+   "hero": [
+    "Qc",
+    "9d"
+   ],
+   "opp": [
+    "6c",
+    "Ad"
+   ],
+   "board": [
+    "7d",
+    "Th",
+    "As",
+    "Kd"
+   ],
+   "pot": 1260,
+   "owed": 360,
+   "action": "call",
+   "hero_net_chips": 1944
+  }
+ ],
+ "bluffer_low|flop|pair|call": [
+  {
+   "match": "seed602_order2.jsonl",
+   "setting": "flat10bb",
+   "hand": 28,
+   "hero": [
+    "Th",
+    "Jd"
+   ],
+   "opp": [
+    "Ac",
+    "7h"
+   ],
+   "board": [
+    "Qh",
+    "4h",
+    "4d"
+   ],
+   "pot": 1560,
+   "owed": 520,
+   "action": "call",
+   "hero_net_chips": 1900
+  },
+  {
+   "match": "seed606_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 2,
+   "hero": [
+    "7h",
+    "Qh"
+   ],
+   "opp": [
+    "Kh",
+    "Jc"
+   ],
+   "board": [
+    "5s",
+    "Jh",
+    "7s"
+   ],
+   "pot": 1456,
+   "owed": 416,
+   "action": "call",
+   "hero_net_chips": -936
+  },
+  {
+   "match": "seed607_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 1,
+   "hero": [
+    "4c",
+    "4h"
+   ],
+   "opp": [
+    "Ah",
+    "Ad"
+   ],
+   "board": [
+    "2c",
+    "Kh",
+    "5h"
+   ],
+   "pot": 3220,
+   "owed": 540,
+   "action": "call",
+   "hero_net_chips": -1880
+  }
+ ],
+ "bluffer_low|flop|twopair+|raise": [
+  {
+   "match": "seed605_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 11,
+   "hero": [
+    "2s",
+    "Jc"
+   ],
+   "opp": [
+    "2c",
+    "4c"
+   ],
+   "board": [
+    "Jd",
+    "2h",
+    "Js"
+   ],
+   "pot": 1527,
+   "owed": 607,
+   "action": "raise",
+   "hero_net_chips": 1860
+  },
+  {
+   "match": "seed601_order1.jsonl",
+   "setting": "standard",
+   "hand": 30,
+   "hero": [
+    "Qc",
+    "8s"
+   ],
+   "opp": [
+    "7c",
+    "8c"
+   ],
+   "board": [
+    "9h",
+    "Jd",
+    "Tc"
+   ],
+   "pot": 1580,
+   "owed": 480,
+   "action": "raise",
+   "hero_net_chips": 9164
+  },
+  {
+   "match": "seed601_order1.jsonl",
+   "setting": "standard",
+   "hand": 30,
+   "hero": [
+    "Qc",
+    "8s"
+   ],
+   "opp": [
+    "7c",
+    "8c"
+   ],
+   "board": [
+    "9h",
+    "Jd",
+    "Tc"
+   ],
+   "pot": 4749,
+   "owed": 1571,
+   "action": "raise",
+   "hero_net_chips": 9164
+  }
+ ],
+ "bluffer_low|turn|twopair+|call": [
+  {
+   "match": "seed605_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 11,
+   "hero": [
+    "2s",
+    "Jc"
+   ],
+   "opp": [
+    "2c",
+    "4c"
+   ],
+   "board": [
+    "Jd",
+    "2h",
+    "Js",
+    "5s"
+   ],
+   "pot": 3987,
+   "owed": 293,
+   "action": "call",
+   "hero_net_chips": 1860
+  },
+  {
+   "match": "seed606_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 10,
+   "hero": [
+    "Qh",
+    "8h"
+   ],
+   "opp": [
+    "Kd",
+    "Kc"
+   ],
+   "board": [
+    "5c",
+    "Tc",
+    "Ts",
+    "Js"
+   ],
+   "pot": 3078,
+   "owed": 666,
+   "action": "call",
+   "hero_net_chips": -1872
+  },
+  {
+   "match": "seed606_order2.jsonl",
+   "setting": "flat10bb",
+   "hand": 0,
+   "hero": [
+    "Qc",
+    "4h"
+   ],
+   "opp": [
+    "9s",
+    "6s"
+   ],
+   "board": [
+    "Kh",
+    "6c",
+    "Ad",
+    "Kd"
+   ],
+   "pot": 1527,
+   "owed": 607,
+   "action": "call",
+   "hero_net_chips": -1067
+  }
+ ],
+ "bluffer_low|flop|twopair+|call": [
+  {
+   "match": "seed606_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 10,
+   "hero": [
+    "Qh",
+    "8h"
+   ],
+   "opp": [
+    "Kd",
+    "Kc"
+   ],
+   "board": [
+    "5c",
+    "Tc",
+    "Ts"
+   ],
+   "pot": 1726,
+   "owed": 686,
+   "action": "call",
+   "hero_net_chips": -1872
+  },
+  {
+   "match": "seed614_order2.jsonl",
+   "setting": "flat10bb",
+   "hand": 6,
+   "hero": [
+    "7d",
+    "Kc"
+   ],
+   "opp": [
+    "2d",
+    "Ac"
+   ],
+   "board": [
+    "2s",
+    "Ad",
+    "Ks"
+   ],
+   "pot": 1527,
+   "owed": 607,
+   "action": "call",
+   "hero_net_chips": -1600
+  },
+  {
+   "match": "seed618_order2.jsonl",
+   "setting": "flat10bb",
+   "hand": 6,
+   "hero": [
+    "Kd",
+    "5c"
+   ],
+   "opp": [
+    "Tc",
+    "Td"
+   ],
+   "board": [
+    "3d",
+    "Ts",
+    "6d"
+   ],
+   "pot": 1288,
+   "owed": 368,
+   "action": "call",
+   "hero_net_chips": -828
+  }
+ ],
+ "bluffer_low|river|twopair+|fold": [
+  {
+   "match": "seed606_order2.jsonl",
+   "setting": "flat10bb",
+   "hand": 0,
+   "hero": [
+    "Qc",
+    "4h"
+   ],
+   "opp": [
+    "9s",
+    "6s"
+   ],
+   "board": [
+    "Kh",
+    "6c",
+    "Ad",
+    "Kd",
+    "5c"
+   ],
+   "pot": 3067,
+   "owed": 933,
+   "action": "fold",
+   "hero_net_chips": -1067
+  },
+  {
+   "match": "seed607_order2.jsonl",
+   "setting": "flat10bb",
+   "hand": 2,
+   "hero": [
+    "Kh",
+    "Ad"
+   ],
+   "opp": [
+    "Qd",
+    "As"
+   ],
+   "board": [
+    "3s",
+    "4d",
+    "Qs",
+    "7s",
+    "3d"
+   ],
+   "pot": 2428,
+   "owed": 772,
+   "action": "fold",
+   "hero_net_chips": -828
+  },
+  {
+   "match": "seed608_order2.jsonl",
+   "setting": "flat10bb",
+   "hand": 7,
+   "hero": [
+    "5h",
+    "Kc"
+   ],
+   "opp": [
+    "Ac",
+    "8c"
+   ],
+   "board": [
+    "Th",
+    "8s",
+    "6s",
+    "2s",
+    "6h"
+   ],
+   "pot": 1527,
+   "owed": 607,
+   "action": "fold",
+   "hero_net_chips": -460
+  }
+ ],
+ "bluffer_low|river|twopair+|call": [
+  {
+   "match": "seed608_order2.jsonl",
+   "setting": "flat10bb",
+   "hand": 5,
+   "hero": [
+    "3c",
+    "3h"
+   ],
+   "opp": [
+    "4c",
+    "Kc"
+   ],
+   "board": [
+    "7d",
+    "7c",
+    "Qd",
+    "Qc",
+    "Qs"
+   ],
+   "pot": 1656,
+   "owed": 736,
+   "action": "call",
+   "hero_net_chips": 0
+  },
+  {
+   "match": "seed601_order2.jsonl",
+   "setting": "standard",
+   "hand": 61,
+   "hero": [
+    "4h",
+    "Kh"
+   ],
+   "opp": [
+    "Qd",
+    "Ad"
+   ],
+   "board": [
+    "Jd",
+    "5s",
+    "7c",
+    "4d",
+    "Kd"
+   ],
+   "pot": 3780,
+   "owed": 1680,
+   "action": "call",
+   "hero_net_chips": -2730
+  },
+  {
+   "match": "seed602_order1.jsonl",
+   "setting": "standard",
+   "hand": 28,
+   "hero": [
+    "Ac",
+    "7h"
+   ],
+   "opp": [
+    "Th",
+    "Jd"
+   ],
+   "board": [
+    "Qh",
+    "4h",
+    "4d",
+    "8h",
+    "2h"
+   ],
+   "pot": 792,
+   "owed": 352,
+   "action": "call",
+   "hero_net_chips": -572
+  }
+ ],
+ "bluffer_low|turn|pair|fold": [
+  {
+   "match": "seed610_order2.jsonl",
+   "setting": "flat10bb",
+   "hand": 6,
+   "hero": [
+    "9h",
+    "Kc"
+   ],
+   "opp": [
+    "4d",
+    "Ac"
+   ],
+   "board": [
+    "As",
+    "2s",
+    "Js",
+    "3h"
+   ],
+   "pot": 2716,
+   "owed": 844,
+   "action": "fold",
+   "hero_net_chips": -936
+  },
+  {
+   "match": "seed615_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 16,
+   "hero": [
+    "Jh",
+    "6h"
+   ],
+   "opp": [
+    "9s",
+    "Th"
+   ],
+   "board": [
+    "8s",
+    "7s",
+    "3c",
+    "Tc"
+   ],
+   "pot": 1288,
+   "owed": 368,
+   "action": "fold",
+   "hero_net_chips": -460
+  },
+  {
+   "match": "seed602_order1.jsonl",
+   "setting": "standard",
+   "hand": 7,
+   "hero": [
+    "Js",
+    "3s"
+   ],
+   "opp": [
+    "Ac",
+    "7h"
+   ],
+   "board": [
+    "6d",
+    "2s",
+    "2d",
+    "Kh"
+   ],
+   "pot": 830,
+   "owed": 330,
+   "action": "fold",
+   "hero_net_chips": -250
+  }
+ ],
+ "bluffer_low|turn|air|call": [
+  {
+   "match": "seed613_order2.jsonl",
+   "setting": "flat10bb",
+   "hand": 7,
+   "hero": [
+    "7h",
+    "Ad"
+   ],
+   "opp": [
+    "9h",
+    "8h"
+   ],
+   "board": [
+    "5h",
+    "6d",
+    "4d",
+    "Qs"
+   ],
+   "pot": 2872,
+   "owed": 688,
+   "action": "call",
+   "hero_net_chips": 1780
+  },
+  {
+   "match": "seed601_order1.jsonl",
+   "setting": "standard",
+   "hand": 36,
+   "hero": [
+    "3h",
+    "3d"
+   ],
+   "opp": [
+    "Ts",
+    "Js"
+   ],
+   "board": [
+    "2h",
+    "4d",
+    "9s",
+    "Qd"
+   ],
+   "pot": 775,
+   "owed": 275,
+   "action": "call",
+   "hero_net_chips": 1365
+  },
+  {
+   "match": "seed601_order2.jsonl",
+   "setting": "standard",
+   "hand": 17,
+   "hero": [
+    "8h",
+    "Ah"
+   ],
+   "opp": [
+    "Qh",
+    "9h"
+   ],
+   "board": [
+    "Ks",
+    "5h",
+    "2h",
+    "7s"
+   ],
+   "pot": 812,
+   "owed": 288,
+   "action": "call",
+   "hero_net_chips": -550
+  }
+ ],
+ "bluffer_low|river|air|fold": [
+  {
+   "match": "seed615_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 6,
+   "hero": [
+    "4h",
+    "Kd"
+   ],
+   "opp": [
+    "Kc",
+    "7c"
+   ],
+   "board": [
+    "9s",
+    "Qd",
+    "8d",
+    "5h",
+    "Js"
+   ],
+   "pot": 1656,
+   "owed": 736,
+   "action": "fold",
+   "hero_net_chips": -460
+  },
+  {
+   "match": "seed615_order2.jsonl",
+   "setting": "flat10bb",
+   "hand": 6,
+   "hero": [
+    "Kc",
+    "7c"
+   ],
+   "opp": [
+    "4h",
+    "Kd"
+   ],
+   "board": [
+    "9s",
+    "Qd",
+    "8d",
+    "5h",
+    "Js"
+   ],
+   "pot": 1872,
+   "owed": 832,
+   "action": "fold",
+   "hero_net_chips": -520
+  },
+  {
+   "match": "seed606_order2.jsonl",
+   "setting": "standard",
+   "hand": 33,
+   "hero": [
+    "8s",
+    "Ks"
+   ],
+   "opp": [
+    "Kd",
+    "4h"
+   ],
+   "board": [
+    "Js",
+    "Qc",
+    "8c",
+    "Tc",
+    "7c"
+   ],
+   "pot": 900,
+   "owed": 400,
+   "action": "fold",
+   "hero_net_chips": -250
+  }
+ ],
+ "bluffer_low|flop|twopair+|fold": [
+  {
+   "match": "seed615_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 18,
+   "hero": [
+    "2h",
+    "Jc"
+   ],
+   "opp": [
+    "8d",
+    "9h"
+   ],
+   "board": [
+    "9d",
+    "6s",
+    "8h"
+   ],
+   "pot": 1527,
+   "owed": 607,
+   "action": "fold",
+   "hero_net_chips": -460
+  },
+  {
+   "match": "seed602_order1.jsonl",
+   "setting": "standard",
+   "hand": 20,
+   "hero": [
+    "Kc",
+    "Qh"
+   ],
+   "opp": [
+    "7s",
+    "7d"
+   ],
+   "board": [
+    "9c",
+    "7c",
+    "8h"
+   ],
+   "pot": 730,
+   "owed": 290,
+   "action": "fold",
+   "hero_net_chips": -220
+  },
+  {
+   "match": "seed607_order1.jsonl",
+   "setting": "standard",
+   "hand": 120,
+   "hero": [
+    "5s",
+    "Js"
+   ],
+   "opp": [
+    "6s",
+    "Kd"
+   ],
+   "board": [
+    "Th",
+    "6d",
+    "Kc"
+   ],
+   "pot": 5179,
+   "owed": 2059,
+   "action": "fold",
+   "hero_net_chips": -1560
+  }
+ ],
+ "bluffer_low|turn|twopair+|fold": [
+  {
+   "match": "seed618_order2.jsonl",
+   "setting": "flat10bb",
+   "hand": 6,
+   "hero": [
+    "Kd",
+    "5c"
+   ],
+   "opp": [
+    "Tc",
+    "Td"
+   ],
+   "board": [
+    "3d",
+    "Ts",
+    "6d",
+    "3h"
+   ],
+   "pot": 2428,
+   "owed": 772,
+   "action": "fold",
+   "hero_net_chips": -828
+  },
+  {
+   "match": "seed601_order1.jsonl",
+   "setting": "standard",
+   "hand": 18,
+   "hero": [
+    "Js",
+    "Qd"
+   ],
+   "opp": [
+    "Tc",
+    "Th"
+   ],
+   "board": [
+    "5h",
+    "8s",
+    "8c",
+    "Ks"
+   ],
+   "pot": 962,
+   "owed": 382,
+   "action": "fold",
+   "hero_net_chips": -290
+  },
+  {
+   "match": "seed602_order1.jsonl",
+   "setting": "standard",
+   "hand": 18,
+   "hero": [
+    "Jd",
+    "5d"
+   ],
+   "opp": [
+    "5c",
+    "6s"
+   ],
+   "board": [
+    "7c",
+    "Qs",
+    "3h",
+    "4d"
+   ],
+   "pot": 365,
+   "owed": 145,
+   "action": "fold",
+   "hero_net_chips": -110
+  }
+ ],
+ "bluffer_mid|river|pair|fold": [
+  {
+   "match": "seed601_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 2,
+   "hero": [
+    "Ad",
+    "3d"
+   ],
+   "opp": [
+    "7s",
+    "7h"
+   ],
+   "board": [
+    "9c",
+    "Kc",
+    "Qs",
+    "4s",
+    "6d"
+   ],
+   "pot": 1383,
+   "owed": 343,
+   "action": "fold",
+   "hero_net_chips": -520
+  },
+  {
+   "match": "seed602_order2.jsonl",
+   "setting": "flat10bb",
+   "hand": 4,
+   "hero": [
+    "2c",
+    "Ad"
+   ],
+   "opp": [
+    "8s",
+    "Ah"
+   ],
+   "board": [
+    "Ts",
+    "3s",
+    "Kh",
+    "3c",
+    "4d"
+   ],
+   "pot": 3040,
+   "owed": 960,
+   "action": "fold",
+   "hero_net_chips": -1040
+  },
+  {
+   "match": "seed610_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 8,
+   "hero": [
+    "6c",
+    "Ac"
+   ],
+   "opp": [
+    "7d",
+    "4d"
+   ],
+   "board": [
+    "8d",
+    "Jh",
+    "Kc",
+    "Js",
+    "Tc"
+   ],
+   "pot": 1656,
+   "owed": 736,
+   "action": "fold",
+   "hero_net_chips": -460
+  }
+ ],
+ "bluffer_mid|flop|air|call": [
+  {
+   "match": "seed602_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 9,
+   "hero": [
+    "Ad",
+    "2c"
+   ],
+   "opp": [
+    "4c",
+    "6s"
+   ],
+   "board": [
+    "Kc",
+    "Th",
+    "Jd"
+   ],
+   "pot": 1560,
+   "owed": 520,
+   "action": "call",
+   "hero_net_chips": 2000
+  },
+  {
+   "match": "seed602_order2.jsonl",
+   "setting": "flat10bb",
+   "hand": 4,
+   "hero": [
+    "2c",
+    "Ad"
+   ],
+   "opp": [
+    "8s",
+    "Ah"
+   ],
+   "board": [
+    "Ts",
+    "3s",
+    "Kh"
+   ],
+   "pot": 1560,
+   "owed": 520,
+   "action": "call",
+   "hero_net_chips": -1040
+  },
+  {
+   "match": "seed613_order2.jsonl",
+   "setting": "flat10bb",
+   "hand": 7,
+   "hero": [
+    "7h",
+    "Ad"
+   ],
+   "opp": [
+    "9h",
+    "8h"
+   ],
+   "board": [
+    "5h",
+    "6d",
+    "4d"
+   ],
+   "pot": 1612,
+   "owed": 572,
+   "action": "call",
+   "hero_net_chips": 1780
+  }
+ ],
+ "bluffer_mid|turn|pair|call": [
+  {
+   "match": "seed602_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 9,
+   "hero": [
+    "Ad",
+    "2c"
+   ],
+   "opp": [
+    "4c",
+    "6s"
+   ],
+   "board": [
+    "Kc",
+    "Th",
+    "Jd",
+    "Js"
+   ],
+   "pot": 3040,
+   "owed": 960,
+   "action": "call",
+   "hero_net_chips": 2000
+  },
+  {
+   "match": "seed615_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 34,
+   "hero": [
+    "8h",
+    "6s"
+   ],
+   "opp": [
+    "Ad",
+    "4s"
+   ],
+   "board": [
+    "Tc",
+    "9d",
+    "As",
+    "2h"
+   ],
+   "pot": 1288,
+   "owed": 368,
+   "action": "call",
+   "hero_net_chips": -828
+  },
+  {
+   "match": "seed601_order1.jsonl",
+   "setting": "standard",
+   "hand": 52,
+   "hero": [
+    "6c",
+    "Ac"
+   ],
+   "opp": [
+    "9h",
+    "Ah"
+   ],
+   "board": [
+    "Kh",
+    "5d",
+    "5s",
+    "Tc"
+   ],
+   "pot": 2490,
+   "owed": 990,
+   "action": "call",
+   "hero_net_chips": 2494
+  }
+ ],
+ "bluffer_mid|flop|twopair+|raise": [
+  {
+   "match": "seed605_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 11,
+   "hero": [
+    "2s",
+    "Jc"
+   ],
+   "opp": [
+    "2c",
+    "4c"
+   ],
+   "board": [
+    "Jd",
+    "2h",
+    "Js"
+   ],
+   "pot": 1527,
+   "owed": 607,
+   "action": "raise",
+   "hero_net_chips": 1860
+  },
+  {
+   "match": "seed601_order1.jsonl",
+   "setting": "standard",
+   "hand": 30,
+   "hero": [
+    "Qc",
+    "8s"
+   ],
+   "opp": [
+    "7c",
+    "8c"
+   ],
+   "board": [
+    "9h",
+    "Jd",
+    "Tc"
+   ],
+   "pot": 1580,
+   "owed": 480,
+   "action": "raise",
+   "hero_net_chips": 8958
+  },
+  {
+   "match": "seed601_order1.jsonl",
+   "setting": "standard",
+   "hand": 30,
+   "hero": [
+    "Qc",
+    "8s"
+   ],
+   "opp": [
+    "7c",
+    "8c"
+   ],
+   "board": [
+    "9h",
+    "Jd",
+    "Tc"
+   ],
+   "pot": 4749,
+   "owed": 1571,
+   "action": "raise",
+   "hero_net_chips": 8958
+  }
+ ],
+ "bluffer_mid|turn|twopair+|call": [
+  {
+   "match": "seed605_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 11,
+   "hero": [
+    "2s",
+    "Jc"
+   ],
+   "opp": [
+    "2c",
+    "4c"
+   ],
+   "board": [
+    "Jd",
+    "2h",
+    "Js",
+    "5s"
+   ],
+   "pot": 3987,
+   "owed": 293,
+   "action": "call",
+   "hero_net_chips": 1860
+  },
+  {
+   "match": "seed606_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 10,
+   "hero": [
+    "Qh",
+    "8h"
+   ],
+   "opp": [
+    "Kd",
+    "Kc"
+   ],
+   "board": [
+    "5c",
+    "Tc",
+    "Ts",
+    "Js"
+   ],
+   "pot": 3078,
+   "owed": 666,
+   "action": "call",
+   "hero_net_chips": -1872
+  },
+  {
+   "match": "seed606_order2.jsonl",
+   "setting": "flat10bb",
+   "hand": 0,
+   "hero": [
+    "Qc",
+    "4h"
+   ],
+   "opp": [
+    "9s",
+    "6s"
+   ],
+   "board": [
+    "Kh",
+    "6c",
+    "Ad",
+    "Kd"
+   ],
+   "pot": 1527,
+   "owed": 607,
+   "action": "call",
+   "hero_net_chips": -1067
+  }
+ ],
+ "bluffer_mid|flop|pair|call": [
+  {
+   "match": "seed606_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 2,
+   "hero": [
+    "7h",
+    "Qh"
+   ],
+   "opp": [
+    "Kh",
+    "Jc"
+   ],
+   "board": [
+    "5s",
+    "Jh",
+    "7s"
+   ],
+   "pot": 1456,
+   "owed": 416,
+   "action": "call",
+   "hero_net_chips": -936
+  },
+  {
+   "match": "seed607_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 1,
+   "hero": [
+    "4c",
+    "4h"
+   ],
+   "opp": [
+    "Ah",
+    "Ad"
+   ],
+   "board": [
+    "2c",
+    "Kh",
+    "5h"
+   ],
+   "pot": 3220,
+   "owed": 540,
+   "action": "call",
+   "hero_net_chips": -1880
+  },
+  {
+   "match": "seed607_order2.jsonl",
+   "setting": "flat10bb",
+   "hand": 2,
+   "hero": [
+    "Kh",
+    "Ad"
+   ],
+   "opp": [
+    "Qd",
+    "As"
+   ],
+   "board": [
+    "3s",
+    "4d",
+    "Qs"
+   ],
+   "pot": 1288,
+   "owed": 368,
+   "action": "call",
+   "hero_net_chips": -828
+  }
+ ],
+ "bluffer_mid|flop|twopair+|call": [
+  {
+   "match": "seed606_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 10,
+   "hero": [
+    "Qh",
+    "8h"
+   ],
+   "opp": [
+    "Kd",
+    "Kc"
+   ],
+   "board": [
+    "5c",
+    "Tc",
+    "Ts"
+   ],
+   "pot": 1726,
+   "owed": 686,
+   "action": "call",
+   "hero_net_chips": -1872
+  },
+  {
+   "match": "seed614_order2.jsonl",
+   "setting": "flat10bb",
+   "hand": 6,
+   "hero": [
+    "7d",
+    "Kc"
+   ],
+   "opp": [
+    "2d",
+    "Ac"
+   ],
+   "board": [
+    "2s",
+    "Ad",
+    "Ks"
+   ],
+   "pot": 1527,
+   "owed": 607,
+   "action": "call",
+   "hero_net_chips": -1600
+  },
+  {
+   "match": "seed618_order2.jsonl",
+   "setting": "flat10bb",
+   "hand": 6,
+   "hero": [
+    "Kd",
+    "5c"
+   ],
+   "opp": [
+    "Tc",
+    "Td"
+   ],
+   "board": [
+    "3d",
+    "Ts",
+    "6d"
+   ],
+   "pot": 1288,
+   "owed": 368,
+   "action": "call",
+   "hero_net_chips": -828
+  }
+ ],
+ "bluffer_mid|river|twopair+|fold": [
+  {
+   "match": "seed606_order2.jsonl",
+   "setting": "flat10bb",
+   "hand": 0,
+   "hero": [
+    "Qc",
+    "4h"
+   ],
+   "opp": [
+    "9s",
+    "6s"
+   ],
+   "board": [
+    "Kh",
+    "6c",
+    "Ad",
+    "Kd",
+    "5c"
+   ],
+   "pot": 3067,
+   "owed": 933,
+   "action": "fold",
+   "hero_net_chips": -1067
+  },
+  {
+   "match": "seed607_order2.jsonl",
+   "setting": "flat10bb",
+   "hand": 2,
+   "hero": [
+    "Kh",
+    "Ad"
+   ],
+   "opp": [
+    "Qd",
+    "As"
+   ],
+   "board": [
+    "3s",
+    "4d",
+    "Qs",
+    "7s",
+    "3d"
+   ],
+   "pot": 2428,
+   "owed": 772,
+   "action": "fold",
+   "hero_net_chips": -828
+  },
+  {
+   "match": "seed608_order2.jsonl",
+   "setting": "flat10bb",
+   "hand": 7,
+   "hero": [
+    "5h",
+    "Kc"
+   ],
+   "opp": [
+    "Ac",
+    "8c"
+   ],
+   "board": [
+    "Th",
+    "8s",
+    "6s",
+    "2s",
+    "6h"
+   ],
+   "pot": 1527,
+   "owed": 607,
+   "action": "fold",
+   "hero_net_chips": -460
+  }
+ ],
+ "bluffer_mid|river|twopair+|call": [
+  {
+   "match": "seed608_order2.jsonl",
+   "setting": "flat10bb",
+   "hand": 5,
+   "hero": [
+    "3c",
+    "3h"
+   ],
+   "opp": [
+    "4c",
+    "Kc"
+   ],
+   "board": [
+    "7d",
+    "7c",
+    "Qd",
+    "Qc",
+    "Qs"
+   ],
+   "pot": 1656,
+   "owed": 736,
+   "action": "call",
+   "hero_net_chips": 0
+  },
+  {
+   "match": "seed601_order2.jsonl",
+   "setting": "standard",
+   "hand": 61,
+   "hero": [
+    "4h",
+    "Kh"
+   ],
+   "opp": [
+    "Qd",
+    "Ad"
+   ],
+   "board": [
+    "Jd",
+    "5s",
+    "7c",
+    "4d",
+    "Kd"
+   ],
+   "pot": 3780,
+   "owed": 1680,
+   "action": "call",
+   "hero_net_chips": -2730
+  },
+  {
+   "match": "seed602_order1.jsonl",
+   "setting": "standard",
+   "hand": 28,
+   "hero": [
+    "Ac",
+    "7h"
+   ],
+   "opp": [
+    "Th",
+    "Jd"
+   ],
+   "board": [
+    "Qh",
+    "4h",
+    "4d",
+    "8h",
+    "2h"
+   ],
+   "pot": 792,
+   "owed": 352,
+   "action": "call",
+   "hero_net_chips": -572
+  }
+ ],
+ "bluffer_mid|turn|pair|fold": [
+  {
+   "match": "seed610_order2.jsonl",
+   "setting": "flat10bb",
+   "hand": 6,
+   "hero": [
+    "9h",
+    "Kc"
+   ],
+   "opp": [
+    "4d",
+    "Ac"
+   ],
+   "board": [
+    "As",
+    "2s",
+    "Js",
+    "3h"
+   ],
+   "pot": 2716,
+   "owed": 844,
+   "action": "fold",
+   "hero_net_chips": -936
+  },
+  {
+   "match": "seed615_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 16,
+   "hero": [
+    "Jh",
+    "6h"
+   ],
+   "opp": [
+    "9s",
+    "Th"
+   ],
+   "board": [
+    "8s",
+    "7s",
+    "3c",
+    "Tc"
+   ],
+   "pot": 1288,
+   "owed": 368,
+   "action": "fold",
+   "hero_net_chips": -460
+  },
+  {
+   "match": "seed602_order1.jsonl",
+   "setting": "standard",
+   "hand": 7,
+   "hero": [
+    "Js",
+    "3s"
+   ],
+   "opp": [
+    "Ac",
+    "7h"
+   ],
+   "board": [
+    "6d",
+    "2s",
+    "2d",
+    "Kh"
+   ],
+   "pot": 830,
+   "owed": 330,
+   "action": "fold",
+   "hero_net_chips": -250
+  }
+ ],
+ "bluffer_mid|river|air|fold": [
+  {
+   "match": "seed611_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 0,
+   "hero": [
+    "Tc",
+    "9s"
+   ],
+   "opp": [
+    "7h",
+    "4h"
+   ],
+   "board": [
+    "3c",
+    "Js",
+    "Kd",
+    "6s",
+    "2h"
+   ],
+   "pot": 1656,
+   "owed": 736,
+   "action": "fold",
+   "hero_net_chips": -460
+  },
+  {
+   "match": "seed615_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 6,
+   "hero": [
+    "4h",
+    "Kd"
+   ],
+   "opp": [
+    "Kc",
+    "7c"
+   ],
+   "board": [
+    "9s",
+    "Qd",
+    "8d",
+    "5h",
+    "Js"
+   ],
+   "pot": 1656,
+   "owed": 736,
+   "action": "fold",
+   "hero_net_chips": -460
+  },
+  {
+   "match": "seed615_order2.jsonl",
+   "setting": "flat10bb",
+   "hand": 6,
+   "hero": [
+    "Kc",
+    "7c"
+   ],
+   "opp": [
+    "4h",
+    "Kd"
+   ],
+   "board": [
+    "9s",
+    "Qd",
+    "8d",
+    "5h",
+    "Js"
+   ],
+   "pot": 2980,
+   "owed": 900,
+   "action": "fold",
+   "hero_net_chips": -1040
+  }
+ ],
+ "bluffer_mid|turn|air|call": [
+  {
+   "match": "seed613_order2.jsonl",
+   "setting": "flat10bb",
+   "hand": 7,
+   "hero": [
+    "7h",
+    "Ad"
+   ],
+   "opp": [
+    "9h",
+    "8h"
+   ],
+   "board": [
+    "5h",
+    "6d",
+    "4d",
+    "Qs"
+   ],
+   "pot": 2872,
+   "owed": 688,
+   "action": "call",
+   "hero_net_chips": 1780
+  },
+  {
+   "match": "seed601_order1.jsonl",
+   "setting": "standard",
+   "hand": 36,
+   "hero": [
+    "3h",
+    "3d"
+   ],
+   "opp": [
+    "Ts",
+    "Js"
+   ],
+   "board": [
+    "2h",
+    "4d",
+    "9s",
+    "Qd"
+   ],
+   "pot": 775,
+   "owed": 275,
+   "action": "call",
+   "hero_net_chips": 1365
+  },
+  {
+   "match": "seed601_order2.jsonl",
+   "setting": "standard",
+   "hand": 17,
+   "hero": [
+    "8h",
+    "Ah"
+   ],
+   "opp": [
+    "Qh",
+    "9h"
+   ],
+   "board": [
+    "Ks",
+    "5h",
+    "2h",
+    "7s"
+   ],
+   "pot": 812,
+   "owed": 288,
+   "action": "call",
+   "hero_net_chips": -550
+  }
+ ],
+ "bluffer_mid|turn|air|fold": [
+  {
+   "match": "seed614_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 16,
+   "hero": [
+    "4s",
+    "Ah"
+   ],
+   "opp": [
+    "Ks",
+    "3s"
+   ],
+   "board": [
+    "Tc",
+    "6c",
+    "9s",
+    "2c"
+   ],
+   "pot": 2840,
+   "owed": 760,
+   "action": "fold",
+   "hero_net_chips": -1040
+  },
+  {
+   "match": "seed603_order2.jsonl",
+   "setting": "standard",
+   "hand": 20,
+   "hero": [
+    "Qc",
+    "8c"
+   ],
+   "opp": [
+    "Qd",
+    "Ks"
+   ],
+   "board": [
+    "6h",
+    "As",
+    "3h",
+    "9h"
+   ],
+   "pot": 1660,
+   "owed": 660,
+   "action": "fold",
+   "hero_net_chips": -500
+  },
+  {
+   "match": "seed606_order2.jsonl",
+   "setting": "standard",
+   "hand": 3,
+   "hero": [
+    "Qc",
+    "Kh"
+   ],
+   "opp": [
+    "4s",
+    "5s"
+   ],
+   "board": [
+    "8s",
+    "7d",
+    "3h",
+    "Jh"
+   ],
+   "pot": 812,
+   "owed": 288,
+   "action": "fold",
+   "hero_net_chips": -262
+  }
+ ],
+ "bluffer_mid|flop|twopair+|fold": [
+  {
+   "match": "seed615_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 18,
+   "hero": [
+    "2h",
+    "Jc"
+   ],
+   "opp": [
+    "8d",
+    "9h"
+   ],
+   "board": [
+    "9d",
+    "6s",
+    "8h"
+   ],
+   "pot": 1527,
+   "owed": 607,
+   "action": "fold",
+   "hero_net_chips": -460
+  },
+  {
+   "match": "seed602_order1.jsonl",
+   "setting": "standard",
+   "hand": 20,
+   "hero": [
+    "Kc",
+    "Qh"
+   ],
+   "opp": [
+    "7s",
+    "7d"
+   ],
+   "board": [
+    "9c",
+    "7c",
+    "8h"
+   ],
+   "pot": 730,
+   "owed": 290,
+   "action": "fold",
+   "hero_net_chips": -220
+  },
+  {
+   "match": "seed609_order2.jsonl",
+   "setting": "standard",
+   "hand": 110,
+   "hero": [
+    "Ks",
+    "3h"
+   ],
+   "opp": [
+    "8c",
+    "Qd"
+   ],
+   "board": [
+    "Qc",
+    "9s",
+    "8d"
+   ],
+   "pot": 3452,
+   "owed": 1372,
+   "action": "fold",
+   "hero_net_chips": -1040
+  }
+ ],
+ "bluffer_mid|river|air|call": [
+  {
+   "match": "seed617_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 0,
+   "hero": [
+    "4s",
+    "4h"
+   ],
+   "opp": [
+    "6c",
+    "Kc"
+   ],
+   "board": [
+    "Tc",
+    "Jh",
+    "9d",
+    "7h",
+    "4d"
+   ],
+   "pot": 1656,
+   "owed": 736,
+   "action": "call",
+   "hero_net_chips": 1196
+  },
+  {
+   "match": "seed601_order1.jsonl",
+   "setting": "standard",
+   "hand": 17,
+   "hero": [
+    "Qh",
+    "9h"
+   ],
+   "opp": [
+    "8h",
+    "Ah"
+   ],
+   "board": [
+    "Ks",
+    "5h",
+    "2h",
+    "7s",
+    "Qc"
+   ],
+   "pot": 396,
+   "owed": 176,
+   "action": "call",
+   "hero_net_chips": 286
+  },
+  {
+   "match": "seed607_order2.jsonl",
+   "setting": "standard",
+   "hand": 79,
+   "hero": [
+    "4s",
+    "Ah"
+   ],
+   "opp": [
+    "Td",
+    "As"
+   ],
+   "board": [
+    "Kc",
+    "4d",
+    "2s",
+    "3s",
+    "Jc"
+   ],
+   "pot": 1800,
+   "owed": 800,
+   "action": "call",
+   "hero_net_chips": 1300
+  }
+ ],
+ "bluffer_mid|turn|twopair+|fold": [
+  {
+   "match": "seed618_order2.jsonl",
+   "setting": "flat10bb",
+   "hand": 6,
+   "hero": [
+    "Kd",
+    "5c"
+   ],
+   "opp": [
+    "Tc",
+    "Td"
+   ],
+   "board": [
+    "3d",
+    "Ts",
+    "6d",
+    "3h"
+   ],
+   "pot": 2428,
+   "owed": 772,
+   "action": "fold",
+   "hero_net_chips": -828
+  },
+  {
+   "match": "seed602_order1.jsonl",
+   "setting": "standard",
+   "hand": 18,
+   "hero": [
+    "Jd",
+    "5d"
+   ],
+   "opp": [
+    "5c",
+    "6s"
+   ],
+   "board": [
+    "7c",
+    "Qs",
+    "3h",
+    "4d"
+   ],
+   "pot": 365,
+   "owed": 145,
+   "action": "fold",
+   "hero_net_chips": -110
+  },
+  {
+   "match": "seed602_order2.jsonl",
+   "setting": "standard",
+   "hand": 49,
+   "hero": [
+    "8c",
+    "6s"
+   ],
+   "opp": [
+    "4d",
+    "4h"
+   ],
+   "board": [
+    "4c",
+    "Jc",
+    "Kh",
+    "Ks"
+   ],
+   "pot": 924,
+   "owed": 264,
+   "action": "fold",
+   "hero_net_chips": -330
+  }
+ ],
+ "pressure|flop|pair|fold": [
+  {
+   "match": "seed605_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 19,
+   "hero": [
+    "Qh",
+    "6d"
+   ],
+   "opp": [
+    "Ts",
+    "8s"
+   ],
+   "board": [
+    "3h",
+    "8d",
+    "2s"
+   ],
+   "pot": 1472,
+   "owed": 552,
+   "action": "fold",
+   "hero_net_chips": -460
+  },
+  {
+   "match": "seed605_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 25,
+   "hero": [
+    "Jd",
+    "Qc"
+   ],
+   "opp": [
+    "Ks",
+    "4s"
+   ],
+   "board": [
+    "4c",
+    "2c",
+    "3s"
+   ],
+   "pot": 1472,
+   "owed": 552,
+   "action": "fold",
+   "hero_net_chips": -460
+  },
+  {
+   "match": "seed606_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 31,
+   "hero": [
+    "Jd",
+    "Tc"
+   ],
+   "opp": [
+    "8d",
+    "6c"
+   ],
+   "board": [
+    "5d",
+    "8s",
+    "2s"
+   ],
+   "pot": 1400,
+   "owed": 480,
+   "action": "fold",
+   "hero_net_chips": -460
+  }
+ ],
+ "pressure|river|twopair+|fold": [
+  {
+   "match": "seed607_order2.jsonl",
+   "setting": "flat10bb",
+   "hand": 6,
+   "hero": [
+    "4h",
+    "As"
+   ],
+   "opp": [
+    "Kh",
+    "Qc"
+   ],
+   "board": [
+    "7h",
+    "9d",
+    "7d",
+    "9c",
+    "Qh"
+   ],
+   "pot": 1160,
+   "owed": 240,
+   "action": "fold",
+   "hero_net_chips": -460
+  },
+  {
+   "match": "seed608_order2.jsonl",
+   "setting": "flat10bb",
+   "hand": 7,
+   "hero": [
+    "5h",
+    "Kc"
+   ],
+   "opp": [
+    "Ac",
+    "8c"
+   ],
+   "board": [
+    "Th",
+    "8s",
+    "6s",
+    "2s",
+    "6h"
+   ],
+   "pot": 1472,
+   "owed": 552,
+   "action": "fold",
+   "hero_net_chips": -460
+  },
+  {
+   "match": "seed601_order1.jsonl",
+   "setting": "standard",
+   "hand": 11,
+   "hero": [
+    "Ad",
+    "6s"
+   ],
+   "opp": [
+    "5d",
+    "8d"
+   ],
+   "board": [
+    "9s",
+    "8c",
+    "9d",
+    "2c",
+    "6c"
+   ],
+   "pot": 1702,
+   "owed": 638,
+   "action": "fold",
+   "hero_net_chips": -532
+  }
+ ],
+ "pressure|flop|twopair+|fold": [
+  {
+   "match": "seed608_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 12,
+   "hero": [
+    "Td",
+    "Qh"
+   ],
+   "opp": [
+    "Jh",
+    "As"
+   ],
+   "board": [
+    "5h",
+    "5d",
+    "Ac"
+   ],
+   "pot": 1480,
+   "owed": 560,
+   "action": "fold",
+   "hero_net_chips": -460
+  },
+  {
+   "match": "seed602_order1.jsonl",
+   "setting": "standard",
+   "hand": 20,
+   "hero": [
+    "Kc",
+    "Qh"
+   ],
+   "opp": [
+    "7s",
+    "7d"
+   ],
+   "board": [
+    "9c",
+    "7c",
+    "8h"
+   ],
+   "pot": 2112,
+   "owed": 792,
+   "action": "fold",
+   "hero_net_chips": -660
+  },
+  {
+   "match": "seed602_order2.jsonl",
+   "setting": "standard",
+   "hand": 49,
+   "hero": [
+    "8c",
+    "6s"
+   ],
+   "opp": [
+    "4d",
+    "4h"
+   ],
+   "board": [
+    "4c",
+    "Jc",
+    "Kh"
+   ],
+   "pot": 1056,
+   "owed": 396,
+   "action": "fold",
+   "hero_net_chips": -330
+  }
+ ],
+ "pressure|flop|twopair+|call": [
+  {
+   "match": "seed612_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 37,
+   "hero": [
+    "Kc",
+    "Jc"
+   ],
+   "opp": [
+    "Qh",
+    "Qc"
+   ],
+   "board": [
+    "Qs",
+    "As",
+    "7d"
+   ],
+   "pot": 1140,
+   "owed": 220,
+   "action": "call",
+   "hero_net_chips": -680
+  },
+  {
+   "match": "seed617_order2.jsonl",
+   "setting": "flat10bb",
+   "hand": 25,
+   "hero": [
+    "As",
+    "9d"
+   ],
+   "opp": [
+    "Tc",
+    "Td"
+   ],
+   "board": [
+    "5h",
+    "Jd",
+    "5c"
+   ],
+   "pot": 1460,
+   "owed": 540,
+   "action": "call",
+   "hero_net_chips": -1000
+  },
+  {
+   "match": "seed601_order1.jsonl",
+   "setting": "standard",
+   "hand": 11,
+   "hero": [
+    "Ad",
+    "6s"
+   ],
+   "opp": [
+    "5d",
+    "8d"
+   ],
+   "board": [
+    "9s",
+    "8c",
+    "9d"
+   ],
+   "pot": 352,
+   "owed": 132,
+   "action": "call",
+   "hero_net_chips": -532
+  }
+ ],
+ "pressure|flop|pair|call": [
+  {
+   "match": "seed612_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 39,
+   "hero": [
+    "5s",
+    "5d"
+   ],
+   "opp": [
+    "Qs",
+    "Ks"
+   ],
+   "board": [
+    "Qh",
+    "8d",
+    "5c"
+   ],
+   "pot": 1472,
+   "owed": 552,
+   "action": "call",
+   "hero_net_chips": 1240
+  },
+  {
+   "match": "seed613_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 49,
+   "hero": [
+    "3h",
+    "Qc"
+   ],
+   "opp": [
+    "Th",
+    "9s"
+   ],
+   "board": [
+    "9d",
+    "3d",
+    "6s"
+   ],
+   "pot": 1472,
+   "owed": 552,
+   "action": "call",
+   "hero_net_chips": -1012
+  },
+  {
+   "match": "seed618_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 3,
+   "hero": [
+    "Ac",
+    "Jh"
+   ],
+   "opp": [
+    "Kc",
+    "Td"
+   ],
+   "board": [
+    "7d",
+    "Kd",
+    "8h"
+   ],
+   "pot": 1472,
+   "owed": 552,
+   "action": "call",
+   "hero_net_chips": -1540
+  }
+ ],
+ "pressure|turn|pair|call": [
+  {
+   "match": "seed612_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 39,
+   "hero": [
+    "5s",
+    "5d"
+   ],
+   "opp": [
+    "Qs",
+    "Ks"
+   ],
+   "board": [
+    "Qh",
+    "8d",
+    "5c",
+    "7s"
+   ],
+   "pot": 2252,
+   "owed": 228,
+   "action": "call",
+   "hero_net_chips": 1240
+  },
+  {
+   "match": "seed604_order1.jsonl",
+   "setting": "standard",
+   "hand": 9,
+   "hero": [
+    "3s",
+    "Kh"
+   ],
+   "opp": [
+    "Qs",
+    "9h"
+   ],
+   "board": [
+    "9d",
+    "4h",
+    "3h",
+    "5h"
+   ],
+   "pot": 774,
+   "owed": 290,
+   "action": "call",
+   "hero_net_chips": -532
+  },
+  {
+   "match": "seed605_order1.jsonl",
+   "setting": "standard",
+   "hand": 35,
+   "hero": [
+    "8c",
+    "Ah"
+   ],
+   "opp": [
+    "Ts",
+    "Kd"
+   ],
+   "board": [
+    "3c",
+    "7s",
+    "4h",
+    "Th"
+   ],
+   "pot": 704,
+   "owed": 264,
+   "action": "call",
+   "hero_net_chips": -484
+  }
+ ],
+ "pressure|turn|pair|fold": [
+  {
+   "match": "seed613_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 49,
+   "hero": [
+    "3h",
+    "Qc"
+   ],
+   "opp": [
+    "Th",
+    "9s"
+   ],
+   "board": [
+    "9d",
+    "3d",
+    "6s",
+    "5s"
+   ],
+   "pot": 3032,
+   "owed": 1008,
+   "action": "fold",
+   "hero_net_chips": -1012
+  },
+  {
+   "match": "seed615_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 16,
+   "hero": [
+    "Jh",
+    "6h"
+   ],
+   "opp": [
+    "9s",
+    "Th"
+   ],
+   "board": [
+    "8s",
+    "7s",
+    "3c",
+    "Tc"
+   ],
+   "pot": 1540,
+   "owed": 620,
+   "action": "fold",
+   "hero_net_chips": -460
+  },
+  {
+   "match": "seed601_order2.jsonl",
+   "setting": "standard",
+   "hand": 27,
+   "hero": [
+    "Qc",
+    "9d"
+   ],
+   "opp": [
+    "6c",
+    "Ad"
+   ],
+   "board": [
+    "7d",
+    "Th",
+    "As",
+    "Kd"
+   ],
+   "pot": 1548,
+   "owed": 580,
+   "action": "fold",
+   "hero_net_chips": -484
+  }
+ ],
+ "pressure|turn|twopair+|call": [
+  {
+   "match": "seed618_order1.jsonl",
+   "setting": "flat10bb",
+   "hand": 3,
+   "hero": [
+    "Ac",
+    "Jh"
+   ],
+   "opp": [
+    "Kc",
+    "Td"
+   ],
+   "board": [
+    "7d",
+    "Kd",
+    "8h",
+    "Ts"
+   ],
+   "pot": 2552,
+   "owed": 528,
+   "action": "call",
+   "hero_net_chips": -1540
+  },
+  {
+   "match": "seed601_order1.jsonl",
+   "setting": "standard",
+   "hand": 11,
+   "hero": [
+    "Ad",
+    "6s"
+   ],
+   "opp": [
+    "5d",
+    "8d"
+   ],
+   "board": [
+    "9s",
+    "8c",
+    "9d",
+    "2c"
+   ],
+   "pot": 774,
+   "owed": 290,
+   "action": "call",
+   "hero_net_chips": -532
+  },
+  {
+   "match": "seed601_order1.jsonl",
+   "setting": "standard",
+   "hand": 41,
+   "hero": [
+    "Ad",
+    "6h"
+   ],
+   "opp": [
+    "Jc",
+    "3c"
+   ],
+   "board": [
+    "Jd",
+    "4c",
+    "5h",
+    "4d"
+   ],
+   "pot": 2323,
+   "owed": 871,
+   "action": "call",
+   "hero_net_chips": -1597
+  }
+ ],
+ "pressure|turn|twopair+|fold": [
+  {
+   "match": "seed619_order2.jsonl",
+   "setting": "flat10bb",
+   "hand": 4,
+   "hero": [
+    "Ts",
+    "Qh"
+   ],
+   "opp": [
+    "4s",
+    "4c"
+   ],
+   "board": [
+    "5c",
+    "3h",
+    "Jd",
+    "5d"
+   ],
+   "pot": 1380,
+   "owed": 460,
+   "action": "fold",
+   "hero_net_chips": -460
+  },
+  {
+   "match": "seed601_order1.jsonl",
+   "setting": "standard",
+   "hand": 18,
+   "hero": [
+    "Js",
+    "Qd"
+   ],
+   "opp": [
+    "Tc",
+    "Th"
+   ],
+   "board": [
+    "5h",
+    "8s",
+    "8c",
+    "Ks"
+   ],
+   "pot": 774,
+   "owed": 290,
+   "action": "fold",
+   "hero_net_chips": -242
+  },
+  {
+   "match": "seed601_order1.jsonl",
+   "setting": "standard",
+   "hand": 31,
+   "hero": [
+    "9h",
+    "Th"
+   ],
+   "opp": [
+    "Qs",
+    "Qh"
+   ],
+   "board": [
+    "8s",
+    "Qc",
+    "Ks",
+    "Ad"
+   ],
+   "pot": 4646,
+   "owed": 1742,
+   "action": "fold",
+   "hero_net_chips": -1452
+  }
+ ],
+ "adaptive|river|pair|fold": [
+  {
+   "match": "seed601_order1.jsonl",
+   "setting": "standard",
+   "hand": 2,
+   "hero": [
+    "Ad",
+    "3d"
+   ],
+   "opp": [
+    "7s",
+    "7h"
+   ],
+   "board": [
+    "9c",
+    "Kc",
+    "Qs",
+    "4s",
+    "6d"
+   ],
+   "pot": 332,
+   "owed": 82,
+   "action": "fold",
+   "hero_net_chips": -125
+  },
+  {
+   "match": "seed601_order2.jsonl",
+   "setting": "standard",
+   "hand": 54,
+   "hero": [
+    "Kc",
+    "Qs"
+   ],
+   "opp": [
+    "8s",
+    "Th"
+   ],
+   "board": [
+    "Ad",
+    "9c",
+    "9s",
+    "2s",
+    "7c"
+   ],
+   "pot": 1188,
+   "owed": 528,
+   "action": "fold",
+   "hero_net_chips": -330
+  },
+  {
+   "match": "seed602_order1.jsonl",
+   "setting": "standard",
+   "hand": 9,
+   "hero": [
+    "Ad",
+    "2c"
+   ],
+   "opp": [
+    "4c",
+    "6s"
+   ],
+   "board": [
+    "Kc",
+    "Th",
+    "Jd",
+    "Js",
+    "9d"
+   ],
+   "pot": 2088,
+   "owed": 928,
+   "action": "fold",
+   "hero_net_chips": -580
+  }
+ ],
+ "adaptive|river|air|call": [
+  {
+   "match": "seed601_order1.jsonl",
+   "setting": "standard",
+   "hand": 17,
+   "hero": [
+    "Qh",
+    "9h"
+   ],
+   "opp": [
+    "8h",
+    "Ah"
+   ],
+   "board": [
+    "Ks",
+    "5h",
+    "2h",
+    "7s",
+    "Qc"
+   ],
+   "pot": 396,
+   "owed": 176,
+   "action": "call",
+   "hero_net_chips": 286
+  },
+  {
+   "match": "seed607_order2.jsonl",
+   "setting": "standard",
+   "hand": 79,
+   "hero": [
+    "4s",
+    "Ah"
+   ],
+   "opp": [
+    "Td",
+    "As"
+   ],
+   "board": [
+    "Kc",
+    "4d",
+    "2s",
+    "3s",
+    "Jc"
+   ],
+   "pot": 1800,
+   "owed": 800,
+   "action": "call",
+   "hero_net_chips": 1300
+  },
+  {
+   "match": "seed609_order2.jsonl",
+   "setting": "standard",
+   "hand": 36,
+   "hero": [
+    "As",
+    "Kc"
+   ],
+   "opp": [
+    "3h",
+    "Ah"
+   ],
+   "board": [
+    "8d",
+    "Js",
+    "9c",
+    "4c",
+    "Kh"
+   ],
+   "pot": 3150,
+   "owed": 1400,
+   "action": "call",
+   "hero_net_chips": 2275
+  }
+ ],
+ "adaptive|flop|twopair+|raise": [
+  {
+   "match": "seed601_order1.jsonl",
+   "setting": "standard",
+   "hand": 30,
+   "hero": [
+    "Qc",
+    "8s"
+   ],
+   "opp": [
+    "7c",
+    "8c"
+   ],
+   "board": [
+    "9h",
+    "Jd",
+    "Tc"
+   ],
+   "pot": 1580,
+   "owed": 480,
+   "action": "raise",
+   "hero_net_chips": 8958
+  },
+  {
+   "match": "seed601_order1.jsonl",
+   "setting": "standard",
+   "hand": 30,
+   "hero": [
+    "Qc",
+    "8s"
+   ],
+   "opp": [
+    "7c",
+    "8c"
+   ],
+   "board": [
+    "9h",
+    "Jd",
+    "Tc"
+   ],
+   "pot": 4749,
+   "owed": 1571,
+   "action": "raise",
+   "hero_net_chips": 8958
+  },
+  {
+   "match": "seed602_order1.jsonl",
+   "setting": "standard",
+   "hand": 36,
+   "hero": [
+    "Kd",
+    "9d"
+   ],
+   "opp": [
+    "Qh",
+    "Ts"
+   ],
+   "board": [
+    "9c",
+    "9h",
+    "Qd"
+   ],
+   "pot": 730,
+   "owed": 290,
+   "action": "raise",
+   "hero_net_chips": -9964
+  }
+ ],
+ "adaptive|turn|air|call": [
+  {
+   "match": "seed601_order1.jsonl",
+   "setting": "standard",
+   "hand": 36,
+   "hero": [
+    "3h",
+    "3d"
+   ],
+   "opp": [
+    "Ts",
+    "Js"
+   ],
+   "board": [
+    "2h",
+    "4d",
+    "9s",
+    "Qd"
+   ],
+   "pot": 775,
+   "owed": 275,
+   "action": "call",
+   "hero_net_chips": 1365
+  },
+  {
+   "match": "seed601_order2.jsonl",
+   "setting": "standard",
+   "hand": 17,
+   "hero": [
+    "8h",
+    "Ah"
+   ],
+   "opp": [
+    "Qh",
+    "9h"
+   ],
+   "board": [
+    "Ks",
+    "5h",
+    "2h",
+    "7s"
+   ],
+   "pot": 812,
+   "owed": 288,
+   "action": "call",
+   "hero_net_chips": -550
+  },
+  {
+   "match": "seed601_order2.jsonl",
+   "setting": "standard",
+   "hand": 61,
+   "hero": [
+    "4h",
+    "Kh"
+   ],
+   "opp": [
+    "Qd",
+    "Ad"
+   ],
+   "board": [
+    "Jd",
+    "5s",
+    "7c",
+    "4d"
+   ],
+   "pot": 1550,
+   "owed": 550,
+   "action": "call",
+   "hero_net_chips": -2730
+  }
+ ],
+ "adaptive|river|pair|call": [
+  {
+   "match": "seed601_order1.jsonl",
+   "setting": "standard",
+   "hand": 36,
+   "hero": [
+    "3h",
+    "3d"
+   ],
+   "opp": [
+    "Ts",
+    "Js"
+   ],
+   "board": [
+    "2h",
+    "4d",
+    "9s",
+    "Qd",
+    "Qh"
+   ],
+   "pot": 1890,
+   "owed": 840,
+   "action": "call",
+   "hero_net_chips": 1365
+  },
+  {
+   "match": "seed601_order1.jsonl",
+   "setting": "standard",
+   "hand": 52,
+   "hero": [
+    "6c",
+    "Ac"
+   ],
+   "opp": [
+    "9h",
+    "Ah"
+   ],
+   "board": [
+    "Kh",
+    "5d",
+    "5s",
+    "Tc",
+    "6h"
+   ],
+   "pot": 4234,
+   "owed": 754,
+   "action": "call",
+   "hero_net_chips": 2494
+  },
+  {
+   "match": "seed605_order2.jsonl",
+   "setting": "standard",
+   "hand": 16,
+   "hero": [
+    "9c",
+    "7d"
+   ],
+   "opp": [
+    "Ac",
+    "5d"
+   ],
+   "board": [
+    "9d",
+    "Qd",
+    "6c",
+    "8c",
+    "Ah"
+   ],
+   "pot": 308,
+   "owed": 88,
+   "action": "call",
+   "hero_net_chips": -198
+  }
+ ],
+ "adaptive|flop|air|call": [
+  {
+   "match": "seed601_order2.jsonl",
+   "setting": "standard",
+   "hand": 17,
+   "hero": [
+    "8h",
+    "Ah"
+   ],
+   "opp": [
+    "Qh",
+    "9h"
+   ],
+   "board": [
+    "Ks",
+    "5h",
+    "2h"
+   ],
+   "pot": 387,
+   "owed": 137,
+   "action": "call",
+   "hero_net_chips": -550
+  },
+  {
+   "match": "seed601_order2.jsonl",
+   "setting": "standard",
+   "hand": 51,
+   "hero": [
+    "Ts",
+    "Jd"
+   ],
+   "opp": [
+    "3h",
+    "4s"
+   ],
+   "board": [
+    "5c",
+    "7h",
+    "Qh"
+   ],
+   "pot": 1162,
+   "owed": 412,
+   "action": "call",
+   "hero_net_chips": 787
+  },
+  {
+   "match": "seed602_order1.jsonl",
+   "setting": "standard",
+   "hand": 5,
+   "hero": [
+    "2h",
+    "Ks"
+   ],
+   "opp": [
+    "7s",
+    "5d"
+   ],
+   "board": [
+    "8d",
+    "Ah",
+    "4d"
+   ],
+   "pot": 387,
+   "owed": 137,
+   "action": "call",
+   "hero_net_chips": -262
+  }
+ ],
+ "adaptive|turn|twopair+|raise": [
+  {
+   "match": "seed602_order1.jsonl",
+   "setting": "standard",
+   "hand": 36,
+   "hero": [
+    "Kd",
+    "9d"
+   ],
+   "opp": [
+    "Qh",
+    "Ts"
+   ],
+   "board": [
+    "9c",
+    "9h",
+    "Qd",
+    "Qs"
+   ],
+   "pot": 5582,
+   "owed": 1696,
+   "action": "raise",
+   "hero_net_chips": -9964
+  },
+  {
+   "match": "seed604_order2.jsonl",
+   "setting": "standard",
+   "hand": 26,
+   "hero": [
+    "Ad",
+    "3h"
+   ],
+   "opp": [
+    "As",
+    "5d"
+   ],
+   "board": [
+    "3d",
+    "3c",
+    "Ah",
+    "5h"
+   ],
+   "pot": 2931,
+   "owed": 1165,
+   "action": "raise",
+   "hero_net_chips": 8224
+  },
+  {
+   "match": "seed605_order1.jsonl",
+   "setting": "standard",
+   "hand": 11,
+   "hero": [
+    "2s",
+    "Jc"
+   ],
+   "opp": [
+    "2c",
+    "4c"
+   ],
+   "board": [
+    "Jd",
+    "2h",
+    "Js",
+    "5s"
+   ],
+   "pot": 1467,
+   "owed": 583,
+   "action": "raise",
+   "hero_net_chips": 7124
+  }
+ ],
+ "adaptive|river|air|raise": [
+  {
+   "match": "seed602_order1.jsonl",
+   "setting": "standard",
+   "hand": 64,
+   "hero": [
+    "Td",
+    "Qs"
+   ],
+   "opp": [
+    "7d",
+    "8c"
+   ],
+   "board": [
+    "As",
+    "Jd",
+    "3s",
+    "6c",
+    "Kc"
+   ],
+   "pot": 1584,
+   "owed": 704,
+   "action": "raise",
+   "hero_net_chips": 1144
+  },
+  {
+   "match": "seed602_order1.jsonl",
+   "setting": "turbo",
+   "hand": 64,
+   "hero": [
+    "Td",
+    "Qs"
+   ],
+   "opp": [
+    "7d",
+    "8c"
+   ],
+   "board": [
+    "As",
+    "Jd",
+    "3s",
+    "6c",
+    "Kc"
+   ],
+   "pot": 4968,
+   "owed": 2208,
+   "action": "raise",
+   "hero_net_chips": 3588
+  }
+ ],
+ "adaptive|river|twopair+|raise": [
+  {
+   "match": "seed603_order1.jsonl",
+   "setting": "standard",
+   "hand": 8,
+   "hero": [
+    "2d",
+    "2c"
+   ],
+   "opp": [
+    "3s",
+    "2s"
+   ],
+   "board": [
+    "Kd",
+    "Kh",
+    "Qs",
+    "7s",
+    "2h"
+   ],
+   "pot": 365,
+   "owed": 145,
+   "action": "raise",
+   "hero_net_chips": 442
+  },
+  {
+   "match": "seed605_order1.jsonl",
+   "setting": "standard",
+   "hand": 11,
+   "hero": [
+    "2s",
+    "Jc"
+   ],
+   "opp": [
+    "2c",
+    "4c"
+   ],
+   "board": [
+    "Jd",
+    "2h",
+    "Js",
+    "5s",
+    "8s"
+   ],
+   "pot": 5889,
+   "owed": 2341,
+   "action": "raise",
+   "hero_net_chips": 7124
+  },
+  {
+   "match": "seed612_order1.jsonl",
+   "setting": "standard",
+   "hand": 53,
+   "hero": [
+    "Ah",
+    "5h"
+   ],
+   "opp": [
+    "6s",
+    "7s"
+   ],
+   "board": [
+    "6h",
+    "9h",
+    "8c",
+    "5d",
+    "Th"
+   ],
+   "pot": 1518,
+   "owed": 858,
+   "action": "raise",
+   "hero_net_chips": 5926
+  }
+ ],
+ "adaptive|turn|air|fold": [
+  {
+   "match": "seed603_order2.jsonl",
+   "setting": "standard",
+   "hand": 20,
+   "hero": [
+    "Qc",
+    "8c"
+   ],
+   "opp": [
+    "Qd",
+    "Ks"
+   ],
+   "board": [
+    "6h",
+    "As",
+    "3h",
+    "9h"
+   ],
+   "pot": 1660,
+   "owed": 660,
+   "action": "fold",
+   "hero_net_chips": -500
+  },
+  {
+   "match": "seed606_order2.jsonl",
+   "setting": "standard",
+   "hand": 3,
+   "hero": [
+    "Qc",
+    "Kh"
+   ],
+   "opp": [
+    "4s",
+    "5s"
+   ],
+   "board": [
+    "8s",
+    "7d",
+    "3h",
+    "Jh"
+   ],
+   "pot": 812,
+   "owed": 288,
+   "action": "fold",
+   "hero_net_chips": -262
+  },
+  {
+   "match": "seed606_order2.jsonl",
+   "setting": "standard",
+   "hand": 9,
+   "hero": [
+    "Tc",
+    "7c"
+   ],
+   "opp": [
+    "Ks",
+    "2c"
+   ],
+   "board": [
+    "Jh",
+    "Ad",
+    "3c",
+    "5s"
+   ],
+   "pot": 775,
+   "owed": 275,
+   "action": "fold",
+   "hero_net_chips": -250
+  }
+ ],
+ "adaptive|river|twopair+|all_in": [
+  {
+   "match": "seed603_order2.jsonl",
+   "setting": "standard",
+   "hand": 25,
+   "hero": [
+    "7d",
+    "Kd"
+   ],
+   "opp": [
+    "Ah",
+    "Qh"
+   ],
+   "board": [
+    "Jd",
+    "5d",
+    "Kc",
+    "5c",
+    "Qd"
+   ],
+   "pot": 9661,
+   "owed": 3841,
+   "action": "all_in",
+   "hero_net_chips": 6751
+  },
+  {
+   "match": "seed604_order2.jsonl",
+   "setting": "standard",
+   "hand": 26,
+   "hero": [
+    "Ad",
+    "3h"
+   ],
+   "opp": [
+    "As",
+    "5d"
+   ],
+   "board": [
+    "3d",
+    "3c",
+    "Ah",
+    "5h",
+    "7c"
+   ],
+   "pot": 11769,
+   "owed": 4679,
+   "action": "all_in",
+   "hero_net_chips": 8224
+  },
+  {
+   "match": "seed604_order2.jsonl",
+   "setting": "turbo",
+   "hand": 26,
+   "hero": [
+    "Ad",
+    "3h"
+   ],
+   "opp": [
+    "As",
+    "5d"
+   ],
+   "board": [
+    "3d",
+    "3c",
+    "Ah",
+    "5h",
+    "7c"
+   ],
+   "pot": 15165,
+   "owed": 4533,
+   "action": "all_in",
+   "hero_net_chips": 9849
+  }
+ ],
+ "adaptive|flop|air|raise": [
+  {
+   "match": "seed604_order1.jsonl",
+   "setting": "standard",
+   "hand": 3,
+   "hero": [
+    "4h",
+    "Ah"
+   ],
+   "opp": [
+    "Kd",
+    "Qs"
+   ],
+   "board": [
+    "4d",
+    "Ad",
+    "Tc"
+   ],
+   "pot": 1023,
+   "owed": 363,
+   "action": "raise",
+   "hero_net_chips": 693
+  },
+  {
+   "match": "seed604_order1.jsonl",
+   "setting": "turbo",
+   "hand": 3,
+   "hero": [
+    "4h",
+    "Ah"
+   ],
+   "opp": [
+    "Kd",
+    "Qs"
+   ],
+   "board": [
+    "4d",
+    "Ad",
+    "Tc"
+   ],
+   "pot": 1023,
+   "owed": 363,
+   "action": "raise",
+   "hero_net_chips": 693
+  }
+ ],
+ "adaptive|flop|air|fold": [
+  {
+   "match": "seed608_order1.jsonl",
+   "setting": "standard",
+   "hand": 1,
+   "hero": [
+    "Qc",
+    "8d"
+   ],
+   "opp": [
+    "Jh",
+    "3h"
+   ],
+   "board": [
+    "5s",
+    "9s",
+    "As"
+   ],
+   "pot": 375,
+   "owed": 125,
+   "action": "fold",
+   "hero_net_chips": -125
+  },
+  {
+   "match": "seed614_order1.jsonl",
+   "setting": "standard",
+   "hand": 56,
+   "hero": [
+    "2s",
+    "Ah"
+   ],
+   "opp": [
+    "Kh",
+    "4s"
+   ],
+   "board": [
+    "8c",
+    "6h",
+    "7c"
+   ],
+   "pot": 1162,
+   "owed": 412,
+   "action": "fold",
+   "hero_net_chips": -375
+  },
+  {
+   "match": "seed616_order1.jsonl",
+   "setting": "standard",
+   "hand": 15,
+   "hero": [
+    "Jh",
+    "8c"
+   ],
+   "opp": [
+    "4c",
+    "6s"
+   ],
+   "board": [
+    "Th",
+    "2s",
+    "5c"
+   ],
+   "pot": 387,
+   "owed": 137,
+   "action": "fold",
+   "hero_net_chips": -125
+  }
+ ],
+ "adaptive|turn|twopair+|all_in": [
+  {
+   "match": "seed608_order1.jsonl",
+   "setting": "standard",
+   "hand": 56,
+   "hero": [
+    "Kc",
+    "Qh"
+   ],
+   "opp": [
+    "8h",
+    "8c"
+   ],
+   "board": [
+    "Kh",
+    "3d",
+    "3s",
+    "6h"
+   ],
+   "pot": 7622,
+   "owed": 3030,
+   "action": "all_in",
+   "hero_net_chips": 5326
+  },
+  {
+   "match": "seed631_order2.jsonl",
+   "setting": "standard",
+   "hand": 53,
+   "hero": [
+    "Jc",
+    "Qh"
+   ],
+   "opp": [
+    "8c",
+    "7c"
+   ],
+   "board": [
+    "Ac",
+    "5c",
+    "Kc",
+    "9c"
+   ],
+   "pot": 3754,
+   "owed": 1140,
+   "action": "all_in",
+   "hero_net_chips": 3613
+  },
+  {
+   "match": "seed634_order1.jsonl",
+   "setting": "standard",
+   "hand": 94,
+   "hero": [
+    "Qh",
+    "Ah"
+   ],
+   "opp": [
+    "Qc",
+    "Jc"
+   ],
+   "board": [
+    "9s",
+    "Jh",
+    "3d",
+    "Qs"
+   ],
+   "pot": 11832,
+   "owed": 4704,
+   "action": "all_in",
+   "hero_net_chips": -8268
+  }
+ ],
+ "adaptive|turn|pair|all_in": [
+  {
+   "match": "seed612_order1.jsonl",
+   "setting": "standard",
+   "hand": 39,
+   "hero": [
+    "5s",
+    "5d"
+   ],
+   "opp": [
+    "Qs",
+    "Ks"
+   ],
+   "board": [
+    "Qh",
+    "8d",
+    "5c",
+    "7s"
+   ],
+   "pot": 6171,
+   "owed": 1763,
+   "action": "all_in",
+   "hero_net_chips": 6192
+  },
+  {
+   "match": "seed625_order2.jsonl",
+   "setting": "turbo",
+   "hand": 74,
+   "hero": [
+    "2c",
+    "Ad"
+   ],
+   "opp": [
+    "Td",
+    "As"
+   ],
+   "board": [
+    "Ah",
+    "6d",
+    "9d",
+    "7h"
+   ],
+   "pot": 11334,
+   "owed": 3238,
+   "action": "all_in",
+   "hero_net_chips": -7286
+  },
+  {
+   "match": "seed635_order2.jsonl",
+   "setting": "turbo",
+   "hand": 20,
+   "hero": [
+    "Ac",
+    "8d"
+   ],
+   "opp": [
+    "9d",
+    "Jd"
+   ],
+   "board": [
+    "3d",
+    "8s",
+    "7s",
+    "3h"
+   ],
+   "pot": 6444,
+   "owed": 2286,
+   "action": "all_in",
+   "hero_net_chips": 4365
+  }
+ ],
+ "adaptive|turn|pair|raise": [
+  {
+   "match": "seed614_order2.jsonl",
+   "setting": "standard",
+   "hand": 22,
+   "hero": [
+    "Ks",
+    "5h"
+   ],
+   "opp": [
+    "7h",
+    "Ac"
+   ],
+   "board": [
+    "4d",
+    "3c",
+    "6s",
+    "7d"
+   ],
+   "pot": 616,
+   "owed": 176,
+   "action": "raise",
+   "hero_net_chips": 1705
+  },
+  {
+   "match": "seed603_order2.jsonl",
+   "setting": "turbo",
+   "hand": 25,
+   "hero": [
+    "7d",
+    "Kd"
+   ],
+   "opp": [
+    "Ah",
+    "Qh"
+   ],
+   "board": [
+    "Jd",
+    "5d",
+    "Kc",
+    "5c"
+   ],
+   "pot": 6444,
+   "owed": 2286,
+   "action": "raise",
+   "hero_net_chips": 4365
+  },
+  {
+   "match": "seed614_order2.jsonl",
+   "setting": "turbo",
+   "hand": 22,
+   "hero": [
+    "Ks",
+    "5h"
+   ],
+   "opp": [
+    "7h",
+    "Ac"
+   ],
+   "board": [
+    "4d",
+    "3c",
+    "6s",
+    "7d"
+   ],
+   "pot": 924,
+   "owed": 264,
+   "action": "raise",
+   "hero_net_chips": 2556
+  }
+ ],
+ "adaptive|river|pair|raise": [
+  {
+   "match": "seed619_order1.jsonl",
+   "setting": "standard",
+   "hand": 41,
+   "hero": [
+    "8h",
+    "Kh"
+   ],
+   "opp": [
+    "Ac",
+    "Th"
+   ],
+   "board": [
+    "3h",
+    "Js",
+    "4d",
+    "Qh",
+    "Ah"
+   ],
+   "pot": 924,
+   "owed": 264,
+   "action": "raise",
+   "hero_net_chips": 914
+  },
+  {
+   "match": "seed619_order1.jsonl",
+   "setting": "turbo",
+   "hand": 41,
+   "hero": [
+    "8h",
+    "Kh"
+   ],
+   "opp": [
+    "Ac",
+    "Th"
+   ],
+   "board": [
+    "3h",
+    "Js",
+    "4d",
+    "Qh",
+    "Ah"
+   ],
+   "pot": 1848,
+   "owed": 528,
+   "action": "raise",
+   "hero_net_chips": 2157
+  },
+  {
+   "match": "seed621_order1.jsonl",
+   "setting": "standard",
+   "hand": 28,
+   "hero": [
+    "Jc",
+    "Kc"
+   ],
+   "opp": [
+    "5h",
+    "3h"
+   ],
+   "board": [
+    "Th",
+    "9d",
+    "Tc",
+    "7c",
+    "2c"
+   ],
+   "pot": 792,
+   "owed": 352,
+   "action": "raise",
+   "hero_net_chips": 572
+  }
+ ],
+ "bluffer_high|river|pair|call": [
+  {
+   "match": "seed601_order1.jsonl",
+   "setting": "standard",
+   "hand": 36,
+   "hero": [
+    "3h",
+    "3d"
+   ],
+   "opp": [
+    "Ts",
+    "Js"
+   ],
+   "board": [
+    "2h",
+    "4d",
+    "9s",
+    "Qd",
+    "Qh"
+   ],
+   "pot": 3780,
+   "owed": 1680,
+   "action": "call",
+   "hero_net_chips": 2730
+  },
+  {
+   "match": "seed601_order1.jsonl",
+   "setting": "standard",
+   "hand": 49,
+   "hero": [
+    "3s",
+    "Jd"
+   ],
+   "opp": [
+    "Js",
+    "Tc"
+   ],
+   "board": [
+    "6c",
+    "3h",
+    "8d",
+    "Qc",
+    "8h"
+   ],
+   "pot": 1188,
+   "owed": 528,
+   "action": "call",
+   "hero_net_chips": 858
+  },
+  {
+   "match": "seed605_order2.jsonl",
+   "setting": "standard",
+   "hand": 16,
+   "hero": [
+    "9c",
+    "7d"
+   ],
+   "opp": [
+    "Ac",
+    "5d"
+   ],
+   "board": [
+    "9d",
+    "Qd",
+    "6c",
+    "8c",
+    "Ah"
+   ],
+   "pot": 308,
+   "owed": 88,
+   "action": "call",
+   "hero_net_chips": -198
+  }
+ ],
+ "bluffer_high|river|pair|raise": [
+  {
+   "match": "seed602_order1.jsonl",
+   "setting": "standard",
+   "hand": 30,
+   "hero": [
+    "Qd",
+    "8d"
+   ],
+   "opp": [
+    "8h",
+    "9c"
+   ],
+   "board": [
+    "Ad",
+    "Kc",
+    "5c",
+    "4d",
+    "5d"
+   ],
+   "pot": 792,
+   "owed": 352,
+   "action": "raise",
+   "hero_net_chips": 572
+  },
+  {
+   "match": "seed619_order1.jsonl",
+   "setting": "standard",
+   "hand": 41,
+   "hero": [
+    "8h",
+    "Kh"
+   ],
+   "opp": [
+    "Ac",
+    "Th"
+   ],
+   "board": [
+    "3h",
+    "Js",
+    "4d",
+    "Qh",
+    "Ah"
+   ],
+   "pot": 924,
+   "owed": 264,
+   "action": "raise",
+   "hero_net_chips": 914
+  },
+  {
+   "match": "seed602_order1.jsonl",
+   "setting": "turbo",
+   "hand": 30,
+   "hero": [
+    "Qd",
+    "8d"
+   ],
+   "opp": [
+    "8h",
+    "9c"
+   ],
+   "board": [
+    "Ad",
+    "Kc",
+    "5c",
+    "4d",
+    "5d"
+   ],
+   "pot": 1584,
+   "owed": 704,
+   "action": "raise",
+   "hero_net_chips": 1144
+  }
+ ],
+ "bluffer_high|turn|twopair+|raise": [
+  {
+   "match": "seed602_order1.jsonl",
+   "setting": "standard",
+   "hand": 36,
+   "hero": [
+    "Kd",
+    "9d"
+   ],
+   "opp": [
+    "Qh",
+    "Ts"
+   ],
+   "board": [
+    "9c",
+    "9h",
+    "Qd",
+    "Qs"
+   ],
+   "pot": 5582,
+   "owed": 1696,
+   "action": "raise",
+   "hero_net_chips": -7225
+  },
+  {
+   "match": "seed604_order2.jsonl",
+   "setting": "standard",
+   "hand": 26,
+   "hero": [
+    "Ad",
+    "3h"
+   ],
+   "opp": [
+    "As",
+    "5d"
+   ],
+   "board": [
+    "3d",
+    "3c",
+    "Ah",
+    "5h"
+   ],
+   "pot": 2931,
+   "owed": 1165,
+   "action": "raise",
+   "hero_net_chips": 8224
+  },
+  {
+   "match": "seed604_order2.jsonl",
+   "setting": "standard",
+   "hand": 44,
+   "hero": [
+    "8c",
+    "7s"
+   ],
+   "opp": [
+    "7d",
+    "7c"
+   ],
+   "board": [
+    "6d",
+    "7h",
+    "5d",
+    "9h"
+   ],
+   "pot": 3754,
+   "owed": 1140,
+   "action": "raise",
+   "hero_net_chips": 6250
+  }
+ ],
+ "bluffer_high|river|twopair+|raise": [
+  {
+   "match": "seed603_order1.jsonl",
+   "setting": "standard",
+   "hand": 8,
+   "hero": [
+    "2d",
+    "2c"
+   ],
+   "opp": [
+    "3s",
+    "2s"
+   ],
+   "board": [
+    "Kd",
+    "Kh",
+    "Qs",
+    "7s",
+    "2h"
+   ],
+   "pot": 365,
+   "owed": 145,
+   "action": "raise",
+   "hero_net_chips": 442
+  },
+  {
+   "match": "seed605_order1.jsonl",
+   "setting": "standard",
+   "hand": 11,
+   "hero": [
+    "2s",
+    "Jc"
+   ],
+   "opp": [
+    "2c",
+    "4c"
+   ],
+   "board": [
+    "Jd",
+    "2h",
+    "Js",
+    "5s",
+    "8s"
+   ],
+   "pot": 5889,
+   "owed": 2341,
+   "action": "raise",
+   "hero_net_chips": 7124
+  },
+  {
+   "match": "seed612_order1.jsonl",
+   "setting": "standard",
+   "hand": 53,
+   "hero": [
+    "Ah",
+    "5h"
+   ],
+   "opp": [
+    "6s",
+    "7s"
+   ],
+   "board": [
+    "6h",
+    "9h",
+    "8c",
+    "5d",
+    "Th"
+   ],
+   "pot": 1518,
+   "owed": 858,
+   "action": "raise",
+   "hero_net_chips": 5926
+  }
+ ],
+ "bluffer_high|river|twopair+|all_in": [
+  {
+   "match": "seed603_order2.jsonl",
+   "setting": "standard",
+   "hand": 25,
+   "hero": [
+    "7d",
+    "Kd"
+   ],
+   "opp": [
+    "Ah",
+    "Qh"
+   ],
+   "board": [
+    "Jd",
+    "5d",
+    "Kc",
+    "5c",
+    "Qd"
+   ],
+   "pot": 9661,
+   "owed": 3841,
+   "action": "all_in",
+   "hero_net_chips": 6751
+  },
+  {
+   "match": "seed604_order2.jsonl",
+   "setting": "standard",
+   "hand": 26,
+   "hero": [
+    "Ad",
+    "3h"
+   ],
+   "opp": [
+    "As",
+    "5d"
+   ],
+   "board": [
+    "3d",
+    "3c",
+    "Ah",
+    "5h",
+    "7c"
+   ],
+   "pot": 11769,
+   "owed": 4679,
+   "action": "all_in",
+   "hero_net_chips": 8224
+  },
+  {
+   "match": "seed619_order1.jsonl",
+   "setting": "turbo",
+   "hand": 25,
+   "hero": [
+    "4s",
+    "Ks"
+   ],
+   "opp": [
+    "8d",
+    "Td"
+   ],
+   "board": [
+    "9s",
+    "8h",
+    "Ts",
+    "Qs",
+    "Jh"
+   ],
+   "pot": 11055,
+   "owed": 4913,
+   "action": "all_in",
+   "hero_net_chips": 7984
+  }
+ ],
+ "bluffer_high|flop|air|raise": [
+  {
+   "match": "seed604_order1.jsonl",
+   "setting": "standard",
+   "hand": 3,
+   "hero": [
+    "4h",
+    "Ah"
+   ],
+   "opp": [
+    "Kd",
+    "Qs"
+   ],
+   "board": [
+    "4d",
+    "Ad",
+    "Tc"
+   ],
+   "pot": 1023,
+   "owed": 363,
+   "action": "raise",
+   "hero_net_chips": 693
+  },
+  {
+   "match": "seed615_order2.jsonl",
+   "setting": "standard",
+   "hand": 19,
+   "hero": [
+    "Kh",
+    "Jh"
+   ],
+   "opp": [
+    "6s",
+    "7h"
+   ],
+   "board": [
+    "Qc",
+    "Jc",
+    "Ks"
+   ],
+   "pot": 990,
+   "owed": 330,
+   "action": "raise",
+   "hero_net_chips": 660
+  },
+  {
+   "match": "seed604_order1.jsonl",
+   "setting": "turbo",
+   "hand": 3,
+   "hero": [
+    "4h",
+    "Ah"
+   ],
+   "opp": [
+    "Kd",
+    "Qs"
+   ],
+   "board": [
+    "4d",
+    "Ad",
+    "Tc"
+   ],
+   "pot": 1023,
+   "owed": 363,
+   "action": "raise",
+   "hero_net_chips": 693
+  }
+ ],
+ "bluffer_high|flop|air|all_in": [
+  {
+   "match": "seed605_order2.jsonl",
+   "setting": "standard",
+   "hand": 65,
+   "hero": [
+    "Qs",
+    "Qc"
+   ],
+   "opp": [
+    "9d",
+    "Ad"
+   ],
+   "board": [
+    "5d",
+    "7s",
+    "8d"
+   ],
+   "pot": 5425,
+   "owed": 1925,
+   "action": "all_in",
+   "hero_net_chips": -6253
+  },
+  {
+   "match": "seed619_order2.jsonl",
+   "setting": "standard",
+   "hand": 94,
+   "hero": [
+    "Kd",
+    "Ts"
+   ],
+   "opp": [
+    "Js",
+    "2s"
+   ],
+   "board": [
+    "Kc",
+    "7c",
+    "Qd"
+   ],
+   "pot": 5940,
+   "owed": 1980,
+   "action": "all_in",
+   "hero_net_chips": 3960
+  },
+  {
+   "match": "seed617_order2.jsonl",
+   "setting": "turbo",
+   "hand": 39,
+   "hero": [
+    "7h",
+    "Ad"
+   ],
+   "opp": [
+    "Qd",
+    "8s"
+   ],
+   "board": [
+    "Ac",
+    "Jc",
+    "Kh"
+   ],
+   "pot": 4092,
+   "owed": 1452,
+   "action": "all_in",
+   "hero_net_chips": -2772
+  }
+ ],
+ "bluffer_high|flop|air|fold": [
+  {
+   "match": "seed608_order1.jsonl",
+   "setting": "standard",
+   "hand": 1,
+   "hero": [
+    "Qc",
+    "8d"
+   ],
+   "opp": [
+    "Jh",
+    "3h"
+   ],
+   "board": [
+    "5s",
+    "9s",
+    "As"
+   ],
+   "pot": 375,
+   "owed": 125,
+   "action": "fold",
+   "hero_net_chips": -125
+  },
+  {
+   "match": "seed611_order2.jsonl",
+   "setting": "standard",
+   "hand": 56,
+   "hero": [
+    "Qs",
+    "6h"
+   ],
+   "opp": [
+    "7c",
+    "Ks"
+   ],
+   "board": [
+    "3h",
+    "8d",
+    "2d"
+   ],
+   "pot": 1125,
+   "owed": 375,
+   "action": "fold",
+   "hero_net_chips": -375
+  },
+  {
+   "match": "seed614_order1.jsonl",
+   "setting": "standard",
+   "hand": 56,
+   "hero": [
+    "2s",
+    "Ah"
+   ],
+   "opp": [
+    "Kh",
+    "4s"
+   ],
+   "board": [
+    "8c",
+    "6h",
+    "7c"
+   ],
+   "pot": 1162,
+   "owed": 412,
+   "action": "fold",
+   "hero_net_chips": -375
+  }
+ ],
+ "bluffer_high|turn|twopair+|all_in": [
+  {
+   "match": "seed611_order2.jsonl",
+   "setting": "standard",
+   "hand": 41,
+   "hero": [
+    "Kc",
+    "2h"
+   ],
+   "opp": [
+    "Ac",
+    "8c"
+   ],
+   "board": [
+    "2c",
+    "2s",
+    "8s",
+    "9s"
+   ],
+   "pot": 4395,
+   "owed": 1747,
+   "action": "all_in",
+   "hero_net_chips": 3071
+  },
+  {
+   "match": "seed617_order1.jsonl",
+   "setting": "turbo",
+   "hand": 54,
+   "hero": [
+    "Kh",
+    "9d"
+   ],
+   "opp": [
+    "Jd",
+    "9s"
+   ],
+   "board": [
+    "5d",
+    "5s",
+    "9h",
+    "3s"
+   ],
+   "pot": 7084,
+   "owed": 2816,
+   "action": "all_in",
+   "hero_net_chips": 4950
+  },
+  {
+   "match": "seed623_order1.jsonl",
+   "setting": "standard",
+   "hand": 48,
+   "hero": [
+    "7h",
+    "7s"
+   ],
+   "opp": [
+    "Jc",
+    "Js"
+   ],
+   "board": [
+    "6h",
+    "5c",
+    "2d",
+    "6s"
+   ],
+   "pot": 10016,
+   "owed": 3982,
+   "action": "all_in",
+   "hero_net_chips": -6999
+  }
+ ],
+ "bluffer_high|flop|pair|raise": [
+  {
+   "match": "seed612_order1.jsonl",
+   "setting": "standard",
+   "hand": 39,
+   "hero": [
+    "5s",
+    "5d"
+   ],
+   "opp": [
+    "Qs",
+    "Ks"
+   ],
+   "board": [
+    "Qh",
+    "8d",
+    "5c"
+   ],
+   "pot": 1848,
+   "owed": 528,
+   "action": "raise",
+   "hero_net_chips": 6192
+  },
+  {
+   "match": "seed618_order1.jsonl",
+   "setting": "standard",
+   "hand": 81,
+   "hero": [
+    "4d",
+    "4c"
+   ],
+   "opp": [
+    "Kd",
+    "Qh"
+   ],
+   "board": [
+    "7s",
+    "Kh",
+    "4h"
+   ],
+   "pot": 5544,
+   "owed": 1584,
+   "action": "raise",
+   "hero_net_chips": 7344
+  },
+  {
+   "match": "seed634_order2.jsonl",
+   "setting": "standard",
+   "hand": 21,
+   "hero": [
+    "Ad",
+    "9s"
+   ],
+   "opp": [
+    "Qs",
+    "As"
+   ],
+   "board": [
+    "9h",
+    "9c",
+    "Td"
+   ],
+   "pot": 1980,
+   "owed": 660,
+   "action": "raise",
+   "hero_net_chips": 6969
+  }
+ ],
+ "bluffer_high|turn|pair|all_in": [
+  {
+   "match": "seed612_order1.jsonl",
+   "setting": "standard",
+   "hand": 39,
+   "hero": [
+    "5s",
+    "5d"
+   ],
+   "opp": [
+    "Qs",
+    "Ks"
+   ],
+   "board": [
+    "Qh",
+    "8d",
+    "5c",
+    "7s"
+   ],
+   "pot": 6171,
+   "owed": 1763,
+   "action": "all_in",
+   "hero_net_chips": 6192
+  },
+  {
+   "match": "seed633_order1.jsonl",
+   "setting": "standard",
+   "hand": 103,
+   "hero": [
+    "As",
+    "Js"
+   ],
+   "opp": [
+    "Ad",
+    "6h"
+   ],
+   "board": [
+    "Ac",
+    "7s",
+    "2d",
+    "3h"
+   ],
+   "pot": 5667,
+   "owed": 1619,
+   "action": "all_in",
+   "hero_net_chips": -3643
+  }
+ ],
+ "bluffer_high|turn|pair|raise": [
+  {
+   "match": "seed614_order2.jsonl",
+   "setting": "standard",
+   "hand": 22,
+   "hero": [
+    "Ks",
+    "5h"
+   ],
+   "opp": [
+    "7h",
+    "Ac"
+   ],
+   "board": [
+    "4d",
+    "3c",
+    "6s",
+    "7d"
+   ],
+   "pot": 616,
+   "owed": 176,
+   "action": "raise",
+   "hero_net_chips": 1705
+  },
+  {
+   "match": "seed603_order2.jsonl",
+   "setting": "turbo",
+   "hand": 25,
+   "hero": [
+    "7d",
+    "Kd"
+   ],
+   "opp": [
+    "Ah",
+    "Qh"
+   ],
+   "board": [
+    "Jd",
+    "5d",
+    "Kc",
+    "5c"
+   ],
+   "pot": 6444,
+   "owed": 2286,
+   "action": "raise",
+   "hero_net_chips": 4365
+  },
+  {
+   "match": "seed614_order2.jsonl",
+   "setting": "turbo",
+   "hand": 22,
+   "hero": [
+    "Ks",
+    "5h"
+   ],
+   "opp": [
+    "7h",
+    "Ac"
+   ],
+   "board": [
+    "4d",
+    "3c",
+    "6s",
+    "7d"
+   ],
+   "pot": 924,
+   "owed": 264,
+   "action": "raise",
+   "hero_net_chips": 2556
+  }
+ ],
+ "bluffer_low|river|pair|call": [
+  {
+   "match": "seed601_order1.jsonl",
+   "setting": "standard",
+   "hand": 36,
+   "hero": [
+    "3h",
+    "3d"
+   ],
+   "opp": [
+    "Ts",
+    "Js"
+   ],
+   "board": [
+    "2h",
+    "4d",
+    "9s",
+    "Qd",
+    "Qh"
+   ],
+   "pot": 1890,
+   "owed": 840,
+   "action": "call",
+   "hero_net_chips": 1365
+  },
+  {
+   "match": "seed606_order2.jsonl",
+   "setting": "standard",
+   "hand": 55,
+   "hero": [
+    "Td",
+    "Ad"
+   ],
+   "opp": [
+    "6s",
+    "6c"
+   ],
+   "board": [
+    "Tc",
+    "Qs",
+    "5h",
+    "3c",
+    "9s"
+   ],
+   "pot": 15940,
+   "owed": 3242,
+   "action": "call",
+   "hero_net_chips": 9591
+  },
+  {
+   "match": "seed607_order1.jsonl",
+   "setting": "standard",
+   "hand": 44,
+   "hero": [
+    "Jd",
+    "Td"
+   ],
+   "opp": [
+    "Js",
+    "Kd"
+   ],
+   "board": [
+    "5d",
+    "2h",
+    "7s",
+    "8c",
+    "Jc"
+   ],
+   "pot": 1050,
+   "owed": 300,
+   "action": "call",
+   "hero_net_chips": -675
+  }
+ ],
+ "bluffer_low|river|twopair+|raise": [
+  {
+   "match": "seed601_order1.jsonl",
+   "setting": "standard",
+   "hand": 61,
+   "hero": [
+    "Qd",
+    "Ad"
+   ],
+   "opp": [
+    "4h",
+    "Kh"
+   ],
+   "board": [
+    "Jd",
+    "5s",
+    "7c",
+    "4d",
+    "Kd"
+   ],
+   "pot": 1460,
+   "owed": 580,
+   "action": "raise",
+   "hero_net_chips": 1766
+  },
+  {
+   "match": "seed603_order1.jsonl",
+   "setting": "standard",
+   "hand": 8,
+   "hero": [
+    "2d",
+    "2c"
+   ],
+   "opp": [
+    "3s",
+    "2s"
+   ],
+   "board": [
+    "Kd",
+    "Kh",
+    "Qs",
+    "7s",
+    "2h"
+   ],
+   "pot": 365,
+   "owed": 145,
+   "action": "raise",
+   "hero_net_chips": 442
+  },
+  {
+   "match": "seed605_order1.jsonl",
+   "setting": "standard",
+   "hand": 11,
+   "hero": [
+    "2s",
+    "Jc"
+   ],
+   "opp": [
+    "2c",
+    "4c"
+   ],
+   "board": [
+    "Jd",
+    "2h",
+    "Js",
+    "5s",
+    "8s"
+   ],
+   "pot": 5889,
+   "owed": 2341,
+   "action": "raise",
+   "hero_net_chips": 7124
+  }
+ ],
+ "bluffer_low|turn|twopair+|raise": [
+  {
+   "match": "seed602_order1.jsonl",
+   "setting": "standard",
+   "hand": 36,
+   "hero": [
+    "Kd",
+    "9d"
+   ],
+   "opp": [
+    "Qh",
+    "Ts"
+   ],
+   "board": [
+    "9c",
+    "9h",
+    "Qd",
+    "Qs"
+   ],
+   "pot": 5582,
+   "owed": 1696,
+   "action": "raise",
+   "hero_net_chips": -9581
+  },
+  {
+   "match": "seed604_order2.jsonl",
+   "setting": "standard",
+   "hand": 26,
+   "hero": [
+    "Ad",
+    "3h"
+   ],
+   "opp": [
+    "As",
+    "5d"
+   ],
+   "board": [
+    "3d",
+    "3c",
+    "Ah",
+    "5h"
+   ],
+   "pot": 2931,
+   "owed": 1165,
+   "action": "raise",
+   "hero_net_chips": 8224
+  },
+  {
+   "match": "seed605_order1.jsonl",
+   "setting": "standard",
+   "hand": 11,
+   "hero": [
+    "2s",
+    "Jc"
+   ],
+   "opp": [
+    "2c",
+    "4c"
+   ],
+   "board": [
+    "Jd",
+    "2h",
+    "Js",
+    "5s"
+   ],
+   "pot": 1467,
+   "owed": 583,
+   "action": "raise",
+   "hero_net_chips": 7124
+  }
+ ],
+ "bluffer_low|river|twopair+|all_in": [
+  {
+   "match": "seed603_order2.jsonl",
+   "setting": "standard",
+   "hand": 25,
+   "hero": [
+    "7d",
+    "Kd"
+   ],
+   "opp": [
+    "Ah",
+    "Qh"
+   ],
+   "board": [
+    "Jd",
+    "5d",
+    "Kc",
+    "5c",
+    "Qd"
+   ],
+   "pot": 9661,
+   "owed": 3841,
+   "action": "all_in",
+   "hero_net_chips": 6751
+  },
+  {
+   "match": "seed604_order2.jsonl",
+   "setting": "standard",
+   "hand": 26,
+   "hero": [
+    "Ad",
+    "3h"
+   ],
+   "opp": [
+    "As",
+    "5d"
+   ],
+   "board": [
+    "3d",
+    "3c",
+    "Ah",
+    "5h",
+    "7c"
+   ],
+   "pot": 11769,
+   "owed": 4679,
+   "action": "all_in",
+   "hero_net_chips": 8224
+  },
+  {
+   "match": "seed604_order2.jsonl",
+   "setting": "turbo",
+   "hand": 26,
+   "hero": [
+    "Ad",
+    "3h"
+   ],
+   "opp": [
+    "As",
+    "5d"
+   ],
+   "board": [
+    "3d",
+    "3c",
+    "Ah",
+    "5h",
+    "7c"
+   ],
+   "pot": 15190,
+   "owed": 4558,
+   "action": "all_in",
+   "hero_net_chips": 9874
+  }
+ ],
+ "bluffer_low|flop|air|raise": [
+  {
+   "match": "seed604_order1.jsonl",
+   "setting": "standard",
+   "hand": 3,
+   "hero": [
+    "4h",
+    "Ah"
+   ],
+   "opp": [
+    "Kd",
+    "Qs"
+   ],
+   "board": [
+    "4d",
+    "Ad",
+    "Tc"
+   ],
+   "pot": 1023,
+   "owed": 363,
+   "action": "raise",
+   "hero_net_chips": 693
+  },
+  {
+   "match": "seed604_order1.jsonl",
+   "setting": "turbo",
+   "hand": 3,
+   "hero": [
+    "4h",
+    "Ah"
+   ],
+   "opp": [
+    "Kd",
+    "Qs"
+   ],
+   "board": [
+    "4d",
+    "Ad",
+    "Tc"
+   ],
+   "pot": 1023,
+   "owed": 363,
+   "action": "raise",
+   "hero_net_chips": 693
+  }
+ ],
+ "bluffer_low|turn|air|fold": [
+  {
+   "match": "seed606_order2.jsonl",
+   "setting": "standard",
+   "hand": 3,
+   "hero": [
+    "Qc",
+    "Kh"
+   ],
+   "opp": [
+    "4s",
+    "5s"
+   ],
+   "board": [
+    "8s",
+    "7d",
+    "3h",
+    "Jh"
+   ],
+   "pot": 812,
+   "owed": 288,
+   "action": "fold",
+   "hero_net_chips": -262
+  },
+  {
+   "match": "seed606_order2.jsonl",
+   "setting": "standard",
+   "hand": 9,
+   "hero": [
+    "Tc",
+    "7c"
+   ],
+   "opp": [
+    "Ks",
+    "2c"
+   ],
+   "board": [
+    "Jh",
+    "Ad",
+    "3c",
+    "5s"
+   ],
+   "pot": 387,
+   "owed": 137,
+   "action": "fold",
+   "hero_net_chips": -125
+  },
+  {
+   "match": "seed607_order2.jsonl",
+   "setting": "standard",
+   "hand": 44,
+   "hero": [
+    "Js",
+    "Kd"
+   ],
+   "opp": [
+    "Jd",
+    "Td"
+   ],
+   "board": [
+    "5d",
+    "2h",
+    "7s",
+    "8c"
+   ],
+   "pot": 3069,
+   "owed": 1089,
+   "action": "fold",
+   "hero_net_chips": -990
+  }
+ ],
+ "bluffer_low|flop|air|fold": [
+  {
+   "match": "seed607_order1.jsonl",
+   "setting": "standard",
+   "hand": 136,
+   "hero": [
+    "4d",
+    "4s"
+   ],
+   "opp": [
+    "7s",
+    "Ac"
+   ],
+   "board": [
+    "Jh",
+    "8c",
+    "Ts"
+   ],
+   "pot": 4836,
+   "owed": 1716,
+   "action": "fold",
+   "hero_net_chips": -1560
+  },
+  {
+   "match": "seed614_order1.jsonl",
+   "setting": "standard",
+   "hand": 56,
+   "hero": [
+    "2s",
+    "Ah"
+   ],
+   "opp": [
+    "Kh",
+    "4s"
+   ],
+   "board": [
+    "8c",
+    "6h",
+    "7c"
+   ],
+   "pot": 1162,
+   "owed": 412,
+   "action": "fold",
+   "hero_net_chips": -375
+  },
+  {
+   "match": "seed616_order1.jsonl",
+   "setting": "standard",
+   "hand": 15,
+   "hero": [
+    "Jh",
+    "8c"
+   ],
+   "opp": [
+    "4c",
+    "6s"
+   ],
+   "board": [
+    "Th",
+    "2s",
+    "5c"
+   ],
+   "pot": 387,
+   "owed": 137,
+   "action": "fold",
+   "hero_net_chips": -125
+  }
+ ],
+ "bluffer_low|turn|twopair+|all_in": [
+  {
+   "match": "seed608_order1.jsonl",
+   "setting": "standard",
+   "hand": 56,
+   "hero": [
+    "Kc",
+    "Qh"
+   ],
+   "opp": [
+    "8h",
+    "8c"
+   ],
+   "board": [
+    "Kh",
+    "3d",
+    "3s",
+    "6h"
+   ],
+   "pot": 7622,
+   "owed": 3030,
+   "action": "all_in",
+   "hero_net_chips": 5326
+  },
+  {
+   "match": "seed623_order1.jsonl",
+   "setting": "standard",
+   "hand": 48,
+   "hero": [
+    "7h",
+    "7s"
+   ],
+   "opp": [
+    "Jc",
+    "Js"
+   ],
+   "board": [
+    "6h",
+    "5c",
+    "2d",
+    "6s"
+   ],
+   "pot": 10016,
+   "owed": 3982,
+   "action": "all_in",
+   "hero_net_chips": -6999
+  },
+  {
+   "match": "seed630_order2.jsonl",
+   "setting": "standard",
+   "hand": 103,
+   "hero": [
+    "Jd",
+    "Tc"
+   ],
+   "opp": [
+    "4s",
+    "4d"
+   ],
+   "board": [
+    "Qh",
+    "4c",
+    "As",
+    "Kh"
+   ],
+   "pot": 10465,
+   "owed": 3179,
+   "action": "all_in",
+   "hero_net_chips": 6822
+  }
+ ],
+ "bluffer_low|flop|air|all_in": [
+  {
+   "match": "seed608_order1.jsonl",
+   "setting": "standard",
+   "hand": 124,
+   "hero": [
+    "Qd",
+    "Ks"
+   ],
+   "opp": [
+    "Qc",
+    "Ah"
+   ],
+   "board": [
+    "2h",
+    "6h",
+    "Kc"
+   ],
+   "pot": 12060,
+   "owed": 4020,
+   "action": "all_in",
+   "hero_net_chips": 8040
+  }
+ ],
+ "bluffer_low|flop|pair|raise": [
+  {
+   "match": "seed612_order1.jsonl",
+   "setting": "standard",
+   "hand": 39,
+   "hero": [
+    "5s",
+    "5d"
+   ],
+   "opp": [
+    "Qs",
+    "Ks"
+   ],
+   "board": [
+    "Qh",
+    "8d",
+    "5c"
+   ],
+   "pot": 1848,
+   "owed": 528,
+   "action": "raise",
+   "hero_net_chips": 6192
+  },
+  {
+   "match": "seed618_order1.jsonl",
+   "setting": "standard",
+   "hand": 81,
+   "hero": [
+    "4d",
+    "4c"
+   ],
+   "opp": [
+    "Kd",
+    "Qh"
+   ],
+   "board": [
+    "7s",
+    "Kh",
+    "4h"
+   ],
+   "pot": 5544,
+   "owed": 1584,
+   "action": "raise",
+   "hero_net_chips": 8768
+  },
+  {
+   "match": "seed618_order1.jsonl",
+   "setting": "turbo",
+   "hand": 81,
+   "hero": [
+    "4d",
+    "4c"
+   ],
+   "opp": [
+    "Kd",
+    "Qh"
+   ],
+   "board": [
+    "7s",
+    "Kh",
+    "4h"
+   ],
+   "pot": 6440,
+   "owed": 1840,
+   "action": "raise",
+   "hero_net_chips": 6248
+  }
+ ],
+ "bluffer_low|turn|pair|all_in": [
+  {
+   "match": "seed612_order1.jsonl",
+   "setting": "standard",
+   "hand": 39,
+   "hero": [
+    "5s",
+    "5d"
+   ],
+   "opp": [
+    "Qs",
+    "Ks"
+   ],
+   "board": [
+    "Qh",
+    "8d",
+    "5c",
+    "7s"
+   ],
+   "pot": 6171,
+   "owed": 1763,
+   "action": "all_in",
+   "hero_net_chips": 6192
+  },
+  {
+   "match": "seed635_order2.jsonl",
+   "setting": "turbo",
+   "hand": 20,
+   "hero": [
+    "Ac",
+    "8d"
+   ],
+   "opp": [
+    "9d",
+    "Jd"
+   ],
+   "board": [
+    "3d",
+    "8s",
+    "7s",
+    "3h"
+   ],
+   "pot": 6444,
+   "owed": 2286,
+   "action": "all_in",
+   "hero_net_chips": 4365
+  }
+ ],
+ "bluffer_low|flop|pair|fold": [
+  {
+   "match": "seed613_order1.jsonl",
+   "setting": "standard",
+   "hand": 99,
+   "hero": [
+    "Qc",
+    "6s"
+   ],
+   "opp": [
+    "9d",
+    "Tc"
+   ],
+   "board": [
+    "9h",
+    "8d",
+    "3s"
+   ],
+   "pot": 1848,
+   "owed": 528,
+   "action": "fold",
+   "hero_net_chips": -660
+  },
+  {
+   "match": "seed633_order2.jsonl",
+   "setting": "standard",
+   "hand": 3,
+   "hero": [
+    "2d",
+    "Jd"
+   ],
+   "opp": [
+    "5d",
+    "5h"
+   ],
+   "board": [
+    "4c",
+    "6c",
+    "7h"
+   ],
+   "pot": 332,
+   "owed": 82,
+   "action": "fold",
+   "hero_net_chips": -125
+  },
+  {
+   "match": "seed633_order2.jsonl",
+   "setting": "turbo",
+   "hand": 3,
+   "hero": [
+    "2d",
+    "Jd"
+   ],
+   "opp": [
+    "5d",
+    "5h"
+   ],
+   "board": [
+    "4c",
+    "6c",
+    "7h"
+   ],
+   "pot": 332,
+   "owed": 82,
+   "action": "fold",
+   "hero_net_chips": -125
+  }
+ ],
+ "bluffer_low|turn|pair|raise": [
+  {
+   "match": "seed614_order2.jsonl",
+   "setting": "standard",
+   "hand": 22,
+   "hero": [
+    "Ks",
+    "5h"
+   ],
+   "opp": [
+    "7h",
+    "Ac"
+   ],
+   "board": [
+    "4d",
+    "3c",
+    "6s",
+    "7d"
+   ],
+   "pot": 616,
+   "owed": 176,
+   "action": "raise",
+   "hero_net_chips": 1705
+  },
+  {
+   "match": "seed603_order2.jsonl",
+   "setting": "turbo",
+   "hand": 25,
+   "hero": [
+    "7d",
+    "Kd"
+   ],
+   "opp": [
+    "Ah",
+    "Qh"
+   ],
+   "board": [
+    "Jd",
+    "5d",
+    "Kc",
+    "5c"
+   ],
+   "pot": 6444,
+   "owed": 2286,
+   "action": "raise",
+   "hero_net_chips": 4365
+  },
+  {
+   "match": "seed614_order2.jsonl",
+   "setting": "turbo",
+   "hand": 22,
+   "hero": [
+    "Ks",
+    "5h"
+   ],
+   "opp": [
+    "7h",
+    "Ac"
+   ],
+   "board": [
+    "4d",
+    "3c",
+    "6s",
+    "7d"
+   ],
+   "pot": 924,
+   "owed": 264,
+   "action": "raise",
+   "hero_net_chips": 2556
+  }
+ ],
+ "bluffer_low|river|air|call": [
+  {
+   "match": "seed617_order1.jsonl",
+   "setting": "standard",
+   "hand": 91,
+   "hero": [
+    "As",
+    "7h"
+   ],
+   "opp": [
+    "Ks",
+    "9c"
+   ],
+   "board": [
+    "Ts",
+    "5c",
+    "Js",
+    "8h",
+    "2h"
+   ],
+   "pot": 11905,
+   "owed": 5291,
+   "action": "call",
+   "hero_net_chips": 3750
+  },
+  {
+   "match": "seed617_order2.jsonl",
+   "setting": "standard",
+   "hand": 59,
+   "hero": [
+    "Td",
+    "Qs"
+   ],
+   "opp": [
+    "Ac",
+    "Th"
+   ],
+   "board": [
+    "7h",
+    "4c",
+    "6c",
+    "Jh",
+    "Qd"
+   ],
+   "pot": 1188,
+   "owed": 528,
+   "action": "call",
+   "hero_net_chips": 858
+  },
+  {
+   "match": "seed619_order2.jsonl",
+   "setting": "standard",
+   "hand": 35,
+   "hero": [
+    "Ac",
+    "6s"
+   ],
+   "opp": [
+    "Th",
+    "7d"
+   ],
+   "board": [
+    "3h",
+    "5c",
+    "Qc",
+    "Jh",
+    "Ad"
+   ],
+   "pot": 900,
+   "owed": 400,
+   "action": "call",
+   "hero_net_chips": 650
+  }
+ ],
+ "bluffer_low|river|pair|raise": [
+  {
+   "match": "seed619_order1.jsonl",
+   "setting": "standard",
+   "hand": 41,
+   "hero": [
+    "8h",
+    "Kh"
+   ],
+   "opp": [
+    "Ac",
+    "Th"
+   ],
+   "board": [
+    "3h",
+    "Js",
+    "4d",
+    "Qh",
+    "Ah"
+   ],
+   "pot": 924,
+   "owed": 264,
+   "action": "raise",
+   "hero_net_chips": 914
+  },
+  {
+   "match": "seed619_order1.jsonl",
+   "setting": "turbo",
+   "hand": 41,
+   "hero": [
+    "8h",
+    "Kh"
+   ],
+   "opp": [
+    "Ac",
+    "Th"
+   ],
+   "board": [
+    "3h",
+    "Js",
+    "4d",
+    "Qh",
+    "Ah"
+   ],
+   "pot": 1848,
+   "owed": 528,
+   "action": "raise",
+   "hero_net_chips": 2204
+  },
+  {
+   "match": "seed621_order1.jsonl",
+   "setting": "standard",
+   "hand": 28,
+   "hero": [
+    "Jc",
+    "Kc"
+   ],
+   "opp": [
+    "5h",
+    "3h"
+   ],
+   "board": [
+    "Th",
+    "9d",
+    "Tc",
+    "7c",
+    "2c"
+   ],
+   "pot": 792,
+   "owed": 352,
+   "action": "raise",
+   "hero_net_chips": 572
+  }
+ ],
+ "bluffer_mid|river|pair|call": [
+  {
+   "match": "seed601_order1.jsonl",
+   "setting": "standard",
+   "hand": 36,
+   "hero": [
+    "3h",
+    "3d"
+   ],
+   "opp": [
+    "Ts",
+    "Js"
+   ],
+   "board": [
+    "2h",
+    "4d",
+    "9s",
+    "Qd",
+    "Qh"
+   ],
+   "pot": 1890,
+   "owed": 840,
+   "action": "call",
+   "hero_net_chips": 1365
+  },
+  {
+   "match": "seed601_order1.jsonl",
+   "setting": "standard",
+   "hand": 52,
+   "hero": [
+    "6c",
+    "Ac"
+   ],
+   "opp": [
+    "9h",
+    "Ah"
+   ],
+   "board": [
+    "Kh",
+    "5d",
+    "5s",
+    "Tc",
+    "6h"
+   ],
+   "pot": 4234,
+   "owed": 754,
+   "action": "call",
+   "hero_net_chips": 2494
+  },
+  {
+   "match": "seed605_order2.jsonl",
+   "setting": "standard",
+   "hand": 16,
+   "hero": [
+    "9c",
+    "7d"
+   ],
+   "opp": [
+    "Ac",
+    "5d"
+   ],
+   "board": [
+    "9d",
+    "Qd",
+    "6c",
+    "8c",
+    "Ah"
+   ],
+   "pot": 308,
+   "owed": 88,
+   "action": "call",
+   "hero_net_chips": -198
+  }
+ ],
+ "bluffer_mid|turn|twopair+|raise": [
+  {
+   "match": "seed602_order1.jsonl",
+   "setting": "standard",
+   "hand": 36,
+   "hero": [
+    "Kd",
+    "9d"
+   ],
+   "opp": [
+    "Qh",
+    "Ts"
+   ],
+   "board": [
+    "9c",
+    "9h",
+    "Qd",
+    "Qs"
+   ],
+   "pot": 5582,
+   "owed": 1696,
+   "action": "raise",
+   "hero_net_chips": -9964
+  },
+  {
+   "match": "seed604_order2.jsonl",
+   "setting": "standard",
+   "hand": 26,
+   "hero": [
+    "Ad",
+    "3h"
+   ],
+   "opp": [
+    "As",
+    "5d"
+   ],
+   "board": [
+    "3d",
+    "3c",
+    "Ah",
+    "5h"
+   ],
+   "pot": 2931,
+   "owed": 1165,
+   "action": "raise",
+   "hero_net_chips": 8224
+  },
+  {
+   "match": "seed605_order1.jsonl",
+   "setting": "standard",
+   "hand": 11,
+   "hero": [
+    "2s",
+    "Jc"
+   ],
+   "opp": [
+    "2c",
+    "4c"
+   ],
+   "board": [
+    "Jd",
+    "2h",
+    "Js",
+    "5s"
+   ],
+   "pot": 1467,
+   "owed": 583,
+   "action": "raise",
+   "hero_net_chips": 7124
+  }
+ ],
+ "bluffer_mid|river|air|raise": [
+  {
+   "match": "seed602_order1.jsonl",
+   "setting": "standard",
+   "hand": 64,
+   "hero": [
+    "Td",
+    "Qs"
+   ],
+   "opp": [
+    "7d",
+    "8c"
+   ],
+   "board": [
+    "As",
+    "Jd",
+    "3s",
+    "6c",
+    "Kc"
+   ],
+   "pot": 1584,
+   "owed": 704,
+   "action": "raise",
+   "hero_net_chips": 1144
+  },
+  {
+   "match": "seed602_order1.jsonl",
+   "setting": "turbo",
+   "hand": 64,
+   "hero": [
+    "Td",
+    "Qs"
+   ],
+   "opp": [
+    "7d",
+    "8c"
+   ],
+   "board": [
+    "As",
+    "Jd",
+    "3s",
+    "6c",
+    "Kc"
+   ],
+   "pot": 4968,
+   "owed": 2208,
+   "action": "raise",
+   "hero_net_chips": 3588
+  }
+ ],
+ "bluffer_mid|river|twopair+|raise": [
+  {
+   "match": "seed603_order1.jsonl",
+   "setting": "standard",
+   "hand": 8,
+   "hero": [
+    "2d",
+    "2c"
+   ],
+   "opp": [
+    "3s",
+    "2s"
+   ],
+   "board": [
+    "Kd",
+    "Kh",
+    "Qs",
+    "7s",
+    "2h"
+   ],
+   "pot": 365,
+   "owed": 145,
+   "action": "raise",
+   "hero_net_chips": 442
+  },
+  {
+   "match": "seed605_order1.jsonl",
+   "setting": "standard",
+   "hand": 11,
+   "hero": [
+    "2s",
+    "Jc"
+   ],
+   "opp": [
+    "2c",
+    "4c"
+   ],
+   "board": [
+    "Jd",
+    "2h",
+    "Js",
+    "5s",
+    "8s"
+   ],
+   "pot": 5889,
+   "owed": 2341,
+   "action": "raise",
+   "hero_net_chips": 7124
+  },
+  {
+   "match": "seed612_order1.jsonl",
+   "setting": "standard",
+   "hand": 53,
+   "hero": [
+    "Ah",
+    "5h"
+   ],
+   "opp": [
+    "6s",
+    "7s"
+   ],
+   "board": [
+    "6h",
+    "9h",
+    "8c",
+    "5d",
+    "Th"
+   ],
+   "pot": 1518,
+   "owed": 858,
+   "action": "raise",
+   "hero_net_chips": 5926
+  }
+ ],
+ "bluffer_mid|river|twopair+|all_in": [
+  {
+   "match": "seed603_order2.jsonl",
+   "setting": "standard",
+   "hand": 25,
+   "hero": [
+    "7d",
+    "Kd"
+   ],
+   "opp": [
+    "Ah",
+    "Qh"
+   ],
+   "board": [
+    "Jd",
+    "5d",
+    "Kc",
+    "5c",
+    "Qd"
+   ],
+   "pot": 9661,
+   "owed": 3841,
+   "action": "all_in",
+   "hero_net_chips": 6751
+  },
+  {
+   "match": "seed604_order2.jsonl",
+   "setting": "standard",
+   "hand": 26,
+   "hero": [
+    "Ad",
+    "3h"
+   ],
+   "opp": [
+    "As",
+    "5d"
+   ],
+   "board": [
+    "3d",
+    "3c",
+    "Ah",
+    "5h",
+    "7c"
+   ],
+   "pot": 11769,
+   "owed": 4679,
+   "action": "all_in",
+   "hero_net_chips": 8224
+  },
+  {
+   "match": "seed604_order2.jsonl",
+   "setting": "turbo",
+   "hand": 26,
+   "hero": [
+    "Ad",
+    "3h"
+   ],
+   "opp": [
+    "As",
+    "5d"
+   ],
+   "board": [
+    "3d",
+    "3c",
+    "Ah",
+    "5h",
+    "7c"
+   ],
+   "pot": 15315,
+   "owed": 4683,
+   "action": "all_in",
+   "hero_net_chips": 9999
+  }
+ ],
+ "bluffer_mid|flop|air|raise": [
+  {
+   "match": "seed604_order1.jsonl",
+   "setting": "standard",
+   "hand": 3,
+   "hero": [
+    "4h",
+    "Ah"
+   ],
+   "opp": [
+    "Kd",
+    "Qs"
+   ],
+   "board": [
+    "4d",
+    "Ad",
+    "Tc"
+   ],
+   "pot": 1023,
+   "owed": 363,
+   "action": "raise",
+   "hero_net_chips": 693
+  },
+  {
+   "match": "seed604_order1.jsonl",
+   "setting": "turbo",
+   "hand": 3,
+   "hero": [
+    "4h",
+    "Ah"
+   ],
+   "opp": [
+    "Kd",
+    "Qs"
+   ],
+   "board": [
+    "4d",
+    "Ad",
+    "Tc"
+   ],
+   "pot": 1023,
+   "owed": 363,
+   "action": "raise",
+   "hero_net_chips": 693
+  }
+ ],
+ "bluffer_mid|flop|air|fold": [
+  {
+   "match": "seed608_order1.jsonl",
+   "setting": "standard",
+   "hand": 1,
+   "hero": [
+    "Qc",
+    "8d"
+   ],
+   "opp": [
+    "Jh",
+    "3h"
+   ],
+   "board": [
+    "5s",
+    "9s",
+    "As"
+   ],
+   "pot": 375,
+   "owed": 125,
+   "action": "fold",
+   "hero_net_chips": -125
+  },
+  {
+   "match": "seed614_order1.jsonl",
+   "setting": "standard",
+   "hand": 56,
+   "hero": [
+    "2s",
+    "Ah"
+   ],
+   "opp": [
+    "Kh",
+    "4s"
+   ],
+   "board": [
+    "8c",
+    "6h",
+    "7c"
+   ],
+   "pot": 1162,
+   "owed": 412,
+   "action": "fold",
+   "hero_net_chips": -375
+  },
+  {
+   "match": "seed616_order1.jsonl",
+   "setting": "standard",
+   "hand": 15,
+   "hero": [
+    "Jh",
+    "8c"
+   ],
+   "opp": [
+    "4c",
+    "6s"
+   ],
+   "board": [
+    "Th",
+    "2s",
+    "5c"
+   ],
+   "pot": 387,
+   "owed": 137,
+   "action": "fold",
+   "hero_net_chips": -125
+  }
+ ],
+ "bluffer_mid|turn|twopair+|all_in": [
+  {
+   "match": "seed608_order1.jsonl",
+   "setting": "standard",
+   "hand": 56,
+   "hero": [
+    "Kc",
+    "Qh"
+   ],
+   "opp": [
+    "8h",
+    "8c"
+   ],
+   "board": [
+    "Kh",
+    "3d",
+    "3s",
+    "6h"
+   ],
+   "pot": 7622,
+   "owed": 3030,
+   "action": "all_in",
+   "hero_net_chips": 5326
+  },
+  {
+   "match": "seed617_order1.jsonl",
+   "setting": "turbo",
+   "hand": 54,
+   "hero": [
+    "Kh",
+    "9d"
+   ],
+   "opp": [
+    "Jd",
+    "9s"
+   ],
+   "board": [
+    "5d",
+    "5s",
+    "9h",
+    "3s"
+   ],
+   "pot": 7084,
+   "owed": 2816,
+   "action": "all_in",
+   "hero_net_chips": 8202
+  },
+  {
+   "match": "seed631_order2.jsonl",
+   "setting": "standard",
+   "hand": 53,
+   "hero": [
+    "Jc",
+    "Qh"
+   ],
+   "opp": [
+    "8c",
+    "7c"
+   ],
+   "board": [
+    "Ac",
+    "5c",
+    "Kc",
+    "9c"
+   ],
+   "pot": 3754,
+   "owed": 1140,
+   "action": "all_in",
+   "hero_net_chips": 3613
+  }
+ ],
+ "bluffer_mid|flop|pair|raise": [
+  {
+   "match": "seed612_order1.jsonl",
+   "setting": "standard",
+   "hand": 39,
+   "hero": [
+    "5s",
+    "5d"
+   ],
+   "opp": [
+    "Qs",
+    "Ks"
+   ],
+   "board": [
+    "Qh",
+    "8d",
+    "5c"
+   ],
+   "pot": 1848,
+   "owed": 528,
+   "action": "raise",
+   "hero_net_chips": 6192
+  },
+  {
+   "match": "seed618_order1.jsonl",
+   "setting": "standard",
+   "hand": 81,
+   "hero": [
+    "4d",
+    "4c"
+   ],
+   "opp": [
+    "Kd",
+    "Qh"
+   ],
+   "board": [
+    "7s",
+    "Kh",
+    "4h"
+   ],
+   "pot": 5544,
+   "owed": 1584,
+   "action": "raise",
+   "hero_net_chips": 9632
+  },
+  {
+   "match": "seed618_order1.jsonl",
+   "setting": "turbo",
+   "hand": 81,
+   "hero": [
+    "4d",
+    "4c"
+   ],
+   "opp": [
+    "Kd",
+    "Qh"
+   ],
+   "board": [
+    "7s",
+    "Kh",
+    "4h"
+   ],
+   "pot": 6440,
+   "owed": 1840,
+   "action": "raise",
+   "hero_net_chips": 6248
+  }
+ ],
+ "bluffer_mid|turn|pair|all_in": [
+  {
+   "match": "seed612_order1.jsonl",
+   "setting": "standard",
+   "hand": 39,
+   "hero": [
+    "5s",
+    "5d"
+   ],
+   "opp": [
+    "Qs",
+    "Ks"
+   ],
+   "board": [
+    "Qh",
+    "8d",
+    "5c",
+    "7s"
+   ],
+   "pot": 6171,
+   "owed": 1763,
+   "action": "all_in",
+   "hero_net_chips": 6192
+  },
+  {
+   "match": "seed633_order1.jsonl",
+   "setting": "standard",
+   "hand": 103,
+   "hero": [
+    "As",
+    "Js"
+   ],
+   "opp": [
+    "Ad",
+    "6h"
+   ],
+   "board": [
+    "Ac",
+    "7s",
+    "2d",
+    "3h"
+   ],
+   "pot": 5667,
+   "owed": 1619,
+   "action": "all_in",
+   "hero_net_chips": -3643
+  },
+  {
+   "match": "seed635_order2.jsonl",
+   "setting": "turbo",
+   "hand": 20,
+   "hero": [
+    "Ac",
+    "8d"
+   ],
+   "opp": [
+    "9d",
+    "Jd"
+   ],
+   "board": [
+    "3d",
+    "8s",
+    "7s",
+    "3h"
+   ],
+   "pot": 6444,
+   "owed": 2286,
+   "action": "all_in",
+   "hero_net_chips": 4365
+  }
+ ],
+ "bluffer_mid|turn|pair|raise": [
+  {
+   "match": "seed614_order2.jsonl",
+   "setting": "standard",
+   "hand": 22,
+   "hero": [
+    "Ks",
+    "5h"
+   ],
+   "opp": [
+    "7h",
+    "Ac"
+   ],
+   "board": [
+    "4d",
+    "3c",
+    "6s",
+    "7d"
+   ],
+   "pot": 616,
+   "owed": 176,
+   "action": "raise",
+   "hero_net_chips": 1705
+  },
+  {
+   "match": "seed603_order2.jsonl",
+   "setting": "turbo",
+   "hand": 25,
+   "hero": [
+    "7d",
+    "Kd"
+   ],
+   "opp": [
+    "Ah",
+    "Qh"
+   ],
+   "board": [
+    "Jd",
+    "5d",
+    "Kc",
+    "5c"
+   ],
+   "pot": 6444,
+   "owed": 2286,
+   "action": "raise",
+   "hero_net_chips": 4365
+  },
+  {
+   "match": "seed614_order2.jsonl",
+   "setting": "turbo",
+   "hand": 22,
+   "hero": [
+    "Ks",
+    "5h"
+   ],
+   "opp": [
+    "7h",
+    "Ac"
+   ],
+   "board": [
+    "4d",
+    "3c",
+    "6s",
+    "7d"
+   ],
+   "pot": 924,
+   "owed": 264,
+   "action": "raise",
+   "hero_net_chips": 2556
+  }
+ ],
+ "bluffer_mid|river|pair|raise": [
+  {
+   "match": "seed619_order1.jsonl",
+   "setting": "standard",
+   "hand": 41,
+   "hero": [
+    "8h",
+    "Kh"
+   ],
+   "opp": [
+    "Ac",
+    "Th"
+   ],
+   "board": [
+    "3h",
+    "Js",
+    "4d",
+    "Qh",
+    "Ah"
+   ],
+   "pot": 924,
+   "owed": 264,
+   "action": "raise",
+   "hero_net_chips": 914
+  },
+  {
+   "match": "seed619_order1.jsonl",
+   "setting": "turbo",
+   "hand": 41,
+   "hero": [
+    "8h",
+    "Kh"
+   ],
+   "opp": [
+    "Ac",
+    "Th"
+   ],
+   "board": [
+    "3h",
+    "Js",
+    "4d",
+    "Qh",
+    "Ah"
+   ],
+   "pot": 1848,
+   "owed": 528,
+   "action": "raise",
+   "hero_net_chips": 2204
+  },
+  {
+   "match": "seed621_order1.jsonl",
+   "setting": "standard",
+   "hand": 28,
+   "hero": [
+    "Jc",
+    "Kc"
+   ],
+   "opp": [
+    "5h",
+    "3h"
+   ],
+   "board": [
+    "Th",
+    "9d",
+    "Tc",
+    "7c",
+    "2c"
+   ],
+   "pot": 792,
+   "owed": 352,
+   "action": "raise",
+   "hero_net_chips": 572
+  }
+ ],
+ "pressure|river|twopair+|raise": [
+  {
+   "match": "seed601_order1.jsonl",
+   "setting": "standard",
+   "hand": 61,
+   "hero": [
+    "Qd",
+    "Ad"
+   ],
+   "opp": [
+    "4h",
+    "Kh"
+   ],
+   "board": [
+    "Jd",
+    "5s",
+    "7c",
+    "4d",
+    "Kd"
+   ],
+   "pot": 1408,
+   "owed": 528,
+   "action": "raise",
+   "hero_net_chips": 1698
+  },
+  {
+   "match": "seed603_order1.jsonl",
+   "setting": "standard",
+   "hand": 8,
+   "hero": [
+    "2d",
+    "2c"
+   ],
+   "opp": [
+    "3s",
+    "2s"
+   ],
+   "board": [
+    "Kd",
+    "Kh",
+    "Qs",
+    "7s",
+    "2h"
+   ],
+   "pot": 352,
+   "owed": 132,
+   "action": "raise",
+   "hero_net_chips": 425
+  },
+  {
+   "match": "seed612_order1.jsonl",
+   "setting": "standard",
+   "hand": 53,
+   "hero": [
+    "Ah",
+    "5h"
+   ],
+   "opp": [
+    "6s",
+    "7s"
+   ],
+   "board": [
+    "6h",
+    "9h",
+    "8c",
+    "5d",
+    "Th"
+   ],
+   "pot": 6969,
+   "owed": 2613,
+   "action": "raise",
+   "hero_net_chips": 8406
+  }
+ ],
+ "pressure|flop|air|call": [
+  {
+   "match": "seed601_order1.jsonl",
+   "setting": "standard",
+   "hand": 64,
+   "hero": [
+    "Qc",
+    "8h"
+   ],
+   "opp": [
+    "4c",
+    "2s"
+   ],
+   "board": [
+    "Ad",
+    "3c",
+    "Kh"
+   ],
+   "pot": 1320,
+   "owed": 440,
+   "action": "call",
+   "hero_net_chips": 880
+  },
+  {
+   "match": "seed601_order1.jsonl",
+   "setting": "standard",
+   "hand": 72,
+   "hero": [
+    "Ad",
+    "Jc"
+   ],
+   "opp": [
+    "Js",
+    "Qd"
+   ],
+   "board": [
+    "9s",
+    "2h",
+    "4c"
+   ],
+   "pot": 1320,
+   "owed": 440,
+   "action": "call",
+   "hero_net_chips": 880
+  },
+  {
+   "match": "seed601_order1.jsonl",
+   "setting": "standard",
+   "hand": 80,
+   "hero": [
+    "Ah",
+    "2s"
+   ],
+   "opp": [
+    "3c",
+    "4c"
+   ],
+   "board": [
+    "7d",
+    "Qd",
+    "9d"
+   ],
+   "pot": 1980,
+   "owed": 660,
+   "action": "call",
+   "hero_net_chips": -1320
+  }
+ ],
+ "pressure|flop|twopair+|raise": [
+  {
+   "match": "seed601_order2.jsonl",
+   "setting": "standard",
+   "hand": 30,
+   "hero": [
+    "7c",
+    "8c"
+   ],
+   "opp": [
+    "Qc",
+    "8s"
+   ],
+   "board": [
+    "9h",
+    "Jd",
+    "Tc"
+   ],
+   "pot": 704,
+   "owed": 264,
+   "action": "raise",
+   "hero_net_chips": -1867
+  },
+  {
+   "match": "seed602_order1.jsonl",
+   "setting": "standard",
+   "hand": 36,
+   "hero": [
+    "Kd",
+    "9d"
+   ],
+   "opp": [
+    "Qh",
+    "Ts"
+   ],
+   "board": [
+    "9c",
+    "9h",
+    "Qd"
+   ],
+   "pot": 704,
+   "owed": 264,
+   "action": "raise",
+   "hero_net_chips": -7720
+  },
+  {
+   "match": "seed604_order2.jsonl",
+   "setting": "standard",
+   "hand": 26,
+   "hero": [
+    "Ad",
+    "3h"
+   ],
+   "opp": [
+    "As",
+    "5d"
+   ],
+   "board": [
+    "3d",
+    "3c",
+    "Ah"
+   ],
+   "pot": 704,
+   "owed": 264,
+   "action": "raise",
+   "hero_net_chips": 7207
+  }
+ ],
+ "pressure|river|twopair+|call": [
+  {
+   "match": "seed601_order2.jsonl",
+   "setting": "standard",
+   "hand": 61,
+   "hero": [
+    "4h",
+    "Kh"
+   ],
+   "opp": [
+    "Qd",
+    "Ad"
+   ],
+   "board": [
+    "Jd",
+    "5s",
+    "7c",
+    "4d",
+    "Kd"
+   ],
+   "pot": 2816,
+   "owed": 1056,
+   "action": "call",
+   "hero_net_chips": -1936
+  },
+  {
+   "match": "seed602_order2.jsonl",
+   "setting": "standard",
+   "hand": 28,
+   "hero": [
+    "Th",
+    "Jd"
+   ],
+   "opp": [
+    "Ac",
+    "7h"
+   ],
+   "board": [
+    "Qh",
+    "4h",
+    "4d",
+    "8h",
+    "2h"
+   ],
+   "pot": 1408,
+   "owed": 528,
+   "action": "call",
+   "hero_net_chips": 968
+  },
+  {
+   "match": "seed602_order2.jsonl",
+   "setting": "standard",
+   "hand": 36,
+   "hero": [
+    "Qh",
+    "Ts"
+   ],
+   "opp": [
+    "Kd",
+    "9d"
+   ],
+   "board": [
+    "9c",
+    "9h",
+    "Qd",
+    "Qs",
+    "8h"
+   ],
+   "pot": 18318,
+   "owed": 6524,
+   "action": "call",
+   "hero_net_chips": 7579
+  }
+ ],
+ "pressure|turn|twopair+|raise": [
+  {
+   "match": "seed602_order1.jsonl",
+   "setting": "standard",
+   "hand": 36,
+   "hero": [
+    "Kd",
+    "9d"
+   ],
+   "opp": [
+    "Qh",
+    "Ts"
+   ],
+   "board": [
+    "9c",
+    "9h",
+    "Qd",
+    "Qs"
+   ],
+   "pot": 2716,
+   "owed": 1018,
+   "action": "raise",
+   "hero_net_chips": -7720
+  },
+  {
+   "match": "seed604_order2.jsonl",
+   "setting": "standard",
+   "hand": 26,
+   "hero": [
+    "Ad",
+    "3h"
+   ],
+   "opp": [
+    "As",
+    "5d"
+   ],
+   "board": [
+    "3d",
+    "3c",
+    "Ah",
+    "5h"
+   ],
+   "pot": 2716,
+   "owed": 1018,
+   "action": "raise",
+   "hero_net_chips": 7207
+  },
+  {
+   "match": "seed605_order1.jsonl",
+   "setting": "standard",
+   "hand": 11,
+   "hero": [
+    "2s",
+    "Jc"
+   ],
+   "opp": [
+    "2c",
+    "4c"
+   ],
+   "board": [
+    "Jd",
+    "2h",
+    "Js",
+    "5s"
+   ],
+   "pot": 1360,
+   "owed": 510,
+   "action": "raise",
+   "hero_net_chips": 9159
+  }
+ ],
+ "pressure|river|pair|fold": [
+  {
+   "match": "seed602_order2.jsonl",
+   "setting": "standard",
+   "hand": 26,
+   "hero": [
+    "9h",
+    "9c"
+   ],
+   "opp": [
+    "3c",
+    "Ah"
+   ],
+   "board": [
+    "Qd",
+    "Kh",
+    "7h",
+    "6s",
+    "Ac"
+   ],
+   "pot": 11328,
+   "owed": 4248,
+   "action": "fold",
+   "hero_net_chips": -3540
+  },
+  {
+   "match": "seed602_order2.jsonl",
+   "setting": "standard",
+   "hand": 39,
+   "hero": [
+    "Kd",
+    "Jc"
+   ],
+   "opp": [
+    "Ad",
+    "6d"
+   ],
+   "board": [
+    "9c",
+    "5h",
+    "7h",
+    "Qs",
+    "Ah"
+   ],
+   "pot": 4224,
+   "owed": 1584,
+   "action": "fold",
+   "hero_net_chips": -1320
+  },
+  {
+   "match": "seed602_order2.jsonl",
+   "setting": "standard",
+   "hand": 98,
+   "hero": [
+    "8d",
+    "Qd"
+   ],
+   "opp": [
+    "Qs",
+    "8c"
+   ],
+   "board": [
+    "4d",
+    "3s",
+    "Qc",
+    "Jc",
+    "2c"
+   ],
+   "pot": 9880,
+   "owed": 3492,
+   "action": "fold",
+   "hero_net_chips": -3194
+  }
+ ],
+ "pressure|flop|air|raise": [
+  {
+   "match": "seed604_order1.jsonl",
+   "setting": "standard",
+   "hand": 3,
+   "hero": [
+    "4h",
+    "Ah"
+   ],
+   "opp": [
+    "Kd",
+    "Qs"
+   ],
+   "board": [
+    "4d",
+    "Ad",
+    "Tc"
+   ],
+   "pot": 990,
+   "owed": 330,
+   "action": "raise",
+   "hero_net_chips": 660
+  },
+  {
+   "match": "seed615_order2.jsonl",
+   "setting": "standard",
+   "hand": 43,
+   "hero": [
+    "7s",
+    "Ks"
+   ],
+   "opp": [
+    "Ac",
+    "Qc"
+   ],
+   "board": [
+    "7d",
+    "4d",
+    "Kh"
+   ],
+   "pot": 2970,
+   "owed": 990,
+   "action": "raise",
+   "hero_net_chips": 1980
+  },
+  {
+   "match": "seed615_order2.jsonl",
+   "setting": "standard",
+   "hand": 75,
+   "hero": [
+    "Jh",
+    "Td"
+   ],
+   "opp": [
+    "Ah",
+    "Qd"
+   ],
+   "board": [
+    "3s",
+    "Th",
+    "5d"
+   ],
+   "pot": 3960,
+   "owed": 1320,
+   "action": "raise",
+   "hero_net_chips": 2640
+  }
+ ],
+ "pressure|river|twopair+|all_in": [
+  {
+   "match": "seed604_order2.jsonl",
+   "setting": "standard",
+   "hand": 26,
+   "hero": [
+    "Ad",
+    "3h"
+   ],
+   "opp": [
+    "As",
+    "5d"
+   ],
+   "board": [
+    "3d",
+    "3c",
+    "Ah",
+    "5h",
+    "7c"
+   ],
+   "pot": 10483,
+   "owed": 3931,
+   "action": "all_in",
+   "hero_net_chips": 7207
+  },
+  {
+   "match": "seed604_order2.jsonl",
+   "setting": "turbo",
+   "hand": 26,
+   "hero": [
+    "Ad",
+    "3h"
+   ],
+   "opp": [
+    "As",
+    "5d"
+   ],
+   "board": [
+    "3d",
+    "3c",
+    "Ah",
+    "5h",
+    "7c"
+   ],
+   "pot": 13971,
+   "owed": 4137,
+   "action": "all_in",
+   "hero_net_chips": 9054
+  },
+  {
+   "match": "seed613_order1.jsonl",
+   "setting": "turbo",
+   "hand": 41,
+   "hero": [
+    "Jh",
+    "3h"
+   ],
+   "opp": [
+    "Qc",
+    "6c"
+   ],
+   "board": [
+    "8h",
+    "6s",
+    "Tc",
+    "2h",
+    "Qh"
+   ],
+   "pot": 8696,
+   "owed": 3600,
+   "action": "all_in",
+   "hero_net_chips": 6148
+  }
+ ],
+ "pressure|river|pair|call": [
+  {
+   "match": "seed606_order1.jsonl",
+   "setting": "standard",
+   "hand": 49,
+   "hero": [
+    "3h",
+    "Kc"
+   ],
+   "opp": [
+    "3c",
+    "Ad"
+   ],
+   "board": [
+    "Jh",
+    "Tc",
+    "Ac",
+    "2c",
+    "Qs"
+   ],
+   "pot": 5110,
+   "owed": 1916,
+   "action": "call",
+   "hero_net_chips": 3513
+  },
+  {
+   "match": "seed607_order2.jsonl",
+   "setting": "standard",
+   "hand": 44,
+   "hero": [
+    "Js",
+    "Kd"
+   ],
+   "opp": [
+    "Jd",
+    "Td"
+   ],
+   "board": [
+    "5d",
+    "2h",
+    "7s",
+    "8c",
+    "Jc"
+   ],
+   "pot": 4864,
+   "owed": 904,
+   "action": "call",
+   "hero_net_chips": 2884
+  },
+  {
+   "match": "seed610_order1.jsonl",
+   "setting": "standard",
+   "hand": 44,
+   "hero": [
+    "4d",
+    "4h"
+   ],
+   "opp": [
+    "Ad",
+    "Ac"
+   ],
+   "board": [
+    "6d",
+    "5c",
+    "Qh",
+    "2h",
+    "3d"
+   ],
+   "pot": 14266,
+   "owed": 4684,
+   "action": "call",
+   "hero_net_chips": 9475
+  }
+ ],
+ "pressure|flop|pair|raise": [
+  {
+   "match": "seed606_order2.jsonl",
+   "setting": "standard",
+   "hand": 4,
+   "hero": [
+    "Td",
+    "5s"
+   ],
+   "opp": [
+    "Ts",
+    "Ad"
+   ],
+   "board": [
+    "5d",
+    "Tc",
+    "2h"
+   ],
+   "pot": 352,
+   "owed": 132,
+   "action": "raise",
+   "hero_net_chips": 425
+  },
+  {
+   "match": "seed611_order1.jsonl",
+   "setting": "standard",
+   "hand": 34,
+   "hero": [
+    "Td",
+    "Th"
+   ],
+   "opp": [
+    "Qh",
+    "Ad"
+   ],
+   "board": [
+    "Jh",
+    "Qs",
+    "Tc"
+   ],
+   "pot": 6336,
+   "owed": 2376,
+   "action": "raise",
+   "hero_net_chips": 9771
+  },
+  {
+   "match": "seed612_order1.jsonl",
+   "setting": "standard",
+   "hand": 39,
+   "hero": [
+    "5s",
+    "5d"
+   ],
+   "opp": [
+    "Qs",
+    "Ks"
+   ],
+   "board": [
+    "Qh",
+    "8d",
+    "5c"
+   ],
+   "pot": 2112,
+   "owed": 792,
+   "action": "raise",
+   "hero_net_chips": 3804
+  }
+ ],
+ "pressure|flop|air|fold": [
+  {
+   "match": "seed606_order2.jsonl",
+   "setting": "standard",
+   "hand": 5,
+   "hero": [
+    "Td",
+    "5d"
+   ],
+   "opp": [
+    "9c",
+    "7h"
+   ],
+   "board": [
+    "4s",
+    "6c",
+    "Kc"
+   ],
+   "pot": 330,
+   "owed": 110,
+   "action": "fold",
+   "hero_net_chips": -110
+  },
+  {
+   "match": "seed607_order1.jsonl",
+   "setting": "standard",
+   "hand": 38,
+   "hero": [
+    "Jd",
+    "Qh"
+   ],
+   "opp": [
+    "8h",
+    "Tc"
+   ],
+   "board": [
+    "4c",
+    "5d",
+    "3c"
+   ],
+   "pot": 660,
+   "owed": 220,
+   "action": "fold",
+   "hero_net_chips": -220
+  },
+  {
+   "match": "seed614_order1.jsonl",
+   "setting": "standard",
+   "hand": 56,
+   "hero": [
+    "2s",
+    "Ah"
+   ],
+   "opp": [
+    "Kh",
+    "4s"
+   ],
+   "board": [
+    "8c",
+    "6h",
+    "7c"
+   ],
+   "pot": 990,
+   "owed": 330,
+   "action": "fold",
+   "hero_net_chips": -330
+  }
+ ],
+ "pressure|turn|twopair+|all_in": [
+  {
+   "match": "seed608_order1.jsonl",
+   "setting": "standard",
+   "hand": 56,
+   "hero": [
+    "Kc",
+    "Qh"
+   ],
+   "opp": [
+    "8h",
+    "8c"
+   ],
+   "board": [
+    "Kh",
+    "3d",
+    "3s",
+    "6h"
+   ],
+   "pot": 6969,
+   "owed": 2613,
+   "action": "all_in",
+   "hero_net_chips": 4791
+  },
+  {
+   "match": "seed605_order1.jsonl",
+   "setting": "turbo",
+   "hand": 11,
+   "hero": [
+    "2s",
+    "Jc"
+   ],
+   "opp": [
+    "2c",
+    "4c"
+   ],
+   "board": [
+    "Jd",
+    "2h",
+    "Js",
+    "5s"
+   ],
+   "pot": 11180,
+   "owed": 4628,
+   "action": "all_in",
+   "hero_net_chips": 7904
+  },
+  {
+   "match": "seed624_order1.jsonl",
+   "setting": "standard",
+   "hand": 56,
+   "hero": [
+    "7s",
+    "As"
+   ],
+   "opp": [
+    "Qs",
+    "9d"
+   ],
+   "board": [
+    "7d",
+    "Qc",
+    "7c",
+    "8h"
+   ],
+   "pot": 4076,
+   "owed": 1528,
+   "action": "all_in",
+   "hero_net_chips": 2802
+  }
+ ],
+ "pressure|turn|pair|raise": [
+  {
+   "match": "seed613_order2.jsonl",
+   "setting": "standard",
+   "hand": 26,
+   "hero": [
+    "Th",
+    "9h"
+   ],
+   "opp": [
+    "8s",
+    "Qc"
+   ],
+   "board": [
+    "4h",
+    "7h",
+    "Qh",
+    "Tc"
+   ],
+   "pot": 2716,
+   "owed": 1018,
+   "action": "raise",
+   "hero_net_chips": 7207
+  },
+  {
+   "match": "seed614_order2.jsonl",
+   "setting": "standard",
+   "hand": 22,
+   "hero": [
+    "Ks",
+    "5h"
+   ],
+   "opp": [
+    "7h",
+    "Ac"
+   ],
+   "board": [
+    "4d",
+    "3c",
+    "6s",
+    "7d"
+   ],
+   "pot": 704,
+   "owed": 264,
+   "action": "raise",
+   "hero_net_chips": 1867
+  },
+  {
+   "match": "seed605_order2.jsonl",
+   "setting": "turbo",
+   "hand": 44,
+   "hero": [
+    "Kh",
+    "Ac"
+   ],
+   "opp": [
+    "4c",
+    "Ks"
+   ],
+   "board": [
+    "Qs",
+    "Js",
+    "Kd",
+    "2h"
+   ],
+   "pot": 4646,
+   "owed": 1742,
+   "action": "raise",
+   "hero_net_chips": 6509
+  }
+ ],
+ "pressure|river|pair|all_in": [
+  {
+   "match": "seed613_order2.jsonl",
+   "setting": "standard",
+   "hand": 26,
+   "hero": [
+    "Th",
+    "9h"
+   ],
+   "opp": [
+    "8s",
+    "Qc"
+   ],
+   "board": [
+    "4h",
+    "7h",
+    "Qh",
+    "Tc",
+    "9c"
+   ],
+   "pot": 10483,
+   "owed": 3931,
+   "action": "all_in",
+   "hero_net_chips": 7207
+  }
+ ],
+ "pressure|flop|pair|all_in": [
+  {
+   "match": "seed618_order1.jsonl",
+   "setting": "standard",
+   "hand": 81,
+   "hero": [
+    "4d",
+    "4c"
+   ],
+   "opp": [
+    "Kd",
+    "Qh"
+   ],
+   "board": [
+    "7s",
+    "Kh",
+    "4h"
+   ],
+   "pot": 6336,
+   "owed": 2376,
+   "action": "all_in",
+   "hero_net_chips": 7593
+  },
+  {
+   "match": "seed611_order1.jsonl",
+   "setting": "turbo",
+   "hand": 34,
+   "hero": [
+    "Td",
+    "Th"
+   ],
+   "opp": [
+    "Qh",
+    "Ad"
+   ],
+   "board": [
+    "Jh",
+    "Qs",
+    "Tc"
+   ],
+   "pot": 12672,
+   "owed": 4752,
+   "action": "all_in",
+   "hero_net_chips": 8712
+  },
+  {
+   "match": "seed612_order1.jsonl",
+   "setting": "turbo",
+   "hand": 39,
+   "hero": [
+    "5s",
+    "5d"
+   ],
+   "opp": [
+    "Qs",
+    "Ks"
+   ],
+   "board": [
+    "Qh",
+    "8d",
+    "5c"
+   ],
+   "pot": 4224,
+   "owed": 1584,
+   "action": "all_in",
+   "hero_net_chips": 4900
+  }
+ ],
+ "pressure|river|pair|raise": [
+  {
+   "match": "seed619_order1.jsonl",
+   "setting": "standard",
+   "hand": 41,
+   "hero": [
+    "8h",
+    "Kh"
+   ],
+   "opp": [
+    "Ac",
+    "Th"
+   ],
+   "board": [
+    "3h",
+    "Js",
+    "4d",
+    "Qh",
+    "Ah"
+   ],
+   "pot": 1056,
+   "owed": 396,
+   "action": "raise",
+   "hero_net_chips": 1274
+  },
+  {
+   "match": "seed619_order2.jsonl",
+   "setting": "standard",
+   "hand": 60,
+   "hero": [
+    "2c",
+    "Kc"
+   ],
+   "opp": [
+    "Tc",
+    "Ad"
+   ],
+   "board": [
+    "5c",
+    "Td",
+    "7c",
+    "2h",
+    "8c"
+   ],
+   "pot": 6812,
+   "owed": 2554,
+   "action": "raise",
+   "hero_net_chips": 8217
+  },
+  {
+   "match": "seed619_order1.jsonl",
+   "setting": "turbo",
+   "hand": 41,
+   "hero": [
+    "8h",
+    "Kh"
+   ],
+   "opp": [
+    "Ac",
+    "Th"
+   ],
+   "board": [
+    "3h",
+    "Js",
+    "4d",
+    "Qh",
+    "Ah"
+   ],
+   "pot": 2112,
+   "owed": 792,
+   "action": "raise",
+   "hero_net_chips": 2548
+  }
+ ],
+ "adaptive|flop|twopair+|all_in": [
+  {
+   "match": "seed601_order1.jsonl",
+   "setting": "turbo",
+   "hand": 30,
+   "hero": [
+    "Qc",
+    "8s"
+   ],
+   "opp": [
+    "7c",
+    "8c"
+   ],
+   "board": [
+    "9h",
+    "Jd",
+    "Tc"
+   ],
+   "pot": 9498,
+   "owed": 3142,
+   "action": "all_in",
+   "hero_net_chips": 6320
+  }
+ ],
+ "adaptive|flop|pair|all_in": [
+  {
+   "match": "seed612_order1.jsonl",
+   "setting": "turbo",
+   "hand": 39,
+   "hero": [
+    "5s",
+    "5d"
+   ],
+   "opp": [
+    "Qs",
+    "Ks"
+   ],
+   "board": [
+    "Qh",
+    "8d",
+    "5c"
+   ],
+   "pot": 3696,
+   "owed": 1056,
+   "action": "all_in",
+   "hero_net_chips": 2376
+  }
+ ],
+ "adaptive|flop|air|all_in": [
+  {
+   "match": "seed617_order2.jsonl",
+   "setting": "turbo",
+   "hand": 39,
+   "hero": [
+    "7h",
+    "Ad"
+   ],
+   "opp": [
+    "Qd",
+    "8s"
+   ],
+   "board": [
+    "Ac",
+    "Jc",
+    "Kh"
+   ],
+   "pot": 4092,
+   "owed": 1452,
+   "action": "all_in",
+   "hero_net_chips": -2772
+  }
+ ],
+ "bluffer_high|flop|twopair+|all_in": [
+  {
+   "match": "seed601_order1.jsonl",
+   "setting": "turbo",
+   "hand": 30,
+   "hero": [
+    "Qc",
+    "8s"
+   ],
+   "opp": [
+    "7c",
+    "8c"
+   ],
+   "board": [
+    "9h",
+    "Jd",
+    "Tc"
+   ],
+   "pot": 9498,
+   "owed": 3142,
+   "action": "all_in",
+   "hero_net_chips": 6320
+  },
+  {
+   "match": "seed608_order1.jsonl",
+   "setting": "turbo",
+   "hand": 56,
+   "hero": [
+    "Kc",
+    "Qh"
+   ],
+   "opp": [
+    "8h",
+    "8c"
+   ],
+   "board": [
+    "Kh",
+    "3d",
+    "3s"
+   ],
+   "pot": 8897,
+   "owed": 3537,
+   "action": "all_in",
+   "hero_net_chips": 6217
+  }
+ ],
+ "bluffer_high|flop|pair|all_in": [
+  {
+   "match": "seed612_order1.jsonl",
+   "setting": "turbo",
+   "hand": 39,
+   "hero": [
+    "5s",
+    "5d"
+   ],
+   "opp": [
+    "Qs",
+    "Ks"
+   ],
+   "board": [
+    "Qh",
+    "8d",
+    "5c"
+   ],
+   "pot": 3696,
+   "owed": 1056,
+   "action": "all_in",
+   "hero_net_chips": 2376
+  }
+ ],
+ "bluffer_low|flop|twopair+|all_in": [
+  {
+   "match": "seed601_order1.jsonl",
+   "setting": "turbo",
+   "hand": 30,
+   "hero": [
+    "Qc",
+    "8s"
+   ],
+   "opp": [
+    "7c",
+    "8c"
+   ],
+   "board": [
+    "9h",
+    "Jd",
+    "Tc"
+   ],
+   "pot": 9498,
+   "owed": 3142,
+   "action": "all_in",
+   "hero_net_chips": 6320
+  }
+ ],
+ "bluffer_low|river|air|raise": [
+  {
+   "match": "seed602_order1.jsonl",
+   "setting": "turbo",
+   "hand": 64,
+   "hero": [
+    "Td",
+    "Qs"
+   ],
+   "opp": [
+    "7d",
+    "8c"
+   ],
+   "board": [
+    "As",
+    "Jd",
+    "3s",
+    "6c",
+    "Kc"
+   ],
+   "pot": 4968,
+   "owed": 2208,
+   "action": "raise",
+   "hero_net_chips": 3588
+  },
+  {
+   "match": "seed638_order2.jsonl",
+   "setting": "standard",
+   "hand": 23,
+   "hero": [
+    "Jc",
+    "5c"
+   ],
+   "opp": [
+    "8s",
+    "6s"
+   ],
+   "board": [
+    "Kc",
+    "Qs",
+    "9s",
+    "Ac",
+    "7c"
+   ],
+   "pot": 792,
+   "owed": 352,
+   "action": "raise",
+   "hero_net_chips": 572
+  },
+  {
+   "match": "seed638_order2.jsonl",
+   "setting": "turbo",
+   "hand": 23,
+   "hero": [
+    "Jc",
+    "5c"
+   ],
+   "opp": [
+    "8s",
+    "6s"
+   ],
+   "board": [
+    "Kc",
+    "Qs",
+    "9s",
+    "Ac",
+    "7c"
+   ],
+   "pot": 1188,
+   "owed": 528,
+   "action": "raise",
+   "hero_net_chips": 858
+  }
+ ],
+ "bluffer_low|flop|pair|all_in": [
+  {
+   "match": "seed612_order1.jsonl",
+   "setting": "turbo",
+   "hand": 39,
+   "hero": [
+    "5s",
+    "5d"
+   ],
+   "opp": [
+    "Qs",
+    "Ks"
+   ],
+   "board": [
+    "Qh",
+    "8d",
+    "5c"
+   ],
+   "pot": 3696,
+   "owed": 1056,
+   "action": "all_in",
+   "hero_net_chips": 2376
+  }
+ ],
+ "bluffer_mid|flop|twopair+|all_in": [
+  {
+   "match": "seed601_order1.jsonl",
+   "setting": "turbo",
+   "hand": 30,
+   "hero": [
+    "Qc",
+    "8s"
+   ],
+   "opp": [
+    "7c",
+    "8c"
+   ],
+   "board": [
+    "9h",
+    "Jd",
+    "Tc"
+   ],
+   "pot": 9498,
+   "owed": 3142,
+   "action": "all_in",
+   "hero_net_chips": 6320
+  }
+ ],
+ "bluffer_mid|flop|pair|all_in": [
+  {
+   "match": "seed612_order1.jsonl",
+   "setting": "turbo",
+   "hand": 39,
+   "hero": [
+    "5s",
+    "5d"
+   ],
+   "opp": [
+    "Qs",
+    "Ks"
+   ],
+   "board": [
+    "Qh",
+    "8d",
+    "5c"
+   ],
+   "pot": 3696,
+   "owed": 1056,
+   "action": "all_in",
+   "hero_net_chips": 2376
+  }
+ ],
+ "bluffer_mid|flop|air|all_in": [
+  {
+   "match": "seed617_order2.jsonl",
+   "setting": "turbo",
+   "hand": 39,
+   "hero": [
+    "7h",
+    "Ad"
+   ],
+   "opp": [
+    "Qd",
+    "8s"
+   ],
+   "board": [
+    "Ac",
+    "Jc",
+    "Kh"
+   ],
+   "pot": 4092,
+   "owed": 1452,
+   "action": "all_in",
+   "hero_net_chips": -2772
+  }
+ ],
+ "bluffer_high|flop|pair|fold": [
+  {
+   "match": "seed633_order2.jsonl",
+   "setting": "standard",
+   "hand": 3,
+   "hero": [
+    "2d",
+    "Jd"
+   ],
+   "opp": [
+    "5d",
+    "5h"
+   ],
+   "board": [
+    "4c",
+    "6c",
+    "7h"
+   ],
+   "pot": 332,
+   "owed": 82,
+   "action": "fold",
+   "hero_net_chips": -125
+  },
+  {
+   "match": "seed633_order2.jsonl",
+   "setting": "turbo",
+   "hand": 3,
+   "hero": [
+    "2d",
+    "Jd"
+   ],
+   "opp": [
+    "5d",
+    "5h"
+   ],
+   "board": [
+    "4c",
+    "6c",
+    "7h"
+   ],
+   "pot": 332,
+   "owed": 82,
+   "action": "fold",
+   "hero_net_chips": -125
+  }
+ ],
+ "bluffer_high|river|air|raise": [
+  {
+   "match": "seed638_order2.jsonl",
+   "setting": "standard",
+   "hand": 23,
+   "hero": [
+    "Jc",
+    "5c"
+   ],
+   "opp": [
+    "8s",
+    "6s"
+   ],
+   "board": [
+    "Kc",
+    "Qs",
+    "9s",
+    "Ac",
+    "7c"
+   ],
+   "pot": 792,
+   "owed": 352,
+   "action": "raise",
+   "hero_net_chips": 572
+  }
+ ],
+ "bluffer_mid|flop|pair|fold": [
+  {
+   "match": "seed633_order2.jsonl",
+   "setting": "standard",
+   "hand": 3,
+   "hero": [
+    "2d",
+    "Jd"
+   ],
+   "opp": [
+    "5d",
+    "5h"
+   ],
+   "board": [
+    "4c",
+    "6c",
+    "7h"
+   ],
+   "pot": 332,
+   "owed": 82,
+   "action": "fold",
+   "hero_net_chips": -125
+  },
+  {
+   "match": "seed633_order2.jsonl",
+   "setting": "turbo",
+   "hand": 3,
+   "hero": [
+    "2d",
+    "Jd"
+   ],
+   "opp": [
+    "5d",
+    "5h"
+   ],
+   "board": [
+    "4c",
+    "6c",
+    "7h"
+   ],
+   "pot": 332,
+   "owed": 82,
+   "action": "fold",
+   "hero_net_chips": -125
+  }
+ ],
+ "pressure|flop|air|all_in": [
+  {
+   "match": "seed636_order2.jsonl",
+   "setting": "standard",
+   "hand": 122,
+   "hero": [
+    "Qs",
+    "Kh"
+   ],
+   "opp": [
+    "Ts",
+    "Jh"
+   ],
+   "board": [
+    "Qh",
+    "6c",
+    "7d"
+   ],
+   "pot": 12060,
+   "owed": 4020,
+   "action": "all_in",
+   "hero_net_chips": 8040
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+V3.4 in BB vs rangebot opens (rangebot mixes 2.0x/2.5x/3.0x): action counts + defend%, vs exact MDF
+  2.0x  ante    n=  17 fold 47% defend 53% | exact MDF 53%
+  2.0x  noante  n= 461 fold 49% defend 51% | exact MDF 50%
+  2.5x  ante    n=  19 fold 74% defend 26% | exact MDF 46%
+  2.5x  noante  n= 676 fold 48% defend 52% | exact MDF 43%
+  3.0x+ ante    n=  40 fold 68% defend 32% | exact MDF 40%
+  3.0x+ noante  n= 608 fold 51% defend 49% | exact MDF 38%
+BB option after rangebot limp: {'BB option after limp: raise': 68, 'BB option after limp: check': 33}
+V3.4 faces a raise after its own post-flop bet (street, response): {('flop', 'call'): 31, ('turn', 'call'): 43, ('river', 'call'): 9, ('flop', 'raise'): 4, ('river', 'raise'): 2, ('river', 'all_in'): 4, ('turn', 'all_in'): 1, ('turn', 'raise'): 1}
+V3.4 facing river bets by size: {'<=0.45': {'call': 47, 'fold': 32, 'raise': 2, 'all_in': 1}, '0.45-0.9': {'call': 139, 'fold': 202, 'raise': 7, 'all_in': 4}, '>0.9': {'fold': 104, 'call': 34, 'raise': 2}}
+V3.4 SB facing re-raise (ratio of 3-bet to open):  {3.4: {'call': 76, 'fold': 137, 'raise': 6}}

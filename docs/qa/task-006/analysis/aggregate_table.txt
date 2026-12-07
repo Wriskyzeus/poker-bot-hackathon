@@ -1,0 +1,48 @@
+blk   struct   opp           pairs   W   D   L  matchwins  score  prob
+dev   flat10bb adaptive         20   6  11   3   23/40     0.575     0
+dev   flat10bb bluffer_high     20   2  14   4   18/40     0.450     0
+dev   flat10bb bluffer_low      20   3  13   4   19/40     0.475     0
+dev   flat10bb bluffer_mid      20   2  13   5   17/40     0.425     0
+dev   flat10bb pressure         20   5  12   3   22/40     0.550     0
+dev   standard adaptive         20   1  12   7   14/40     0.350     0
+dev   standard bluffer_high     20   1  11   8   13/40     0.325     0
+dev   standard bluffer_low      20   1  16   3   18/40     0.450     0
+dev   standard bluffer_mid      20   1  13   6   15/40     0.375     0
+dev   standard pressure         20   2  10   8   14/40     0.350     0
+dev   turbo    adaptive         20   2  12   6   16/40     0.400     0
+dev   turbo    bluffer_high     20   2  12   6   16/40     0.400     0
+dev   turbo    bluffer_low      20   1  13   6   15/40     0.375     0
+dev   turbo    bluffer_mid      20   2  11   7   15/40     0.375     0
+dev   turbo    pressure         20   5   7   8   17/40     0.425     0
+hold  flat10bb adaptive         20   5  11   4   21/40     0.525     0
+hold  flat10bb bluffer_high     20   4  15   1   23/40     0.575     0
+hold  flat10bb bluffer_low      20   4  15   1   23/40     0.575     0
+hold  flat10bb bluffer_mid      20   4  15   1   23/40     0.575     0
+hold  flat10bb pressure         20   3  14   3   20/40     0.500     0
+hold  standard adaptive         20   3  13   4   19/40     0.475     0
+hold  standard bluffer_high     20   1  15   4   17/40     0.425     0
+hold  standard bluffer_low      20   3  10   7   16/40     0.400     0
+hold  standard bluffer_mid      20   4  12   4   20/40     0.500     0
+hold  standard pressure         20   2  11   7   15/40     0.375     0
+hold  turbo    adaptive         20   2  13   5   17/40     0.425     0
+hold  turbo    bluffer_high     20   5  13   2   23/40     0.575     0
+hold  turbo    bluffer_low      20   4  11   5   19/40     0.475     0
+hold  turbo    bluffer_mid      20   3  12   5   18/40     0.450     0
+hold  turbo    pressure         20   3  11   6   17/40     0.425     0
+
+COMBINED dev+hold
+flat10bb adaptive      pairs W/D/L 11/22/ 7  match wins 44/80  pair-score 0.550
+flat10bb bluffer_high  pairs W/D/L  6/29/ 5  match wins 41/80  pair-score 0.512
+flat10bb bluffer_low   pairs W/D/L  7/28/ 5  match wins 42/80  pair-score 0.525
+flat10bb bluffer_mid   pairs W/D/L  6/28/ 6  match wins 40/80  pair-score 0.500
+flat10bb pressure      pairs W/D/L  8/26/ 6  match wins 42/80  pair-score 0.525
+standard adaptive      pairs W/D/L  4/25/11  match wins 33/80  pair-score 0.412
+standard bluffer_high  pairs W/D/L  2/26/12  match wins 30/80  pair-score 0.375
+standard bluffer_low   pairs W/D/L  4/26/10  match wins 34/80  pair-score 0.425
+standard bluffer_mid   pairs W/D/L  5/25/10  match wins 35/80  pair-score 0.438
+standard pressure      pairs W/D/L  4/21/15  match wins 29/80  pair-score 0.362
+turbo    adaptive      pairs W/D/L  4/25/11  match wins 33/80  pair-score 0.412
+turbo    bluffer_high  pairs W/D/L  7/25/ 8  match wins 39/80  pair-score 0.487
+turbo    bluffer_low   pairs W/D/L  5/24/11  match wins 34/80  pair-score 0.425
+turbo    bluffer_mid   pairs W/D/L  5/23/12  match wins 33/80  pair-score 0.412
+turbo    pressure      pairs W/D/L  8/18/14  match wins 34/80  pair-score 0.425

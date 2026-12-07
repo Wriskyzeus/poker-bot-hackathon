@@ -1,0 +1,53 @@
+=== V3.4 vs pressure, standard blinds, 180 matches, 14899 hands. Hero total -2415 bb = -0.162 bb/hand (chips -500000)
+
+-- by position and effective stack at hand start (n, bb/hand, total bb, total chips)
+  BB  15-30bb  n= 1104  -0.599 bb/hand      -661 bb    -192765 chips
+  BB  30-60bb  n= 1852  -0.344 bb/hand      -638 bb    -108142 chips
+  BB  <=15bb   n=  936  -0.172 bb/hand      -161 bb     -81900 chips
+  BB  >60bb    n= 3559  -0.212 bb/hand      -754 bb     -82181 chips
+  SB  15-30bb  n= 1063  -0.191 bb/hand      -203 bb     -41287 chips
+  SB  30-60bb  n= 1881  -0.412 bb/hand      -775 bb    -128780 chips
+  SB  <=15bb   n=  945  +0.129 bb/hand      +122 bb     +60274 chips
+  SB  >60bb    n= 3559  +0.184 bb/hand      +656 bb     +74781 chips
+
+-- preflop lines with the largest total impact (H=hero V3.4, O=opponent; R raise, J all-in, C call, F fold, X check)
+  BB  OR HF                              n= 2655    -1.00 bb/hand     -2666 bb
+  BB  ALL                                n= 7451    -0.30 bb/hand     -2214 bb
+  SB  HR OR HF                           n=  694    -2.20 bb/hand     -1529 bb
+  BB  OR HC ->flop                       n= 2110    -0.49 bb/hand     -1040 bb
+  SB  HF                                 n= 1921    -0.51 bb/hand      -978 bb
+  SB  HR OR HC ->flop                    n=  391    -1.16 bb/hand      -453 bb
+  BB  OJ HF                              n=  402    -1.04 bb/hand      -419 bb
+  SB  ALL                                n= 7448    -0.03 bb/hand      -201 bb
+  SB  HR OJ HF                           n=   83    -2.24 bb/hand      -186 bb
+  SB  HR OR HR OC ->flop                 n=    4   +39.28 bb/hand      +157 bb
+  BB  OR HR OR HR OC ->flop              n=    2  +130.19 bb/hand      +260 bb
+  BB  OR HR OF                           n=  150    +2.20 bb/hand      +330 bb
+  SB  HR OC ->flop                       n= 2036    +0.19 bb/hand      +396 bb
+  BB  OR HR OC ->flop                    n=  118    +4.95 bb/hand      +584 bb
+  BB  OF                                 n= 1831    +0.51 bb/hand      +937 bb
+  SB  HR OF                              n= 2137    +1.01 bb/hand     +2160 bb
+
+-- opponent's reply to hero's SB open (eff>=20bb): n=4600  {'call': '1887 (41%)', 'fold': '1659 (36%)', 'raise': '1054 (23%)'}
+   hero facing 3-bet of 3.0x its open: n=1054 {'call': '35%', 'fold': '62%', 'raise': '3%'}
+   opponent's reply to hero's 4-bet/jam: n=28 {'fold': 19, 'call': 4, 'all_in': 5}
+-- hero in BB facing an open (eff>=20bb), by open size
+   open 2.2x: n=4812 fold 52% call 42% 3-bet 6% jam 0%
+   opponent's reply to hero's (non-all-in) 3-bet: n=301 {'fold': '145 (48%)', 'call': '115 (38%)', 'raise': '41 (14%)'}
+-- realised whole-hand result by hero's preflop choice (NOT a like-for-like EV comparison: different hands)
+   hero call vs 3bet          n=  371   -1.20 bb/hand
+   hero call vs open          n= 2014   -0.49 bb/hand
+   hero fold vs 3bet          n=  655   -2.20 bb/hand
+   hero fold vs open          n= 2497   -1.00 bb/hand
+   hero raise vs 3bet         n=   28   +9.67 bb/hand
+   hero raise vs open         n=  301   +3.16 bb/hand
+-- hero SB first action by stack: {'>60bb': {'fold': 937, 'raise': 2622}, '30-60bb': {'raise': 1443, 'fold': 438}, '15-30bb': {'raise': 535, 'fold': 187}}
+-- opponent postflop when able to bet first/after check: {('flop', 'check'): 2654, ('turn', 'check'): 2447, ('river', 'check'): 1738, ('flop', 'bet'): 1493, ('turn', 'bet'): 971, ('river', 'bet'): 1218}
+-- hero postflop with no bet to face (check vs bet; and what the opponent did facing the bet)
+   flop   after opp check    n= 1838 hero bets 22.0%  | opp folds to those bets 100% (405/405)
+   flop   hero first to act  n= 2256 hero bets 23.9%  | opp folds to those bets 83% (448/540)
+   river  after opp check    n=  954 hero bets  5.0%  | opp folds to those bets 96% (46/48)
+   river  hero first to act  n= 1473 hero bets  7.7%  | opp folds to those bets 39% (45/114)
+   turn   after opp check    n= 1393 hero bets 13.6%  | opp folds to those bets 100% (190/190)
+   turn   hero first to act  n= 1758 hero bets 16.2%  | opp folds to those bets 56% (160/285)
+examples 3bet: [('seed601_order1.jsonl', 100, 23, 'OR HR OF', 2.3), ('seed601_order2.jsonl', 31, 83, 'OR HR OC', 7.7), ('seed602_order2.jsonl', 20, 99, 'OR HR OC', 7.7)]

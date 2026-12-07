@@ -1,0 +1,198 @@
+
+## V3.4 facing bets, standard blinds, vs bluffer_low, by street x size
+  flop medium<=0.8                           n= 288  fold  6.9%  call 89.2%  raise  3.8%
+  flop small<=0.4                            n= 140  fold  1.4%  call 96.4%  raise  2.1%
+  river medium<=0.8                          n= 496  fold 74.0%  call 22.2%  raise  3.8%
+  river over>1.2                             n=  49  fold 81.6%  call 14.3%  raise  4.1%
+  river pot<=1.2                             n=   6  fold 83.3%  call 16.7%  raise  0.0%
+  river small<=0.4                           n=  87  fold 69.0%  call 28.7%  raise  2.3%
+  turn medium<=0.8                           n= 349  fold 25.8%  call 68.8%  raise  5.4%
+  turn small<=0.4                            n= 142  fold 16.2%  call 82.4%  raise  1.4%
+
+## V3.4 facing bets, standard blinds, vs bluffer_mid, by street x size
+  flop medium<=0.8                           n= 343  fold  5.2%  call 92.1%  raise  2.6%
+  flop small<=0.4                            n= 129  fold  0.8%  call 97.7%  raise  1.6%
+  river medium<=0.8                          n= 556  fold 69.8%  call 27.2%  raise  3.1%
+  river over>1.2                             n=  47  fold 80.9%  call 14.9%  raise  4.3%
+  river pot<=1.2                             n=   4  fold 100.0%  call  0.0%  raise  0.0%
+  river small<=0.4                           n=  75  fold 58.7%  call 36.0%  raise  5.3%
+  turn medium<=0.8                           n= 357  fold 24.9%  call 69.7%  raise  5.3%
+  turn small<=0.4                            n= 136  fold 14.0%  call 83.8%  raise  2.2%
+
+## V3.4 facing bets, standard blinds, vs bluffer_high, by street x size
+  flop medium<=0.8                           n= 417  fold  4.6%  call 92.1%  raise  3.4%
+  flop small<=0.4                            n= 128  fold  0.8%  call 97.7%  raise  1.6%
+  river medium<=0.8                          n= 548  fold 66.2%  call 30.3%  raise  3.5%
+  river over>1.2                             n=  97  fold 81.4%  call 16.5%  raise  2.1%
+  river pot<=1.2                             n=  10  fold 50.0%  call 50.0%  raise  0.0%
+  river small<=0.4                           n=  74  fold 58.1%  call 39.2%  raise  2.7%
+  turn medium<=0.8                           n= 380  fold 23.4%  call 70.8%  raise  5.8%
+  turn small<=0.4                            n= 123  fold  9.8%  call 87.8%  raise  2.4%
+
+## V3.4 facing bets, standard blinds, vs adaptive, by street x size
+  flop medium<=0.8                           n= 336  fold  5.7%  call 91.7%  raise  2.7%
+  flop small<=0.4                            n= 124  fold  0.8%  call 97.6%  raise  1.6%
+  river medium<=0.8                          n= 542  fold 68.8%  call 28.0%  raise  3.1%
+  river over>1.2                             n=  45  fold 80.0%  call 15.6%  raise  4.4%
+  river pot<=1.2                             n=   4  fold 75.0%  call 25.0%  raise  0.0%
+  river small<=0.4                           n=  71  fold 62.0%  call 33.8%  raise  4.2%
+  turn medium<=0.8                           n= 346  fold 24.0%  call 70.8%  raise  5.2%
+  turn small<=0.4                            n= 132  fold 12.9%  call 84.8%  raise  2.3%
+
+## V3.4 facing bets, standard blinds, vs pressure, by street x size
+  flop medium<=0.8                           n= 651  fold  6.3%  call 90.2%  raise  3.5%
+  flop small<=0.4                            n=   1  fold  0.0%  call 100.0%  raise  0.0%
+  river medium<=0.8                          n= 527  fold 69.4%  call 27.1%  raise  3.4%
+  river pot<=1.2                             n=   1  fold 100.0%  call  0.0%  raise  0.0%
+  river small<=0.4                           n=  18  fold 61.1%  call 38.9%  raise  0.0%
+  turn medium<=0.8                           n= 421  fold 22.3%  call 72.2%  raise  5.5%
+  turn small<=0.4                            n=   9  fold  0.0%  call 100.0%  raise  0.0%
+
+## V3.4 facing RIVER bets by opponent truth (standard, all opps)
+  adaptive | air                             n=  65  fold 80.0%  call 18.5%  raise  1.5%
+  adaptive | pair                            n= 159  fold 76.1%  call 22.0%  raise  1.9%
+  adaptive | twopair+                        n= 438  fold 64.6%  call 31.3%  raise  4.1%
+  bluffer_high | air                         n=  95  fold 85.3%  call 13.7%  raise  1.1%
+  bluffer_high | pair                        n= 196  fold 74.0%  call 23.5%  raise  2.6%
+  bluffer_high | twopair+                    n= 438  fold 60.3%  call 35.8%  raise  3.9%
+  bluffer_low | air                          n=  36  fold 86.1%  call 11.1%  raise  2.8%
+  bluffer_low | pair                         n= 134  fold 81.3%  call 16.4%  raise  2.2%
+  bluffer_low | twopair+                     n= 468  fold 70.9%  call 25.0%  raise  4.1%
+  bluffer_mid | air                          n=  68  fold 77.9%  call 20.6%  raise  1.5%
+  bluffer_mid | pair                         n= 162  fold 76.5%  call 21.6%  raise  1.9%
+  bluffer_mid | twopair+                     n= 452  fold 65.7%  call 30.1%  raise  4.2%
+  pressure | pair                            n=  75  fold 69.3%  call 25.3%  raise  5.3%
+  pressure | twopair+                        n= 471  fold 69.2%  call 27.8%  raise  3.0%
+
+## V3.4 facing FLOP/TURN bets by opponent truth (standard, all opps)
+  adaptive | flop air                        n= 186  fold  4.3%  call 95.2%  raise  0.5%
+  adaptive | flop pair                       n= 152  fold  0.7%  call 98.0%  raise  1.3%
+  adaptive | flop twopair+                   n= 122  fold  9.0%  call 84.4%  raise  6.6%
+  adaptive | turn air                        n=  79  fold 31.6%  call 68.4%  raise  0.0%
+  adaptive | turn pair                       n= 144  fold 14.6%  call 82.6%  raise  2.8%
+  adaptive | turn twopair+                   n= 255  fold 21.2%  call 72.2%  raise  6.7%
+  bluffer_high | flop air                    n= 251  fold  4.0%  call 94.0%  raise  2.0%
+  bluffer_high | flop pair                   n= 174  fold  0.6%  call 97.7%  raise  1.7%
+  bluffer_high | flop twopair+               n= 120  fold  7.5%  call 85.8%  raise  6.7%
+  bluffer_high | turn air                    n=  98  fold 31.6%  call 68.4%  raise  0.0%
+  bluffer_high | turn pair                   n= 161  fold 14.3%  call 82.0%  raise  3.7%
+  bluffer_high | turn twopair+               n= 244  fold 19.3%  call 73.0%  raise  7.8%
+  bluffer_low | flop air                     n= 139  fold  5.0%  call 93.5%  raise  1.4%
+  bluffer_low | flop pair                    n= 155  fold  1.3%  call 97.4%  raise  1.3%
+  bluffer_low | flop twopair+                n= 134  fold  9.7%  call 82.8%  raise  7.5%
+  bluffer_low | turn air                     n=  67  fold 32.8%  call 67.2%  raise  0.0%
+  bluffer_low | turn pair                    n= 144  fold 17.4%  call 81.2%  raise  1.4%
+  bluffer_low | turn twopair+                n= 280  fold 23.6%  call 69.6%  raise  6.8%
+  bluffer_mid | flop air                     n= 192  fold  4.7%  call 94.8%  raise  0.5%
+  bluffer_mid | flop pair                    n= 156  fold  0.6%  call 98.1%  raise  1.3%
+  bluffer_mid | flop twopair+                n= 124  fold  7.3%  call 86.3%  raise  6.5%
+  bluffer_mid | turn air                     n=  83  fold 33.7%  call 66.3%  raise  0.0%
+  bluffer_mid | turn pair                    n= 147  fold 15.0%  call 81.6%  raise  3.4%
+  bluffer_mid | turn twopair+                n= 263  fold 22.1%  call 71.5%  raise  6.5%
+  pressure | flop air                        n= 245  fold  3.7%  call 93.9%  raise  2.4%
+  pressure | flop pair                       n= 251  fold  6.8%  call 89.2%  raise  4.0%
+  pressure | flop twopair+                   n= 156  fold  9.6%  call 85.9%  raise  4.5%
+  pressure | turn pair                       n= 135  fold 26.7%  call 68.1%  raise  5.2%
+  pressure | turn twopair+                   n= 295  fold 19.7%  call 74.9%  raise  5.4%
+
+## preflop V3.4 action mix (standard)
+   ('adaptive', 'BB', 'facing_1raise') {'call': 767, 'fold': 1102, 'raise': 111, 'all_in': 22} n=2002
+   ('adaptive', 'BB', 'facing_3raise') {'call': 8, 'raise': 3} n=11
+   ('adaptive', 'SB', 'facing_2raise') {'call': 99, 'fold': 165, 'all_in': 5, 'raise': 7} n=276
+   ('adaptive', 'SB', 'facing_3raise') {'all_in': 2} n=2
+   ('adaptive', 'SB', 'first_in') {'fold': 857, 'raise': 2225, 'all_in': 70} n=3152
+   ('bluffer_high', 'BB', 'facing_1raise') {'call': 732, 'fold': 970, 'raise': 106, 'all_in': 15} n=1823
+   ('bluffer_high', 'BB', 'facing_3raise') {'call': 9, 'raise': 3} n=12
+   ('bluffer_high', 'SB', 'facing_2raise') {'call': 100, 'fold': 156, 'raise': 8} n=264
+   ('bluffer_high', 'SB', 'facing_3raise') {'all_in': 2} n=2
+   ('bluffer_high', 'SB', 'first_in') {'fold': 769, 'raise': 2056, 'all_in': 48} n=2873
+   ('bluffer_low', 'BB', 'facing_1raise') {'call': 855, 'fold': 1126, 'raise': 114, 'all_in': 28} n=2123
+   ('bluffer_low', 'BB', 'facing_3raise') {'call': 8, 'raise': 3} n=11
+   ('bluffer_low', 'SB', 'facing_2raise') {'call': 99, 'fold': 167, 'all_in': 2, 'raise': 8} n=276
+   ('bluffer_low', 'SB', 'facing_3raise') {'all_in': 2} n=2
+   ('bluffer_low', 'SB', 'first_in') {'fold': 864, 'raise': 2429, 'all_in': 61} n=3354
+   ('bluffer_mid', 'BB', 'facing_1raise') {'call': 774, 'fold': 1068, 'raise': 113, 'all_in': 28} n=1983
+   ('bluffer_mid', 'BB', 'facing_3raise') {'call': 8, 'raise': 3} n=11
+   ('bluffer_mid', 'SB', 'facing_2raise') {'call': 98, 'fold': 156, 'raise': 8} n=262
+   ('bluffer_mid', 'SB', 'facing_3raise') {'all_in': 2} n=2
+   ('bluffer_mid', 'SB', 'first_in') {'fold': 847, 'raise': 2240, 'all_in': 63} n=3150
+   ('pressure', 'BB', 'facing_1raise') {'fold': 1356, 'call': 913, 'raise': 142, 'all_in': 10} n=2421
+   ('pressure', 'BB', 'facing_3raise') {'call': 15, 'all_in': 3, 'raise': 6} n=24
+   ('pressure', 'SB', 'facing_2raise') {'call': 171, 'fold': 305, 'raise': 11, 'all_in': 6} n=493
+   ('pressure', 'SB', 'facing_3raise') {'all_in': 2} n=2
+   ('pressure', 'SB', 'first_in') {'fold': 827, 'raise': 2318, 'all_in': 48} n=3193
+
+## V3.4 BB vs jam <=15bb (call?, Nash-call?)
+   ('flat10bb', 'adaptive', 'BB_vs_jam', 'eff8-15') {(True, 'call'): 18, (False, 'call'): 96, (False, 'fold'): 117}
+   ('flat10bb', 'adaptive', 'BB_vs_jam', 'eff<=8') {(False, 'fold'): 84, (False, 'call'): 126, (True, 'call'): 24}
+   ('flat10bb', 'bluffer_high', 'BB_vs_jam', 'eff<=8') {(False, 'call'): 180, (True, 'call'): 31, (False, 'fold'): 117}
+   ('flat10bb', 'bluffer_low', 'BB_vs_jam', 'eff<=8') {(False, 'call'): 161, (True, 'call'): 36, (False, 'fold'): 107}
+   ('flat10bb', 'bluffer_mid', 'BB_vs_jam', 'eff<=8') {(False, 'call'): 174, (True, 'call'): 34, (False, 'fold'): 111}
+   ('flat10bb', 'pressure', 'BB_vs_jam', 'eff8-15') {(True, 'call'): 19, (False, 'call'): 86, (False, 'fold'): 104}
+   ('flat10bb', 'pressure', 'BB_vs_jam', 'eff<=8') {(False, 'fold'): 87, (True, 'call'): 22, (False, 'call'): 129}
+   ('standard', 'adaptive', 'BB_vs_jam', 'eff8-15') {(False, 'fold'): 56, (False, 'call'): 19, (True, 'call'): 13}
+   ('standard', 'adaptive', 'BB_vs_jam', 'eff<=8') {(False, 'call'): 59, (False, 'fold'): 48, (True, 'call'): 7}
+   ('standard', 'bluffer_high', 'BB_vs_jam', 'eff<=8') {(True, 'call'): 12, (False, 'fold'): 34, (False, 'call'): 42}
+   ('standard', 'bluffer_low', 'BB_vs_jam', 'eff<=8') {(True, 'call'): 16, (False, 'call'): 47, (False, 'fold'): 28}
+   ('standard', 'bluffer_mid', 'BB_vs_jam', 'eff<=8') {(False, 'call'): 59, (False, 'fold'): 41, (True, 'call'): 11}
+   ('standard', 'pressure', 'BB_vs_jam', 'eff8-15') {(False, 'fold'): 82, (False, 'call'): 29, (True, 'call'): 21}
+   ('standard', 'pressure', 'BB_vs_jam', 'eff<=8') {(True, 'call'): 14, (False, 'fold'): 29, (False, 'call'): 35}
+   ('turbo', 'adaptive', 'BB_vs_jam', 'eff8-15') {(True, 'call'): 14, (False, 'fold'): 83, (False, 'call'): 40}
+   ('turbo', 'adaptive', 'BB_vs_jam', 'eff<=8') {(False, 'call'): 74, (False, 'fold'): 44, (True, 'call'): 16}
+   ('turbo', 'bluffer_high', 'BB_vs_jam', 'eff<=8') {(False, 'call'): 72, (False, 'fold'): 44, (True, 'call'): 26}
+   ('turbo', 'bluffer_low', 'BB_vs_jam', 'eff<=8') {(True, 'call'): 15, (False, 'call'): 104, (False, 'fold'): 53}
+   ('turbo', 'bluffer_mid', 'BB_vs_jam', 'eff<=8') {(False, 'fold'): 45, (False, 'call'): 94, (True, 'call'): 18}
+   ('turbo', 'pressure', 'BB_vs_jam', 'eff8-15') {(True, 'call'): 18, (False, 'fold'): 100, (False, 'call'): 47}
+   ('turbo', 'pressure', 'BB_vs_jam', 'eff<=8') {(True, 'call'): 18, (False, 'fold'): 37, (False, 'call'): 54}
+
+## stage avg bb/hand for V3.4
+   ('adaptive', 'early(0-39)') +0.046 bb/hand n=3126
+   ('adaptive', 'late(100+)') -0.031 bb/hand n=488
+   ('adaptive', 'mid(40-99)') -0.231 bb/hand n=2698
+   ('bluffer_high', 'early(0-39)') -0.073 bb/hand n=3104
+   ('bluffer_high', 'late(100+)') -0.183 bb/hand n=336
+   ('bluffer_high', 'mid(40-99)') -0.301 bb/hand n=2311
+   ('bluffer_low', 'early(0-39)') +0.034 bb/hand n=3142
+   ('bluffer_low', 'late(100+)') -0.014 bb/hand n=738
+   ('bluffer_low', 'mid(40-99)') -0.210 bb/hand n=2830
+   ('bluffer_mid', 'early(0-39)') +0.048 bb/hand n=3122
+   ('bluffer_mid', 'late(100+)') +0.157 bb/hand n=485
+   ('bluffer_mid', 'mid(40-99)') -0.248 bb/hand n=2699
+   ('pressure', 'early(0-39)') -0.051 bb/hand n=3100
+   ('pressure', 'late(100+)') -0.272 bb/hand n=511
+   ('pressure', 'mid(40-99)') -0.294 bb/hand n=2779
+
+## RIVER counterfactual (hindsight vs the opponent's actual hands; river is the last street so this is exact)
+  opp            size         action     n  win%(hind)  req eq% EV(call) bb/spot
+  ALL            ALL          call     878      44.9     27.8       9.02
+  ALL            ALL          fold    2270      22.3     29.1      -1.55
+  ALL            ALL          raise    109     100.0     27.2      50.85
+  ALL            medium<=0.8  call     722      45.9     28.7       9.22
+  ALL            medium<=0.8  fold    1857      24.0     29.2      -1.06
+  ALL            medium<=0.8  raise     90     100.0     28.2      49.24
+  ALL            over>1.2     call      37      35.1     36.1      -4.31
+  ALL            over>1.2     fold     193      22.5     36.1      -3.98
+  ALL            small<=0.4   call     112      41.5     18.6      11.70
+  ALL            small<=0.4   fold     202       7.2     21.0      -3.38
+  adaptive       medium<=0.8  call     152      47.7     29.1       8.56
+  adaptive       medium<=0.8  fold     373      29.0     29.8       0.56
+  adaptive       over>1.2     fold      36       6.9     36.1     -11.65
+  adaptive       small<=0.4   call      24      43.8     20.4      10.64
+  adaptive       small<=0.4   fold      44       6.8     21.4      -3.82
+  bluffer_high   medium<=0.8  call     166      45.5     29.2       7.94
+  bluffer_high   medium<=0.8  fold     363      32.4     29.8       1.75
+  bluffer_high   over>1.2     fold      79      45.6     36.1       6.95
+  bluffer_high   small<=0.4   call      29      44.8     18.4      14.49
+  bluffer_high   small<=0.4   fold      43       4.7     21.2      -4.47
+  bluffer_low    medium<=0.8  call     110      43.2     28.8       7.99
+  bluffer_low    medium<=0.8  fold     367      23.6     29.5      -1.47
+  bluffer_low    over>1.2     fold      40       7.5     36.1     -11.23
+  bluffer_low    small<=0.4   call      25      38.0     18.3      10.52
+  bluffer_low    small<=0.4   fold      60       8.3     21.0      -2.63
+  bluffer_mid    medium<=0.8  call     151      49.7     29.2       9.18
+  bluffer_mid    medium<=0.8  fold     388      28.5     29.7       0.43
+  bluffer_mid    over>1.2     fold      38       5.3     36.1     -11.80
+  bluffer_mid    small<=0.4   call      27      42.6     19.7      10.50
+  bluffer_mid    small<=0.4   fold      44       6.8     21.4      -3.72
+  pressure       medium<=0.8  call     143      42.7     27.2      12.37
+  pressure       medium<=0.8  fold     366       6.3     27.2      -6.68

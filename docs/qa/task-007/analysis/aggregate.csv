@@ -1,0 +1,17 @@
+block,setting,opp,pairs,W,D,L,matches,v34_match_wins,pair_score,incomplete,problems,avg_hands,v34_avg_think_ms,v34_max_think_ms,opp_max_think_ms,csv_sha256
+dev,flat10bb,rangebot,20,5,10,5,40,20,0.5,0,0,10.3,1.55,12.32,12.11,55c116a682f91dad
+dev,standard,adaptive,20,4,10,6,40,18,0.45,0,0,86.0,2.55,27.72,3.52,8a98290956c81f46
+dev,standard,bluffer_high,20,2,13,5,40,17,0.425,0,0,79.8,2.47,25.21,5.48,04bc1d79698e5350
+dev,standard,bluffer_low,20,2,14,4,40,18,0.45,0,0,90.2,2.5,22.93,4.27,c2d8abc7f36f79a0
+dev,standard,bluffer_mid,20,2,13,5,40,17,0.425,0,0,83.8,2.68,22.99,7.02,d60d2797fd5803aa
+dev,standard,pressure,20,1,13,6,40,15,0.375,0,0,77.2,2.8,24.76,4.21,7b9de96dc6d8a435
+dev,standard,rangebot,20,2,15,3,40,19,0.475,0,0,62.2,2.39,26.38,12.54,ec21011c10184f4a
+dev,turbo,rangebot,20,5,8,7,40,18,0.45,0,0,43.2,2.35,24.5,18.0,8d4e96c3ce201914
+hold,flat10bb,rangebot,20,2,13,5,40,17,0.425,0,0,10.1,1.5,10.89,6.46,d680f12afa1d2cc6
+hold,standard,adaptive,20,2,11,7,40,15,0.375,0,0,90.9,2.44,18.59,12.3,9b26b1520c120a96
+hold,standard,bluffer_high,20,1,11,8,40,13,0.325,0,0,84.7,2.51,24.62,3.26,96e163c786264744
+hold,standard,bluffer_low,20,2,14,4,40,18,0.45,0,0,99.8,2.48,22.24,3.94,0fbcffb6dbb0cbfa
+hold,standard,bluffer_mid,20,2,10,8,40,14,0.35,0,0,86.5,2.56,25.24,3.7,8a8adbf1f19babe6
+hold,standard,pressure,20,2,7,11,40,11,0.275,0,0,96.3,2.48,29.27,5.37,295016a6d9c07ac8
+hold,standard,rangebot,20,5,10,5,40,20,0.5,0,0,66.0,2.31,26.54,13.88,5cb5c0b3a95d9f9d
+hold,turbo,rangebot,20,1,12,7,40,14,0.35,0,0,46.3,2.12,17.49,7.7,7d980167009b5f6f

@@ -1,0 +1,1887 @@
+{
+ "dev_flat10bb_overfolder": {
+  "examples": {
+   "biggest_losing_hands": [
+    {
+     "hand": 0,
+     "log": "seed319_order2.jsonl",
+     "text": "hole uo_monte_v34=Ts/Ks overfolder=9d/9h | [preflop] | HERO raise 440 | OPP call 240 | [flop 5s 9s 8s] | OPP raise 368 | HERO raise 1076 | OPP call 708 | [turn 5s 9s 8s 6s] | OPP all_in 464 | HERO call 464 | showdown: {'overfolder': 'Quads', 'uo_monte_v34': 'Flush'} | hero net -2000"
+    },
+    {
+     "hand": 15,
+     "log": "seed316_order1.jsonl",
+     "text": "hole uo_monte_v34=Kc/Ac overfolder=Jc/Qd | [preflop] | HERO raise 440 | OPP call 240 | [flop 9c 3d Jh] | OPP raise 368 | HERO call 368 | [turn 9c 3d Jh 7d] | OPP raise 662 | HERO call 662 | [river 9c 3d Jh 7d 6h] | OPP all_in 590 | HERO call 430 | showdown: {'uo_monte_v34': 'High Card', 'overfolder': 'Pair'} | hero net -1920"
+    },
+    {
+     "hand": 1,
+     "log": "seed309_order2.jsonl",
+     "text": "hole uo_monte_v34=Qh/Th overfolder=2d/2s | [preflop] | OPP raise 500 | HERO all_in 1860 | OPP call 1360 | showdown: {'overfolder': 'Two Pair', 'uo_monte_v34': 'Pair'} | hero net -1880"
+    }
+   ],
+   "worst_raised_back": [],
+   "worst_river_calls": [
+    {
+     "hand": 15,
+     "log": "seed316_order1.jsonl",
+     "net": -1920,
+     "text": "hole uo_monte_v34=Kc/Ac overfolder=Jc/Qd | [preflop] | HERO raise 440 | OPP call 240 | [flop 9c 3d Jh] | OPP raise 368 | HERO call 368 | [turn 9c 3d Jh 7d] | OPP raise 662 | HERO call 662 | [river 9c 3d Jh 7d 6h] | OPP all_in 590 | HERO call 430 | showdown: {'uo_monte_v34': 'High Card', 'overfolder': 'Pair'} | hero net -1920"
+    },
+    {
+     "hand": 5,
+     "log": "seed320_order1.jsonl",
+     "net": -1540,
+     "text": "hole uo_monte_v34=Jd/Jc overfolder=Tc/Ah | [preflop] | HERO raise 440 | OPP call 240 | [flop Ks Th Td] | OPP raise 368 | HERO call 368 | [turn Ks Th Td 4h] | OPP raise 662 | HERO call 662 | [river Ks Th Td 4h 7d] | OPP all_in 50 | HERO call 50 | showdown: {'uo_monte_v34': 'Two Pair', 'overfolder': 'Trips'} | hero net -1540"
+    }
+   ]
+  },
+  "summary": {
+   "hands": 890,
+   "hands_lost_by_fold": [
+    209,
+    -40018
+   ],
+   "hands_won_by_fold": [
+    565,
+    99300
+   ],
+   "hero_bets_raised_back": {
+    "count": 0,
+    "hero_called_after": 0,
+    "hero_folded_after": 0,
+    "hero_net_in_those_hands": 0,
+    "hero_reraised_after": 0
+   },
+   "hero_free_check_decisions": {
+    "flop:bet": 14,
+    "flop:check": 69,
+    "turn:bet": 6,
+    "turn:check": 56
+   },
+   "hero_net_chips_all_hands": 36000,
+   "hero_postflop_aggression": {
+    "flop:bet": 14,
+    "flop:opp_response_call": 2,
+    "flop:opp_response_fold": 13,
+    "flop:raise": 1,
+    "river:bet": 3,
+    "river:opp_response_call": 1,
+    "river:opp_response_fold": 2,
+    "turn:bet": 6,
+    "turn:opp_response_call": 2,
+    "turn:opp_response_fold": 4
+   },
+   "hero_think_ms": {
+    "decisions": 240,
+    "max": 13.545,
+    "mean": 4.658,
+    "p95": 8.965
+   },
+   "logs_read": 40,
+   "missed_steal_spots_opp_would_fold": {
+    "count": 114,
+    "pot_chips_sum": 87520,
+    "with_hero_air_or_weak": 109
+   },
+   "river_calls_that_lost_at_showdown": {
+    "chips": -5588,
+    "count": 4
+   },
+   "showdowns_lost": [
+    66,
+    -41466
+   ],
+   "showdowns_won": [
+    44,
+    18184
+   ]
+  }
+ },
+ "dev_flat10bb_overfolder.out": {
+  "examples": {
+   "biggest_losing_hands": [],
+   "worst_raised_back": [],
+   "worst_river_calls": []
+  },
+  "summary": {
+   "hands": 0,
+   "hands_lost_by_fold": [
+    0,
+    0
+   ],
+   "hands_won_by_fold": [
+    0,
+    0
+   ],
+   "hero_bets_raised_back": {
+    "count": 0,
+    "hero_called_after": 0,
+    "hero_folded_after": 0,
+    "hero_net_in_those_hands": 0,
+    "hero_reraised_after": 0
+   },
+   "hero_free_check_decisions": {},
+   "hero_net_chips_all_hands": 0,
+   "hero_postflop_aggression": {},
+   "hero_think_ms": {
+    "decisions": 0,
+    "max": null,
+    "mean": null,
+    "p95": null
+   },
+   "logs_read": 0,
+   "missed_steal_spots_opp_would_fold": {
+    "count": 0,
+    "pot_chips_sum": 0,
+    "with_hero_air_or_weak": 0
+   },
+   "river_calls_that_lost_at_showdown": {
+    "chips": 0,
+    "count": 0
+   },
+   "showdowns_lost": [
+    0,
+    0
+   ],
+   "showdowns_won": [
+    0,
+    0
+   ]
+  }
+ },
+ "dev_flat10bb_trapper": {
+  "examples": {
+   "biggest_losing_hands": [
+    {
+     "hand": 0,
+     "log": "seed319_order2.jsonl",
+     "text": "hole uo_monte_v34=Ts/Ks trapper=9d/9h | [preflop] | HERO raise 440 | OPP call 240 | [flop 5s 9s 8s] | OPP check | HERO raise 552 | OPP call 552 | [turn 5s 9s 8s 6s] | OPP all_in 988 | HERO call 988 | showdown: {'trapper': 'Quads', 'uo_monte_v34': 'Flush'} | hero net -2000"
+    },
+    {
+     "hand": 3,
+     "log": "seed312_order1.jsonl",
+     "text": "hole uo_monte_v34=Kh/Qh trapper=Td/Qc | [preflop] | HERO raise 440 | OPP call 240 | [flop Qs 6c Ts] | OPP check | HERO raise 552 | OPP call 552 | [turn Qs 6c Ts Ad] | OPP all_in 1208 | HERO call 768 | showdown: {'uo_monte_v34': 'Pair', 'trapper': 'Two Pair'} | hero net -1780"
+    },
+    {
+     "hand": 3,
+     "log": "seed315_order2.jsonl",
+     "text": "hole uo_monte_v34=Qc/As trapper=Ah/Th | [preflop] | OPP call 100 | HERO raise 500 | OPP call 300 | [flop 7c 9c 5c] | HERO check | OPP check | [turn 7c 9c 5c Td] | HERO check | OPP raise 520 | HERO call 520 | [river 7c 9c 5c Td Ad] | HERO raise 740 | OPP call 740 | showdown: {'trapper': 'Two Pair', 'uo_monte_v34': 'Pair'} | hero net -1780"
+    }
+   ],
+   "worst_raised_back": [],
+   "worst_river_calls": [
+    {
+     "hand": 14,
+     "log": "seed308_order1.jsonl",
+     "net": -1500,
+     "text": "hole uo_monte_v34=2s/2d trapper=Ad/Qh | [preflop] | HERO raise 440 | OPP raise 1320 | HERO call 880 | [flop 6c 9s 5d] | OPP check | HERO check | [turn 6c 9s 5d 4h] | OPP check | HERO check | [river 6c 9s 5d 4h Ac] | OPP all_in 160 | HERO call 160 | showdown: {'uo_monte_v34': 'Pair', 'trapper': 'Pair'} | hero net -1500"
+    },
+    {
+     "hand": 50,
+     "log": "seed320_order1.jsonl",
+     "net": -1388,
+     "text": "hole uo_monte_v34=Jh/Kc trapper=As/Jd | [preflop] | OPP call 100 | HERO raise 500 | OPP call 300 | [flop Qd 3d 9s] | HERO check | OPP check | [turn Qd 3d 9s Ac] | HERO check | OPP raise 520 | HERO call 520 | [river Qd 3d 9s Ac 3c] | HERO check | OPP all_in 348 | HERO call 348 | showdown: {'uo_monte_v34': 'Pair', 'trapper': 'Two Pair'} | hero net -1388"
+    }
+   ]
+  },
+  "summary": {
+   "hands": 1030,
+   "hands_lost_by_fold": [
+    222,
+    -45632
+   ],
+   "hands_won_by_fold": [
+    654,
+    115688
+   ],
+   "hero_bets_raised_back": {
+    "count": 0,
+    "hero_called_after": 0,
+    "hero_folded_after": 0,
+    "hero_net_in_those_hands": 0,
+    "hero_reraised_after": 0
+   },
+   "hero_free_check_decisions": {
+    "flop:bet": 20,
+    "flop:check": 129,
+    "turn:bet": 13,
+    "turn:check": 106
+   },
+   "hero_net_chips_all_hands": 52000,
+   "hero_postflop_aggression": {
+    "flop:bet": 20,
+    "flop:opp_response_call": 8,
+    "flop:opp_response_fold": 12,
+    "river:bet": 5,
+    "river:opp_response_call": 1,
+    "river:opp_response_fold": 4,
+    "turn:bet": 13,
+    "turn:opp_response_call": 4,
+    "turn:opp_response_fold": 9
+   },
+   "hero_think_ms": {
+    "decisions": 430,
+    "max": 11.552,
+    "mean": 4.869,
+    "p95": 9.102
+   },
+   "logs_read": 40,
+   "missed_steal_spots_opp_would_fold": {
+    "count": 211,
+    "pot_chips_sum": 152928,
+    "with_hero_air_or_weak": 200
+   },
+   "river_calls_that_lost_at_showdown": {
+    "chips": -4788,
+    "count": 4
+   },
+   "showdowns_lost": [
+    86,
+    -40040
+   ],
+   "showdowns_won": [
+    62,
+    21984
+   ]
+  }
+ },
+ "dev_flat10bb_trapper.out": {
+  "examples": {
+   "biggest_losing_hands": [],
+   "worst_raised_back": [],
+   "worst_river_calls": []
+  },
+  "summary": {
+   "hands": 0,
+   "hands_lost_by_fold": [
+    0,
+    0
+   ],
+   "hands_won_by_fold": [
+    0,
+    0
+   ],
+   "hero_bets_raised_back": {
+    "count": 0,
+    "hero_called_after": 0,
+    "hero_folded_after": 0,
+    "hero_net_in_those_hands": 0,
+    "hero_reraised_after": 0
+   },
+   "hero_free_check_decisions": {},
+   "hero_net_chips_all_hands": 0,
+   "hero_postflop_aggression": {},
+   "hero_think_ms": {
+    "decisions": 0,
+    "max": null,
+    "mean": null,
+    "p95": null
+   },
+   "logs_read": 0,
+   "missed_steal_spots_opp_would_fold": {
+    "count": 0,
+    "pot_chips_sum": 0,
+    "with_hero_air_or_weak": 0
+   },
+   "river_calls_that_lost_at_showdown": {
+    "chips": 0,
+    "count": 0
+   },
+   "showdowns_lost": [
+    0,
+    0
+   ],
+   "showdowns_won": [
+    0,
+    0
+   ]
+  }
+ },
+ "dev_standard_overfolder": {
+  "examples": {
+   "biggest_losing_hands": [
+    {
+     "hand": 50,
+     "log": "seed309_order1.jsonl",
+     "text": "hole uo_monte_v34=Qd/Ad overfolder=Kd/Ah | [preflop] | OPP raise 375 | HERO raise 1312 | OPP call 937 | [flop 5s 3s Ks] | HERO check | OPP raise 1049 | HERO call 1049 | [turn 5s 3s Ks 7d] | HERO check | OPP raise 1888 | HERO call 1888 | [river 5s 3s Ks 7d Qc] | HERO check | OPP raise 3399 | HERO call 3399 | showdown: {'uo_monte_v34': 'Pair', 'overfolder': 'Pair'} | hero net -7648"
+    },
+    {
+     "hand": 152,
+     "log": "seed308_order1.jsonl",
+     "text": "hole uo_monte_v34=4s/Ah overfolder=3d/3c | [preflop] | HERO raise 1760 | OPP call 960 | [flop Tc 8d Ts] | OPP raise 1472 | HERO call 1472 | [turn Tc 8d Ts 2h] | OPP raise 2649 | HERO call 2649 | [river Tc 8d Ts 2h Kc] | OPP all_in 1089 | HERO call 1089 | showdown: {'uo_monte_v34': 'Pair', 'overfolder': 'Two Pair'} | hero net -7050"
+    },
+    {
+     "hand": 73,
+     "log": "seed317_order2.jsonl",
+     "text": "hole uo_monte_v34=Ah/Ks overfolder=9s/9d | [preflop] | OPP raise 500 | HERO raise 1750 | OPP call 1250 | [flop 8d 6d 8s] | HERO check | OPP raise 1400 | HERO call 1400 | [turn 8d 6d 8s 2c] | HERO check | OPP raise 2520 | HERO call 2520 | [river 8d 6d 8s 2c 5h] | HERO check | OPP raise 4536 | HERO call 1065 | showdown: {'overfolder': 'Two Pair', 'uo_monte_v34': 'Pair'} | hero net -6735"
+    }
+   ],
+   "worst_raised_back": [],
+   "worst_river_calls": [
+    {
+     "hand": 50,
+     "log": "seed309_order1.jsonl",
+     "net": -7648,
+     "text": "hole uo_monte_v34=Qd/Ad overfolder=Kd/Ah | [preflop] | OPP raise 375 | HERO raise 1312 | OPP call 937 | [flop 5s 3s Ks] | HERO check | OPP raise 1049 | HERO call 1049 | [turn 5s 3s Ks 7d] | HERO check | OPP raise 1888 | HERO call 1888 | [river 5s 3s Ks 7d Qc] | HERO check | OPP raise 3399 | HERO call 3399 | showdown: {'uo_monte_v34': 'Pair', 'overfolder': 'Pair'} | hero net -7648"
+    },
+    {
+     "hand": 152,
+     "log": "seed308_order1.jsonl",
+     "net": -7050,
+     "text": "hole uo_monte_v34=4s/Ah overfolder=3d/3c | [preflop] | HERO raise 1760 | OPP call 960 | [flop Tc 8d Ts] | OPP raise 1472 | HERO call 1472 | [turn Tc 8d Ts 2h] | OPP raise 2649 | HERO call 2649 | [river Tc 8d Ts 2h Kc] | OPP all_in 1089 | HERO call 1089 | showdown: {'uo_monte_v34': 'Pair', 'overfolder': 'Two Pair'} | hero net -7050"
+    }
+   ]
+  },
+  "summary": {
+   "hands": 4741,
+   "hands_lost_by_fold": [
+    1127,
+    -278827
+   ],
+   "hands_won_by_fold": [
+    3196,
+    619428
+   ],
+   "hero_bets_raised_back": {
+    "count": 0,
+    "hero_called_after": 0,
+    "hero_folded_after": 0,
+    "hero_net_in_those_hands": 0,
+    "hero_reraised_after": 0
+   },
+   "hero_free_check_decisions": {
+    "flop:bet": 121,
+    "flop:check": 487,
+    "turn:bet": 52,
+    "turn:check": 413
+   },
+   "hero_net_chips_all_hands": 300000,
+   "hero_postflop_aggression": {
+    "flop:bet": 121,
+    "flop:opp_response_call": 12,
+    "flop:opp_response_fold": 117,
+    "flop:raise": 8,
+    "river:bet": 25,
+    "river:opp_response_call": 11,
+    "river:opp_response_fold": 15,
+    "river:raise": 2,
+    "turn:bet": 52,
+    "turn:opp_response_call": 18,
+    "turn:opp_response_fold": 41,
+    "turn:raise": 7
+   },
+   "hero_think_ms": {
+    "decisions": 1981,
+    "max": 14.422,
+    "mean": 4.366,
+    "p95": 8.999
+   },
+   "logs_read": 40,
+   "missed_steal_spots_opp_would_fold": {
+    "count": 819,
+    "pot_chips_sum": 728296,
+    "with_hero_air_or_weak": 785
+   },
+   "river_calls_that_lost_at_showdown": {
+    "chips": -96765,
+    "count": 39
+   },
+   "showdowns_lost": [
+    250,
+    -216777
+   ],
+   "showdowns_won": [
+    153,
+    176176
+   ]
+  }
+ },
+ "dev_standard_overfolder.out": {
+  "examples": {
+   "biggest_losing_hands": [],
+   "worst_raised_back": [],
+   "worst_river_calls": []
+  },
+  "summary": {
+   "hands": 0,
+   "hands_lost_by_fold": [
+    0,
+    0
+   ],
+   "hands_won_by_fold": [
+    0,
+    0
+   ],
+   "hero_bets_raised_back": {
+    "count": 0,
+    "hero_called_after": 0,
+    "hero_folded_after": 0,
+    "hero_net_in_those_hands": 0,
+    "hero_reraised_after": 0
+   },
+   "hero_free_check_decisions": {},
+   "hero_net_chips_all_hands": 0,
+   "hero_postflop_aggression": {},
+   "hero_think_ms": {
+    "decisions": 0,
+    "max": null,
+    "mean": null,
+    "p95": null
+   },
+   "logs_read": 0,
+   "missed_steal_spots_opp_would_fold": {
+    "count": 0,
+    "pot_chips_sum": 0,
+    "with_hero_air_or_weak": 0
+   },
+   "river_calls_that_lost_at_showdown": {
+    "chips": 0,
+    "count": 0
+   },
+   "showdowns_lost": [
+    0,
+    0
+   ],
+   "showdowns_won": [
+    0,
+    0
+   ]
+  }
+ },
+ "dev_standard_trapper": {
+  "examples": {
+   "biggest_losing_hands": [
+    {
+     "hand": 113,
+     "log": "seed312_order1.jsonl",
+     "text": "hole uo_monte_v34=Td/Th trapper=As/Qc | [preflop] | HERO raise 880 | OPP raise 2640 | HERO raise 7920 | OPP call 5280 | [flop 2d Ad Qh] | OPP check | HERO check | [turn 2d Ad Qh 2c] | OPP all_in 3780 | HERO call 300 | showdown: {'uo_monte_v34': 'Two Pair', 'trapper': 'Two Pair'} | hero net -8260"
+    },
+    {
+     "hand": 0,
+     "log": "seed319_order2.jsonl",
+     "text": "hole uo_monte_v34=Ts/Ks trapper=9d/9h | [preflop] | HERO raise 110 | OPP call 60 | [flop 5s 9s 8s] | OPP check | HERO raise 132 | OPP call 132 | [turn 5s 9s 8s 6s] | OPP raise 435 | HERO raise 880 | OPP raise 2640 | HERO call 1760 | [river 5s 9s 8s 6s 9c] | OPP raise 5187 | HERO call 5187 | showdown: {'trapper': 'Quads', 'uo_monte_v34': 'Flush'} | hero net -8069"
+    },
+    {
+     "hand": 107,
+     "log": "seed312_order2.jsonl",
+     "text": "hole uo_monte_v34=Ah/9d trapper=Tc/Td | [preflop] | OPP call 200 | HERO raise 1000 | OPP raise 3000 | HERO call 2000 | [flop 8c Th 7c] | HERO check | OPP check | [turn 8c Th 7c Ts] | HERO check | OPP raise 5472 | HERO call 4849 | showdown: {'trapper': 'Quads', 'uo_monte_v34': 'Two Pair'} | hero net -7889"
+    }
+   ],
+   "worst_raised_back": [
+    {
+     "hand": 0,
+     "log": "seed319_order2.jsonl",
+     "net": -8069,
+     "text": "hole uo_monte_v34=Ts/Ks trapper=9d/9h | [preflop] | HERO raise 110 | OPP call 60 | [flop 5s 9s 8s] | OPP check | HERO raise 132 | OPP call 132 | [turn 5s 9s 8s 6s] | OPP raise 435 | HERO raise 880 | OPP raise 2640 | HERO call 1760 | [river 5s 9s 8s 6s 9c] | OPP raise 5187 | HERO call 5187 | showdown: {'trapper': 'Quads', 'uo_monte_v34': 'Flush'} | hero net -8069"
+    },
+    {
+     "hand": 24,
+     "log": "seed313_order1.jsonl",
+     "net": -7084,
+     "text": "hole uo_monte_v34=4c/4s trapper=Qd/Jd | [preflop] | OPP call 50 | HERO raise 250 | OPP call 150 | [flop 2d 4d 6d] | HERO raise 300 | OPP call 300 | [turn 2d 4d 6d 3h] | HERO raise 660 | OPP raise 1980 | HERO call 1320 | [river 2d 4d 6d 3h Js] | HERO check | OPP raise 4554 | HERO call 4554 | showdown: {'uo_monte_v34': 'Trips', 'trapper': 'Flush'} | hero net -7084"
+    },
+    {
+     "hand": 130,
+     "log": "seed306_order2.jsonl",
+     "net": -5574,
+     "text": "hole uo_monte_v34=9d/Qc trapper=Kd/Th | [preflop] | OPP call 300 | HERO raise 1500 | OPP call 900 | [flop Ad Ts Tc] | HERO check | OPP check | [turn Ad Ts Tc Qs] | HERO raise 1872 | OPP all_in 4014 | HERO call 2142 | showdown: {'trapper': 'Trips', 'uo_monte_v34': 'Two Pair'} | hero net -5574"
+    }
+   ],
+   "worst_river_calls": [
+    {
+     "hand": 0,
+     "log": "seed319_order2.jsonl",
+     "net": -8069,
+     "text": "hole uo_monte_v34=Ts/Ks trapper=9d/9h | [preflop] | HERO raise 110 | OPP call 60 | [flop 5s 9s 8s] | OPP check | HERO raise 132 | OPP call 132 | [turn 5s 9s 8s 6s] | OPP raise 435 | HERO raise 880 | OPP raise 2640 | HERO call 1760 | [river 5s 9s 8s 6s 9c] | OPP raise 5187 | HERO call 5187 | showdown: {'trapper': 'Quads', 'uo_monte_v34': 'Flush'} | hero net -8069"
+    },
+    {
+     "hand": 24,
+     "log": "seed313_order1.jsonl",
+     "net": -7084,
+     "text": "hole uo_monte_v34=4c/4s trapper=Qd/Jd | [preflop] | OPP call 50 | HERO raise 250 | OPP call 150 | [flop 2d 4d 6d] | HERO raise 300 | OPP call 300 | [turn 2d 4d 6d 3h] | HERO raise 660 | OPP raise 1980 | HERO call 1320 | [river 2d 4d 6d 3h Js] | HERO check | OPP raise 4554 | HERO call 4554 | showdown: {'uo_monte_v34': 'Trips', 'trapper': 'Flush'} | hero net -7084"
+    }
+   ]
+  },
+  "summary": {
+   "hands": 5090,
+   "hands_lost_by_fold": [
+    1162,
+    -373396
+   ],
+   "hands_won_by_fold": [
+    3446,
+    746593
+   ],
+   "hero_bets_raised_back": {
+    "count": 15,
+    "hero_called_after": 14,
+    "hero_folded_after": 0,
+    "hero_net_in_those_hands": 2657,
+    "hero_reraised_after": 0
+   },
+   "hero_free_check_decisions": {
+    "flop:bet": 137,
+    "flop:check": 708,
+    "turn:bet": 82,
+    "turn:check": 583
+   },
+   "hero_net_chips_all_hands": 340000,
+   "hero_postflop_aggression": {
+    "flop:bet": 137,
+    "flop:opp_response_call": 38,
+    "flop:opp_response_fold": 103,
+    "flop:raise": 4,
+    "river:bet": 46,
+    "river:opp_response_call": 13,
+    "river:opp_response_fold": 31,
+    "river:opp_response_raise": 2,
+    "river:raise": 1,
+    "turn:bet": 82,
+    "turn:opp_response_all_in": 6,
+    "turn:opp_response_call": 29,
+    "turn:opp_response_fold": 49,
+    "turn:opp_response_raise": 7,
+    "turn:raise": 9
+   },
+   "hero_think_ms": {
+    "decisions": 2614,
+    "max": 15.64,
+    "mean": 4.865,
+    "p95": 9.683
+   },
+   "logs_read": 40,
+   "missed_steal_spots_opp_would_fold": {
+    "count": 1117,
+    "pot_chips_sum": 1030610,
+    "with_hero_air_or_weak": 1058
+   },
+   "river_calls_that_lost_at_showdown": {
+    "chips": -61056,
+    "count": 18
+   },
+   "showdowns_lost": [
+    255,
+    -253720
+   ],
+   "showdowns_won": [
+    209,
+    220523
+   ]
+  }
+ },
+ "dev_standard_trapper.out": {
+  "examples": {
+   "biggest_losing_hands": [],
+   "worst_raised_back": [],
+   "worst_river_calls": []
+  },
+  "summary": {
+   "hands": 0,
+   "hands_lost_by_fold": [
+    0,
+    0
+   ],
+   "hands_won_by_fold": [
+    0,
+    0
+   ],
+   "hero_bets_raised_back": {
+    "count": 0,
+    "hero_called_after": 0,
+    "hero_folded_after": 0,
+    "hero_net_in_those_hands": 0,
+    "hero_reraised_after": 0
+   },
+   "hero_free_check_decisions": {},
+   "hero_net_chips_all_hands": 0,
+   "hero_postflop_aggression": {},
+   "hero_think_ms": {
+    "decisions": 0,
+    "max": null,
+    "mean": null,
+    "p95": null
+   },
+   "logs_read": 0,
+   "missed_steal_spots_opp_would_fold": {
+    "count": 0,
+    "pot_chips_sum": 0,
+    "with_hero_air_or_weak": 0
+   },
+   "river_calls_that_lost_at_showdown": {
+    "chips": 0,
+    "count": 0
+   },
+   "showdowns_lost": [
+    0,
+    0
+   ],
+   "showdowns_won": [
+    0,
+    0
+   ]
+  }
+ },
+ "dev_turbo_overfolder": {
+  "examples": {
+   "biggest_losing_hands": [
+    {
+     "hand": 95,
+     "log": "seed306_order2.jsonl",
+     "text": "hole uo_monte_v34=Kh/8h overfolder=Ks/Kc | [preflop] | HERO all_in 10524 | OPP call 7796 | showdown: {'overfolder': 'Two Pair', 'uo_monte_v34': 'Pair'} | hero net -9336"
+    },
+    {
+     "hand": 50,
+     "log": "seed309_order1.jsonl",
+     "text": "hole uo_monte_v34=Qd/Ad overfolder=Kd/Ah | [preflop] | OPP raise 1000 | HERO raise 3500 | OPP call 2500 | [flop 5s 3s Ks] | HERO check | OPP raise 2832 | HERO call 2832 | [turn 5s 3s Ks 7d] | HERO check | OPP all_in 2604 | HERO call 2604 | showdown: {'uo_monte_v34': 'Pair', 'overfolder': 'Pair'} | hero net -8976"
+    },
+    {
+     "hand": 67,
+     "log": "seed311_order2.jsonl",
+     "text": "hole uo_monte_v34=Qc/3h overfolder=Ks/Jd | [preflop] | HERO raise 1320 | OPP call 720 | [flop Ts Kh 5c] | OPP raise 1104 | HERO call 1104 | [turn Ts Kh 5c 7h] | OPP raise 1987 | HERO call 1987 | [river Ts Kh 5c 7h 3d] | OPP raise 3576 | HERO call 3576 | showdown: {'overfolder': 'Pair', 'uo_monte_v34': 'Pair'} | hero net -8047"
+    }
+   ],
+   "worst_raised_back": [],
+   "worst_river_calls": [
+    {
+     "hand": 67,
+     "log": "seed311_order2.jsonl",
+     "net": -8047,
+     "text": "hole uo_monte_v34=Qc/3h overfolder=Ks/Jd | [preflop] | HERO raise 1320 | OPP call 720 | [flop Ts Kh 5c] | OPP raise 1104 | HERO call 1104 | [turn Ts Kh 5c 7h] | OPP raise 1987 | HERO call 1987 | [river Ts Kh 5c 7h 3d] | OPP raise 3576 | HERO call 3576 | showdown: {'overfolder': 'Pair', 'uo_monte_v34': 'Pair'} | hero net -8047"
+    },
+    {
+     "hand": 67,
+     "log": "seed301_order2.jsonl",
+     "net": -4656,
+     "text": "hole uo_monte_v34=3d/Kc overfolder=8s/8d | [preflop] | HERO raise 1320 | OPP call 720 | [flop Ks Qc Qs] | OPP raise 1104 | HERO call 1104 | [turn Ks Qc Qs 8c] | OPP raise 1987 | HERO call 1987 | [river Ks Qc Qs 8c 8h] | OPP all_in 185 | HERO call 185 | showdown: {'overfolder': 'Quads', 'uo_monte_v34': 'Two Pair'} | hero net -4656"
+    }
+   ]
+  },
+  "summary": {
+   "hands": 3129,
+   "hands_lost_by_fold": [
+    730,
+    -278361
+   ],
+   "hands_won_by_fold": [
+    2102,
+    652372
+   ],
+   "hero_bets_raised_back": {
+    "count": 0,
+    "hero_called_after": 0,
+    "hero_folded_after": 0,
+    "hero_net_in_those_hands": 0,
+    "hero_reraised_after": 0
+   },
+   "hero_free_check_decisions": {
+    "flop:bet": 73,
+    "flop:check": 324,
+    "turn:bet": 40,
+    "turn:check": 269
+   },
+   "hero_net_chips_all_hands": 300000,
+   "hero_postflop_aggression": {
+    "flop:bet": 73,
+    "flop:opp_response_call": 9,
+    "flop:opp_response_fold": 67,
+    "flop:raise": 3,
+    "river:bet": 16,
+    "river:opp_response_call": 9,
+    "river:opp_response_fold": 8,
+    "river:raise": 1,
+    "turn:bet": 40,
+    "turn:opp_response_call": 12,
+    "turn:opp_response_fold": 32,
+    "turn:raise": 4
+   },
+   "hero_think_ms": {
+    "decisions": 1292,
+    "max": 13.509,
+    "mean": 4.855,
+    "p95": 9.951
+   },
+   "logs_read": 40,
+   "missed_steal_spots_opp_would_fold": {
+    "count": 540,
+    "pot_chips_sum": 818326,
+    "with_hero_air_or_weak": 516
+   },
+   "river_calls_that_lost_at_showdown": {
+    "chips": -59431,
+    "count": 23
+   },
+   "showdowns_lost": [
+    172,
+    -237533
+   ],
+   "showdowns_won": [
+    118,
+    163522
+   ]
+  }
+ },
+ "dev_turbo_overfolder.out": {
+  "examples": {
+   "biggest_losing_hands": [],
+   "worst_raised_back": [],
+   "worst_river_calls": []
+  },
+  "summary": {
+   "hands": 0,
+   "hands_lost_by_fold": [
+    0,
+    0
+   ],
+   "hands_won_by_fold": [
+    0,
+    0
+   ],
+   "hero_bets_raised_back": {
+    "count": 0,
+    "hero_called_after": 0,
+    "hero_folded_after": 0,
+    "hero_net_in_those_hands": 0,
+    "hero_reraised_after": 0
+   },
+   "hero_free_check_decisions": {},
+   "hero_net_chips_all_hands": 0,
+   "hero_postflop_aggression": {},
+   "hero_think_ms": {
+    "decisions": 0,
+    "max": null,
+    "mean": null,
+    "p95": null
+   },
+   "logs_read": 0,
+   "missed_steal_spots_opp_would_fold": {
+    "count": 0,
+    "pot_chips_sum": 0,
+    "with_hero_air_or_weak": 0
+   },
+   "river_calls_that_lost_at_showdown": {
+    "chips": 0,
+    "count": 0
+   },
+   "showdowns_lost": [
+    0,
+    0
+   ],
+   "showdowns_won": [
+    0,
+    0
+   ]
+  }
+ },
+ "dev_turbo_trapper": {
+  "examples": {
+   "biggest_losing_hands": [
+    {
+     "hand": 50,
+     "log": "seed309_order1.jsonl",
+     "text": "hole uo_monte_v34=Qd/Ad trapper=Kd/Ah | [preflop] | OPP call 200 | HERO raise 1000 | OPP raise 3000 | HERO call 2000 | [flop 5s 3s Ks] | HERO check | OPP raise 3040 | HERO call 3040 | [turn 5s 3s Ks 7d] | HERO check | OPP all_in 4630 | HERO call 3210 | showdown: {'uo_monte_v34': 'Pair', 'trapper': 'Pair'} | hero net -9290"
+    },
+    {
+     "hand": 67,
+     "log": "seed303_order1.jsonl",
+     "text": "hole uo_monte_v34=5d/Ad trapper=Tc/Ac | [preflop] | OPP call 300 | HERO raise 1500 | OPP call 900 | [flop Kd 4s Ah] | HERO raise 1872 | OPP call 1872 | [turn Kd 4s Ah Js] | HERO raise 4118 | OPP call 4118 | [river Kd 4s Ah Js Qc] | HERO check | OPP all_in 1606 | HERO call 1606 | showdown: {'uo_monte_v34': 'Pair', 'trapper': 'Straight'} | hero net -9156"
+    },
+    {
+     "hand": 24,
+     "log": "seed313_order1.jsonl",
+     "text": "hole uo_monte_v34=4c/4s trapper=Qd/Jd | [preflop] | OPP call 75 | HERO raise 375 | OPP call 225 | [flop 2d 4d 6d] | HERO raise 450 | OPP call 450 | [turn 2d 4d 6d 3h] | HERO raise 990 | OPP raise 2970 | HERO call 1980 | [river 2d 4d 6d 3h Js] | HERO check | OPP raise 6831 | HERO call 5090 | showdown: {'uo_monte_v34': 'Trips', 'trapper': 'Flush'} | hero net -8885"
+    }
+   ],
+   "worst_raised_back": [
+    {
+     "hand": 24,
+     "log": "seed313_order1.jsonl",
+     "net": -8885,
+     "text": "hole uo_monte_v34=4c/4s trapper=Qd/Jd | [preflop] | OPP call 75 | HERO raise 375 | OPP call 225 | [flop 2d 4d 6d] | HERO raise 450 | OPP call 450 | [turn 2d 4d 6d 3h] | HERO raise 990 | OPP raise 2970 | HERO call 1980 | [river 2d 4d 6d 3h Js] | HERO check | OPP raise 6831 | HERO call 5090 | showdown: {'uo_monte_v34': 'Trips', 'trapper': 'Flush'} | hero net -8885"
+    },
+    {
+     "hand": 0,
+     "log": "seed319_order2.jsonl",
+     "net": -8069,
+     "text": "hole uo_monte_v34=Ts/Ks trapper=9d/9h | [preflop] | HERO raise 110 | OPP call 60 | [flop 5s 9s 8s] | OPP check | HERO raise 132 | OPP call 132 | [turn 5s 9s 8s 6s] | OPP raise 435 | HERO raise 880 | OPP raise 2640 | HERO call 1760 | [river 5s 9s 8s 6s 9c] | OPP raise 5187 | HERO call 5187 | showdown: {'trapper': 'Quads', 'uo_monte_v34': 'Flush'} | hero net -8069"
+    },
+    {
+     "hand": 72,
+     "log": "seed311_order2.jsonl",
+     "net": -5750,
+     "text": "hole uo_monte_v34=3h/2s trapper=5c/5s | [preflop] | OPP call 400 | HERO check | [flop 5h Jh 3s] | HERO check | OPP check | [turn 5h Jh 3s 2d] | HERO raise 1056 | OPP raise 3168 | HERO call 2112 | [river 5h Jh 3s 2d Tc] | HERO raise 1702 | OPP call 1702 | showdown: {'trapper': 'Trips', 'uo_monte_v34': 'Two Pair'} | hero net -5750"
+    }
+   ],
+   "worst_river_calls": [
+    {
+     "hand": 67,
+     "log": "seed303_order1.jsonl",
+     "net": -9156,
+     "text": "hole uo_monte_v34=5d/Ad trapper=Tc/Ac | [preflop] | OPP call 300 | HERO raise 1500 | OPP call 900 | [flop Kd 4s Ah] | HERO raise 1872 | OPP call 1872 | [turn Kd 4s Ah Js] | HERO raise 4118 | OPP call 4118 | [river Kd 4s Ah Js Qc] | HERO check | OPP all_in 1606 | HERO call 1606 | showdown: {'uo_monte_v34': 'Pair', 'trapper': 'Straight'} | hero net -9156"
+    },
+    {
+     "hand": 24,
+     "log": "seed313_order1.jsonl",
+     "net": -8885,
+     "text": "hole uo_monte_v34=4c/4s trapper=Qd/Jd | [preflop] | OPP call 75 | HERO raise 375 | OPP call 225 | [flop 2d 4d 6d] | HERO raise 450 | OPP call 450 | [turn 2d 4d 6d 3h] | HERO raise 990 | OPP raise 2970 | HERO call 1980 | [river 2d 4d 6d 3h Js] | HERO check | OPP raise 6831 | HERO call 5090 | showdown: {'uo_monte_v34': 'Trips', 'trapper': 'Flush'} | hero net -8885"
+    }
+   ]
+  },
+  "summary": {
+   "hands": 3123,
+   "hands_lost_by_fold": [
+    703,
+    -314452
+   ],
+   "hands_won_by_fold": [
+    2085,
+    673647
+   ],
+   "hero_bets_raised_back": {
+    "count": 7,
+    "hero_called_after": 7,
+    "hero_folded_after": 0,
+    "hero_net_in_those_hands": -8127,
+    "hero_reraised_after": 0
+   },
+   "hero_free_check_decisions": {
+    "flop:bet": 77,
+    "flop:check": 431,
+    "turn:bet": 51,
+    "turn:check": 355
+   },
+   "hero_net_chips_all_hands": 260000,
+   "hero_postflop_aggression": {
+    "flop:bet": 77,
+    "flop:opp_response_call": 27,
+    "flop:opp_response_fold": 52,
+    "flop:raise": 2,
+    "river:bet": 29,
+    "river:opp_response_call": 10,
+    "river:opp_response_fold": 17,
+    "river:opp_response_raise": 2,
+    "turn:bet": 51,
+    "turn:opp_response_all_in": 1,
+    "turn:opp_response_call": 22,
+    "turn:opp_response_fold": 28,
+    "turn:opp_response_raise": 4,
+    "turn:raise": 4
+   },
+   "hero_think_ms": {
+    "decisions": 1597,
+    "max": 14.514,
+    "mean": 5.172,
+    "p95": 10.106
+   },
+   "logs_read": 40,
+   "missed_steal_spots_opp_would_fold": {
+    "count": 681,
+    "pot_chips_sum": 903754,
+    "with_hero_air_or_weak": 642
+   },
+   "river_calls_that_lost_at_showdown": {
+    "chips": -73756,
+    "count": 13
+   },
+   "showdowns_lost": [
+    188,
+    -284960
+   ],
+   "showdowns_won": [
+    136,
+    185765
+   ]
+  }
+ },
+ "dev_turbo_trapper.out": {
+  "examples": {
+   "biggest_losing_hands": [],
+   "worst_raised_back": [],
+   "worst_river_calls": []
+  },
+  "summary": {
+   "hands": 0,
+   "hands_lost_by_fold": [
+    0,
+    0
+   ],
+   "hands_won_by_fold": [
+    0,
+    0
+   ],
+   "hero_bets_raised_back": {
+    "count": 0,
+    "hero_called_after": 0,
+    "hero_folded_after": 0,
+    "hero_net_in_those_hands": 0,
+    "hero_reraised_after": 0
+   },
+   "hero_free_check_decisions": {},
+   "hero_net_chips_all_hands": 0,
+   "hero_postflop_aggression": {},
+   "hero_think_ms": {
+    "decisions": 0,
+    "max": null,
+    "mean": null,
+    "p95": null
+   },
+   "logs_read": 0,
+   "missed_steal_spots_opp_would_fold": {
+    "count": 0,
+    "pot_chips_sum": 0,
+    "with_hero_air_or_weak": 0
+   },
+   "river_calls_that_lost_at_showdown": {
+    "chips": 0,
+    "count": 0
+   },
+   "showdowns_lost": [
+    0,
+    0
+   ],
+   "showdowns_won": [
+    0,
+    0
+   ]
+  }
+ },
+ "hold_flat10bb_overfolder": {
+  "examples": {
+   "biggest_losing_hands": [
+    {
+     "hand": 11,
+     "log": "seed334_order2.jsonl",
+     "text": "hole uo_monte_v34=Ac/Ts overfolder=2s/As | [preflop] | OPP raise 500 | HERO all_in 1900 | OPP call 1400 | showdown: {'overfolder': 'Two Pair', 'uo_monte_v34': 'Pair'} | hero net -1920"
+    },
+    {
+     "hand": 4,
+     "log": "seed323_order2.jsonl",
+     "text": "hole uo_monte_v34=8s/Js overfolder=Ts/Ac | [preflop] | HERO all_in 1640 | OPP call 1440 | showdown: {'overfolder': 'Two Pair', 'uo_monte_v34': 'Pair'} | hero net -1660"
+    },
+    {
+     "hand": 2,
+     "log": "seed328_order1.jsonl",
+     "text": "hole uo_monte_v34=9c/9d overfolder=Qs/Qc | [preflop] | OPP raise 500 | HERO all_in 2320 | OPP call 1140 | showdown: {'uo_monte_v34': 'Two Pair', 'overfolder': 'Two Pair'} | hero net -1660"
+    }
+   ],
+   "worst_raised_back": [],
+   "worst_river_calls": [
+    {
+     "hand": 15,
+     "log": "seed330_order1.jsonl",
+     "net": -1568,
+     "text": "hole uo_monte_v34=3c/Jc overfolder=Qh/Ts | [preflop] | HERO raise 440 | OPP call 240 | [flop 4c Th 4s] | OPP raise 368 | HERO call 368 | [turn 4c Th 4s 2c] | OPP raise 662 | HERO call 662 | [river 4c Th 4s 2c 2s] | OPP all_in 78 | HERO call 78 | showdown: {'uo_monte_v34': 'Two Pair', 'overfolder': 'Two Pair'} | hero net -1568"
+    },
+    {
+     "hand": 33,
+     "log": "seed331_order1.jsonl",
+     "net": -828,
+     "text": "hole uo_monte_v34=9s/Tc overfolder=Jh/Ac | [preflop] | HERO raise 440 | OPP call 240 | [flop 8h 2c 7c] | OPP check | HERO check | [turn 8h 2c 7c Qc] | OPP check | HERO check | [river 8h 2c 7c Qc Jc] | OPP raise 368 | HERO call 368 | showdown: {'uo_monte_v34': 'Flush', 'overfolder': 'Flush'} | hero net -828"
+    }
+   ]
+  },
+  "summary": {
+   "hands": 1058,
+   "hands_lost_by_fold": [
+    275,
+    -49338
+   ],
+   "hands_won_by_fold": [
+    666,
+    119124
+   ],
+   "hero_bets_raised_back": {
+    "count": 0,
+    "hero_called_after": 0,
+    "hero_folded_after": 0,
+    "hero_net_in_those_hands": 0,
+    "hero_reraised_after": 0
+   },
+   "hero_free_check_decisions": {
+    "flop:bet": 18,
+    "flop:check": 70,
+    "turn:bet": 7,
+    "turn:check": 52
+   },
+   "hero_net_chips_all_hands": 56000,
+   "hero_postflop_aggression": {
+    "flop:bet": 18,
+    "flop:opp_response_fold": 20,
+    "flop:raise": 2,
+    "river:bet": 4,
+    "river:opp_response_call": 1,
+    "river:opp_response_fold": 3,
+    "turn:bet": 7,
+    "turn:opp_response_fold": 7,
+    "turn:raise": 1
+   },
+   "hero_think_ms": {
+    "decisions": 248,
+    "max": 27.022,
+    "mean": 5.141,
+    "p95": 9.791
+   },
+   "logs_read": 40,
+   "missed_steal_spots_opp_would_fold": {
+    "count": 117,
+    "pot_chips_sum": 92136,
+    "with_hero_air_or_weak": 110
+   },
+   "river_calls_that_lost_at_showdown": {
+    "chips": -2396,
+    "count": 2
+   },
+   "showdowns_lost": [
+    67,
+    -34574
+   ],
+   "showdowns_won": [
+    47,
+    20788
+   ]
+  }
+ },
+ "hold_flat10bb_overfolder.out": {
+  "examples": {
+   "biggest_losing_hands": [],
+   "worst_raised_back": [],
+   "worst_river_calls": []
+  },
+  "summary": {
+   "hands": 0,
+   "hands_lost_by_fold": [
+    0,
+    0
+   ],
+   "hands_won_by_fold": [
+    0,
+    0
+   ],
+   "hero_bets_raised_back": {
+    "count": 0,
+    "hero_called_after": 0,
+    "hero_folded_after": 0,
+    "hero_net_in_those_hands": 0,
+    "hero_reraised_after": 0
+   },
+   "hero_free_check_decisions": {},
+   "hero_net_chips_all_hands": 0,
+   "hero_postflop_aggression": {},
+   "hero_think_ms": {
+    "decisions": 0,
+    "max": null,
+    "mean": null,
+    "p95": null
+   },
+   "logs_read": 0,
+   "missed_steal_spots_opp_would_fold": {
+    "count": 0,
+    "pot_chips_sum": 0,
+    "with_hero_air_or_weak": 0
+   },
+   "river_calls_that_lost_at_showdown": {
+    "chips": 0,
+    "count": 0
+   },
+   "showdowns_lost": [
+    0,
+    0
+   ],
+   "showdowns_won": [
+    0,
+    0
+   ]
+  }
+ },
+ "hold_flat10bb_trapper": {
+  "examples": {
+   "biggest_losing_hands": [
+    {
+     "hand": 11,
+     "log": "seed334_order2.jsonl",
+     "text": "hole uo_monte_v34=Ac/Ts trapper=2s/As | [preflop] | OPP call 100 | HERO raise 500 | OPP call 300 | [flop 2d Ad 7c] | HERO raise 624 | OPP call 624 | [turn 2d Ad 7c Kd] | HERO all_in 1216 | OPP call 496 | showdown: {'trapper': 'Two Pair', 'uo_monte_v34': 'Pair'} | hero net -1640"
+    },
+    {
+     "hand": 14,
+     "log": "seed337_order2.jsonl",
+     "text": "hole uo_monte_v34=Ad/5s trapper=Ks/As | [preflop] | OPP call 100 | HERO all_in 1600 | OPP all_in 2360 | showdown: {'trapper': 'Pair', 'uo_monte_v34': 'Pair'} | hero net -1620"
+    },
+    {
+     "hand": 14,
+     "log": "seed336_order1.jsonl",
+     "text": "hole uo_monte_v34=8s/Ac trapper=Ad/Qh | [preflop] | OPP call 100 | HERO raise 500 | OPP raise 1500 | HERO call 1000 | [flop 6d Ts Ks] | HERO check | OPP check | [turn 6d Ts Ks 6h] | HERO check | OPP check | [river 6d Ts Ks 6h 7s] | HERO check | OPP check | showdown: {'uo_monte_v34': 'Pair', 'trapper': 'Pair'} | hero net -1520"
+    }
+   ],
+   "worst_raised_back": [
+    {
+     "hand": 2,
+     "log": "seed322_order1.jsonl",
+     "net": -1065,
+     "text": "hole uo_monte_v34=Td/2s trapper=Th/As | [preflop] | OPP call 100 | HERO check | [flop Ts Ac Ah] | HERO raise 264 | OPP call 264 | [turn Ts Ac Ah 9h] | HERO raise 581 | OPP all_in 776 | showdown: {'uo_monte_v34': 'Two Pair', 'trapper': 'Full House'} | hero net -1065"
+    }
+   ],
+   "worst_river_calls": []
+  },
+  "summary": {
+   "hands": 1064,
+   "hands_lost_by_fold": [
+    239,
+    -48120
+   ],
+   "hands_won_by_fold": [
+    677,
+    121864
+   ],
+   "hero_bets_raised_back": {
+    "count": 1,
+    "hero_called_after": 0,
+    "hero_folded_after": 0,
+    "hero_net_in_those_hands": -1065,
+    "hero_reraised_after": 0
+   },
+   "hero_free_check_decisions": {
+    "flop:bet": 27,
+    "flop:check": 133,
+    "turn:bet": 17,
+    "turn:check": 108
+   },
+   "hero_net_chips_all_hands": 64000,
+   "hero_postflop_aggression": {
+    "flop:bet": 27,
+    "flop:opp_response_call": 8,
+    "flop:opp_response_fold": 19,
+    "river:bet": 5,
+    "river:opp_response_call": 3,
+    "river:opp_response_fold": 2,
+    "turn:bet": 17,
+    "turn:opp_response_all_in": 1,
+    "turn:opp_response_call": 6,
+    "turn:opp_response_fold": 10
+   },
+   "hero_think_ms": {
+    "decisions": 448,
+    "max": 12.318,
+    "mean": 4.751,
+    "p95": 9.005
+   },
+   "logs_read": 40,
+   "missed_steal_spots_opp_would_fold": {
+    "count": 202,
+    "pot_chips_sum": 134928,
+    "with_hero_air_or_weak": 193
+   },
+   "river_calls_that_lost_at_showdown": {
+    "chips": 0,
+    "count": 0
+   },
+   "showdowns_lost": [
+    77,
+    -35470
+   ],
+   "showdowns_won": [
+    67,
+    25726
+   ]
+  }
+ },
+ "hold_flat10bb_trapper.out": {
+  "examples": {
+   "biggest_losing_hands": [],
+   "worst_raised_back": [],
+   "worst_river_calls": []
+  },
+  "summary": {
+   "hands": 0,
+   "hands_lost_by_fold": [
+    0,
+    0
+   ],
+   "hands_won_by_fold": [
+    0,
+    0
+   ],
+   "hero_bets_raised_back": {
+    "count": 0,
+    "hero_called_after": 0,
+    "hero_folded_after": 0,
+    "hero_net_in_those_hands": 0,
+    "hero_reraised_after": 0
+   },
+   "hero_free_check_decisions": {},
+   "hero_net_chips_all_hands": 0,
+   "hero_postflop_aggression": {},
+   "hero_think_ms": {
+    "decisions": 0,
+    "max": null,
+    "mean": null,
+    "p95": null
+   },
+   "logs_read": 0,
+   "missed_steal_spots_opp_would_fold": {
+    "count": 0,
+    "pot_chips_sum": 0,
+    "with_hero_air_or_weak": 0
+   },
+   "river_calls_that_lost_at_showdown": {
+    "chips": 0,
+    "count": 0
+   },
+   "showdowns_lost": [
+    0,
+    0
+   ],
+   "showdowns_won": [
+    0,
+    0
+   ]
+  }
+ },
+ "hold_standard_overfolder": {
+  "examples": {
+   "biggest_losing_hands": [
+    {
+     "hand": 140,
+     "log": "seed340_order1.jsonl",
+     "text": "hole uo_monte_v34=Ac/Jc overfolder=Ah/Ts | [preflop] | OPP raise 2000 | HERO all_in 11140 | OPP call 6700 | showdown: {'uo_monte_v34': 'Two Pair', 'overfolder': 'Straight'} | hero net -8780"
+    },
+    {
+     "hand": 126,
+     "log": "seed326_order1.jsonl",
+     "text": "hole uo_monte_v34=Ac/9h overfolder=As/Js | [preflop] | OPP raise 1500 | HERO call 900 | [flop 8s Jc 8c] | HERO check | OPP raise 1248 | HERO call 1248 | [turn 8s Jc 8c Qh] | HERO check | OPP raise 2246 | HERO call 2246 | [river 8s Jc 8c Qh 6d] | HERO check | OPP all_in 2796 | HERO call 2796 | showdown: {'uo_monte_v34': 'Pair', 'overfolder': 'Two Pair'} | hero net -7850"
+    },
+    {
+     "hand": 74,
+     "log": "seed338_order1.jsonl",
+     "text": "hole uo_monte_v34=Kh/Ac overfolder=Th/Td | [preflop] | OPP raise 500 | HERO raise 1750 | OPP call 1250 | [flop Tc 5c 3c] | HERO check | OPP raise 1400 | HERO call 1400 | [turn Tc 5c 3c 5d] | HERO check | OPP raise 2520 | HERO call 2520 | [river Tc 5c 3c 5d As] | HERO check | OPP all_in 1753 | HERO call 1753 | showdown: {'uo_monte_v34': 'Two Pair', 'overfolder': 'Full House'} | hero net -7423"
+    }
+   ],
+   "worst_raised_back": [],
+   "worst_river_calls": [
+    {
+     "hand": 126,
+     "log": "seed326_order1.jsonl",
+     "net": -7850,
+     "text": "hole uo_monte_v34=Ac/9h overfolder=As/Js | [preflop] | OPP raise 1500 | HERO call 900 | [flop 8s Jc 8c] | HERO check | OPP raise 1248 | HERO call 1248 | [turn 8s Jc 8c Qh] | HERO check | OPP raise 2246 | HERO call 2246 | [river 8s Jc 8c Qh 6d] | HERO check | OPP all_in 2796 | HERO call 2796 | showdown: {'uo_monte_v34': 'Pair', 'overfolder': 'Two Pair'} | hero net -7850"
+    },
+    {
+     "hand": 74,
+     "log": "seed338_order1.jsonl",
+     "net": -7423,
+     "text": "hole uo_monte_v34=Kh/Ac overfolder=Th/Td | [preflop] | OPP raise 500 | HERO raise 1750 | OPP call 1250 | [flop Tc 5c 3c] | HERO check | OPP raise 1400 | HERO call 1400 | [turn Tc 5c 3c 5d] | HERO check | OPP raise 2520 | HERO call 2520 | [river Tc 5c 3c 5d As] | HERO check | OPP all_in 1753 | HERO call 1753 | showdown: {'uo_monte_v34': 'Two Pair', 'overfolder': 'Full House'} | hero net -7423"
+    }
+   ]
+  },
+  "summary": {
+   "hands": 4876,
+   "hands_lost_by_fold": [
+    1186,
+    -349182
+   ],
+   "hands_won_by_fold": [
+    3281,
+    715550
+   ],
+   "hero_bets_raised_back": {
+    "count": 0,
+    "hero_called_after": 0,
+    "hero_folded_after": 0,
+    "hero_net_in_those_hands": 0,
+    "hero_reraised_after": 0
+   },
+   "hero_free_check_decisions": {
+    "flop:bet": 126,
+    "flop:check": 501,
+    "turn:bet": 56,
+    "turn:check": 404
+   },
+   "hero_net_chips_all_hands": 280000,
+   "hero_postflop_aggression": {
+    "flop:bet": 126,
+    "flop:opp_response_call": 9,
+    "flop:opp_response_fold": 119,
+    "flop:raise": 2,
+    "river:bet": 22,
+    "river:opp_response_call": 17,
+    "river:opp_response_fold": 10,
+    "river:raise": 5,
+    "turn:bet": 56,
+    "turn:opp_response_call": 24,
+    "turn:opp_response_fold": 42,
+    "turn:raise": 10
+   },
+   "hero_think_ms": {
+    "decisions": 2056,
+    "max": 17.305,
+    "mean": 4.782,
+    "p95": 9.799
+   },
+   "logs_read": 40,
+   "missed_steal_spots_opp_would_fold": {
+    "count": 807,
+    "pot_chips_sum": 809932,
+    "with_hero_air_or_weak": 770
+   },
+   "river_calls_that_lost_at_showdown": {
+    "chips": -134201,
+    "count": 49
+   },
+   "showdowns_lost": [
+    242,
+    -282278
+   ],
+   "showdowns_won": [
+    148,
+    195910
+   ]
+  }
+ },
+ "hold_standard_overfolder.out": {
+  "examples": {
+   "biggest_losing_hands": [],
+   "worst_raised_back": [],
+   "worst_river_calls": []
+  },
+  "summary": {
+   "hands": 0,
+   "hands_lost_by_fold": [
+    0,
+    0
+   ],
+   "hands_won_by_fold": [
+    0,
+    0
+   ],
+   "hero_bets_raised_back": {
+    "count": 0,
+    "hero_called_after": 0,
+    "hero_folded_after": 0,
+    "hero_net_in_those_hands": 0,
+    "hero_reraised_after": 0
+   },
+   "hero_free_check_decisions": {},
+   "hero_net_chips_all_hands": 0,
+   "hero_postflop_aggression": {},
+   "hero_think_ms": {
+    "decisions": 0,
+    "max": null,
+    "mean": null,
+    "p95": null
+   },
+   "logs_read": 0,
+   "missed_steal_spots_opp_would_fold": {
+    "count": 0,
+    "pot_chips_sum": 0,
+    "with_hero_air_or_weak": 0
+   },
+   "river_calls_that_lost_at_showdown": {
+    "chips": 0,
+    "count": 0
+   },
+   "showdowns_lost": [
+    0,
+    0
+   ],
+   "showdowns_won": [
+    0,
+    0
+   ]
+  }
+ },
+ "hold_standard_trapper": {
+  "examples": {
+   "biggest_losing_hands": [
+    {
+     "hand": 15,
+     "log": "seed326_order2.jsonl",
+     "text": "hole uo_monte_v34=Ks/Kd trapper=As/Kh | [preflop] | OPP call 25 | HERO raise 125 | OPP raise 375 | HERO raise 1312 | OPP call 937 | [flop Qd Qs Ad] | HERO raise 1574 | OPP call 1574 | [turn Qd Qs Ad 4c] | HERO raise 3463 | OPP call 3463 | [river Qd Qs Ad 4c Tc] | HERO check | OPP all_in 3451 | HERO call 3451 | showdown: {'trapper': 'Two Pair', 'uo_monte_v34': 'Two Pair'} | hero net -9800"
+    },
+    {
+     "hand": 67,
+     "log": "seed325_order1.jsonl",
+     "text": "hole uo_monte_v34=Td/Tc trapper=Ks/Kd | [preflop] | HERO raise 440 | OPP raise 1320 | HERO raise 3960 | OPP call 2640 | [flop 5h 7d Qh] | OPP raise 3960 | HERO call 3960 | [turn 5h 7d Qh Qs] | OPP all_in 1416 | HERO call 1416 | showdown: {'uo_monte_v34': 'Two Pair', 'trapper': 'Two Pair'} | hero net -9336"
+    },
+    {
+     "hand": 184,
+     "log": "seed331_order2.jsonl",
+     "text": "hole uo_monte_v34=3c/3d trapper=Qd/As | [preflop] | HERO all_in 10620 | OPP call 7700 | showdown: {'trapper': 'Full House', 'uo_monte_v34': 'Full House'} | hero net -9240"
+    }
+   ],
+   "worst_raised_back": [
+    {
+     "hand": 41,
+     "log": "seed337_order1.jsonl",
+     "net": -8450,
+     "text": "hole uo_monte_v34=9c/8c trapper=Jh/Ts | [preflop] | OPP call 75 | HERO raise 375 | OPP call 225 | [flop 9s 8d Qc] | HERO raise 450 | OPP call 450 | [turn 9s 8d Qc Ks] | HERO raise 990 | OPP raise 2970 | HERO call 1980 | [river 9s 8d Qc Ks 7d] | HERO raise 4655 | OPP call 4655 | showdown: {'uo_monte_v34': 'Two Pair', 'trapper': 'Straight'} | hero net -8450"
+    },
+    {
+     "hand": 97,
+     "log": "seed323_order2.jsonl",
+     "net": -7422,
+     "text": "hole uo_monte_v34=Ah/9d trapper=Js/Tc | [preflop] | OPP call 150 | HERO raise 750 | OPP call 450 | [flop Qc 2d 8d] | HERO check | OPP check | [turn Qc 2d 8d 9c] | HERO raise 900 | OPP raise 2700 | HERO call 1800 | [river Qc 2d 8d 9c 9s] | HERO raise 3972 | OPP call 3972 | showdown: {'trapper': 'Straight', 'uo_monte_v34': 'Trips'} | hero net -7422"
+    },
+    {
+     "hand": 73,
+     "log": "seed339_order1.jsonl",
+     "net": -7020,
+     "text": "hole uo_monte_v34=Jd/Ts trapper=6d/6c | [preflop] | HERO raise 440 | OPP call 240 | [flop 2d Td 6h] | OPP check | HERO raise 528 | OPP call 528 | [turn 2d Td 6h Th] | OPP raise 1742 | HERO raise 3523 | OPP all_in 6052 | HERO call 2529 | showdown: {'uo_monte_v34': 'Trips', 'trapper': 'Full House'} | hero net -7020"
+    }
+   ],
+   "worst_river_calls": [
+    {
+     "hand": 15,
+     "log": "seed326_order2.jsonl",
+     "net": -9800,
+     "text": "hole uo_monte_v34=Ks/Kd trapper=As/Kh | [preflop] | OPP call 25 | HERO raise 125 | OPP raise 375 | HERO raise 1312 | OPP call 937 | [flop Qd Qs Ad] | HERO raise 1574 | OPP call 1574 | [turn Qd Qs Ad 4c] | HERO raise 3463 | OPP call 3463 | [river Qd Qs Ad 4c Tc] | HERO check | OPP all_in 3451 | HERO call 3451 | showdown: {'trapper': 'Two Pair', 'uo_monte_v34': 'Two Pair'} | hero net -9800"
+    },
+    {
+     "hand": 74,
+     "log": "seed338_order1.jsonl",
+     "net": -7285,
+     "text": "hole uo_monte_v34=Kh/Ac trapper=Th/Td | [preflop] | OPP call 100 | HERO raise 500 | OPP raise 1500 | HERO call 1000 | [flop Tc 5c 3c] | HERO check | OPP check | [turn Tc 5c 3c 5d] | HERO check | OPP raise 2700 | HERO call 2700 | [river Tc 5c 3c 5d As] | HERO check | OPP all_in 3085 | HERO call 3085 | showdown: {'uo_monte_v34': 'Two Pair', 'trapper': 'Full House'} | hero net -7285"
+    }
+   ]
+  },
+  "summary": {
+   "hands": 4788,
+   "hands_lost_by_fold": [
+    1109,
+    -362916
+   ],
+   "hands_won_by_fold": [
+    3235,
+    717475
+   ],
+   "hero_bets_raised_back": {
+    "count": 12,
+    "hero_called_after": 11,
+    "hero_folded_after": 0,
+    "hero_net_in_those_hands": -31364,
+    "hero_reraised_after": 0
+   },
+   "hero_free_check_decisions": {
+    "flop:bet": 139,
+    "flop:check": 672,
+    "turn:bet": 89,
+    "turn:check": 519
+   },
+   "hero_net_chips_all_hands": 260000,
+   "hero_postflop_aggression": {
+    "flop:bet": 139,
+    "flop:opp_response_call": 34,
+    "flop:opp_response_fold": 107,
+    "flop:raise": 2,
+    "river:bet": 36,
+    "river:opp_response_all_in": 1,
+    "river:opp_response_call": 17,
+    "river:opp_response_fold": 17,
+    "river:opp_response_raise": 3,
+    "river:raise": 6,
+    "turn:bet": 89,
+    "turn:opp_response_all_in": 1,
+    "turn:opp_response_call": 40,
+    "turn:opp_response_fold": 49,
+    "turn:opp_response_raise": 7,
+    "turn:raise": 8
+   },
+   "hero_think_ms": {
+    "decisions": 2432,
+    "max": 15.286,
+    "mean": 4.976,
+    "p95": 9.869
+   },
+   "logs_read": 40,
+   "missed_steal_spots_opp_would_fold": {
+    "count": 1015,
+    "pot_chips_sum": 939404,
+    "with_hero_air_or_weak": 974
+   },
+   "river_calls_that_lost_at_showdown": {
+    "chips": -78492,
+    "count": 25
+   },
+   "showdowns_lost": [
+    252,
+    -306509
+   ],
+   "showdowns_won": [
+    176,
+    211950
+   ]
+  }
+ },
+ "hold_standard_trapper.out": {
+  "examples": {
+   "biggest_losing_hands": [],
+   "worst_raised_back": [],
+   "worst_river_calls": []
+  },
+  "summary": {
+   "hands": 0,
+   "hands_lost_by_fold": [
+    0,
+    0
+   ],
+   "hands_won_by_fold": [
+    0,
+    0
+   ],
+   "hero_bets_raised_back": {
+    "count": 0,
+    "hero_called_after": 0,
+    "hero_folded_after": 0,
+    "hero_net_in_those_hands": 0,
+    "hero_reraised_after": 0
+   },
+   "hero_free_check_decisions": {},
+   "hero_net_chips_all_hands": 0,
+   "hero_postflop_aggression": {},
+   "hero_think_ms": {
+    "decisions": 0,
+    "max": null,
+    "mean": null,
+    "p95": null
+   },
+   "logs_read": 0,
+   "missed_steal_spots_opp_would_fold": {
+    "count": 0,
+    "pot_chips_sum": 0,
+    "with_hero_air_or_weak": 0
+   },
+   "river_calls_that_lost_at_showdown": {
+    "chips": 0,
+    "count": 0
+   },
+   "showdowns_lost": [
+    0,
+    0
+   ],
+   "showdowns_won": [
+    0,
+    0
+   ]
+  }
+ },
+ "hold_turbo_overfolder": {
+  "examples": {
+   "biggest_losing_hands": [
+    {
+     "hand": 77,
+     "log": "seed332_order1.jsonl",
+     "text": "hole uo_monte_v34=Js/Jh overfolder=7h/7c | [preflop] | HERO raise 1760 | OPP call 960 | [flop 4h 6h 5h] | OPP raise 1472 | HERO call 1472 | [turn 4h 6h 5h 8s] | OPP raise 2649 | HERO call 2649 | [river 4h 6h 5h 8s 8h] | OPP all_in 2120 | HERO call 2120 | showdown: {'uo_monte_v34': 'Flush', 'overfolder': 'Straight Flush'} | hero net -8081"
+    },
+    {
+     "hand": 15,
+     "log": "seed326_order2.jsonl",
+     "text": "hole uo_monte_v34=Ks/Kd overfolder=As/Kh | [preflop] | OPP raise 250 | HERO raise 875 | OPP call 625 | [flop Qd Qs Ad] | HERO raise 1050 | OPP call 1050 | [turn Qd Qs Ad 4c] | HERO raise 2310 | OPP call 2310 | [river Qd Qs Ad 4c Tc] | HERO check | OPP raise 3388 | HERO call 3388 | showdown: {'overfolder': 'Two Pair', 'uo_monte_v34': 'Two Pair'} | hero net -7623"
+    },
+    {
+     "hand": 63,
+     "log": "seed334_order2.jsonl",
+     "text": "hole uo_monte_v34=2h/2d overfolder=Jc/Jh | [preflop] | OPP raise 1500 | HERO call 900 | [flop 8d 9c 5d] | HERO check | OPP raise 1248 | HERO call 1248 | [turn 8d 9c 5d Js] | HERO check | OPP raise 2246 | HERO call 2246 | [river 8d 9c 5d Js As] | HERO check | OPP all_in 2527 | HERO call 2527 | showdown: {'overfolder': 'Trips', 'uo_monte_v34': 'Pair'} | hero net -7581"
+    }
+   ],
+   "worst_raised_back": [],
+   "worst_river_calls": [
+    {
+     "hand": 77,
+     "log": "seed332_order1.jsonl",
+     "net": -8081,
+     "text": "hole uo_monte_v34=Js/Jh overfolder=7h/7c | [preflop] | HERO raise 1760 | OPP call 960 | [flop 4h 6h 5h] | OPP raise 1472 | HERO call 1472 | [turn 4h 6h 5h 8s] | OPP raise 2649 | HERO call 2649 | [river 4h 6h 5h 8s 8h] | OPP all_in 2120 | HERO call 2120 | showdown: {'uo_monte_v34': 'Flush', 'overfolder': 'Straight Flush'} | hero net -8081"
+    },
+    {
+     "hand": 15,
+     "log": "seed326_order2.jsonl",
+     "net": -7623,
+     "text": "hole uo_monte_v34=Ks/Kd overfolder=As/Kh | [preflop] | OPP raise 250 | HERO raise 875 | OPP call 625 | [flop Qd Qs Ad] | HERO raise 1050 | OPP call 1050 | [turn Qd Qs Ad 4c] | HERO raise 2310 | OPP call 2310 | [river Qd Qs Ad 4c Tc] | HERO check | OPP raise 3388 | HERO call 3388 | showdown: {'overfolder': 'Two Pair', 'uo_monte_v34': 'Two Pair'} | hero net -7623"
+    }
+   ]
+  },
+  "summary": {
+   "hands": 3024,
+   "hands_lost_by_fold": [
+    756,
+    -281206
+   ],
+   "hands_won_by_fold": [
+    2002,
+    595479
+   ],
+   "hero_bets_raised_back": {
+    "count": 0,
+    "hero_called_after": 0,
+    "hero_folded_after": 0,
+    "hero_net_in_those_hands": 0,
+    "hero_reraised_after": 0
+   },
+   "hero_free_check_decisions": {
+    "flop:bet": 73,
+    "flop:check": 300,
+    "turn:bet": 40,
+    "turn:check": 233
+   },
+   "hero_net_chips_all_hands": 300000,
+   "hero_postflop_aggression": {
+    "flop:bet": 73,
+    "flop:opp_response_call": 8,
+    "flop:opp_response_fold": 68,
+    "flop:raise": 3,
+    "river:bet": 14,
+    "river:opp_response_call": 7,
+    "river:opp_response_fold": 8,
+    "river:raise": 1,
+    "turn:bet": 40,
+    "turn:opp_response_call": 13,
+    "turn:opp_response_fold": 29,
+    "turn:raise": 2
+   },
+   "hero_think_ms": {
+    "decisions": 1202,
+    "max": 16.155,
+    "mean": 4.514,
+    "p95": 9.096
+   },
+   "logs_read": 40,
+   "missed_steal_spots_opp_would_fold": {
+    "count": 476,
+    "pot_chips_sum": 646532,
+    "with_hero_air_or_weak": 448
+   },
+   "river_calls_that_lost_at_showdown": {
+    "chips": -69060,
+    "count": 22
+   },
+   "showdowns_lost": [
+    151,
+    -206787
+   ],
+   "showdowns_won": [
+    106,
+    192514
+   ]
+  }
+ },
+ "hold_turbo_overfolder.out": {
+  "examples": {
+   "biggest_losing_hands": [],
+   "worst_raised_back": [],
+   "worst_river_calls": []
+  },
+  "summary": {
+   "hands": 0,
+   "hands_lost_by_fold": [
+    0,
+    0
+   ],
+   "hands_won_by_fold": [
+    0,
+    0
+   ],
+   "hero_bets_raised_back": {
+    "count": 0,
+    "hero_called_after": 0,
+    "hero_folded_after": 0,
+    "hero_net_in_those_hands": 0,
+    "hero_reraised_after": 0
+   },
+   "hero_free_check_decisions": {},
+   "hero_net_chips_all_hands": 0,
+   "hero_postflop_aggression": {},
+   "hero_think_ms": {
+    "decisions": 0,
+    "max": null,
+    "mean": null,
+    "p95": null
+   },
+   "logs_read": 0,
+   "missed_steal_spots_opp_would_fold": {
+    "count": 0,
+    "pot_chips_sum": 0,
+    "with_hero_air_or_weak": 0
+   },
+   "river_calls_that_lost_at_showdown": {
+    "chips": 0,
+    "count": 0
+   },
+   "showdowns_lost": [
+    0,
+    0
+   ],
+   "showdowns_won": [
+    0,
+    0
+   ]
+  }
+ },
+ "hold_turbo_trapper": {
+  "examples": {
+   "biggest_losing_hands": [
+    {
+     "hand": 15,
+     "log": "seed326_order2.jsonl",
+     "text": "hole uo_monte_v34=Ks/Kd trapper=As/Kh | [preflop] | OPP call 50 | HERO raise 250 | OPP raise 750 | HERO raise 2625 | OPP call 1875 | [flop Qd Qs Ad] | HERO raise 3150 | OPP call 3150 | [turn Qd Qs Ad 4c] | HERO all_in 4475 | OPP call 3975 | showdown: {'trapper': 'Two Pair', 'uo_monte_v34': 'Two Pair'} | hero net -9750"
+    },
+    {
+     "hand": 67,
+     "log": "seed325_order1.jsonl",
+     "text": "hole uo_monte_v34=Td/Tc trapper=Ks/Kd | [preflop] | HERO raise 1320 | OPP raise 3960 | HERO all_in 10822 | OPP call 5098 | showdown: {'uo_monte_v34': 'Two Pair', 'trapper': 'Two Pair'} | hero net -9118"
+    },
+    {
+     "hand": 79,
+     "log": "seed324_order1.jsonl",
+     "text": "hole uo_monte_v34=Ah/Jh trapper=Ks/Kh | [preflop] | HERO raise 1760 | OPP raise 5280 | HERO all_in 10804 | OPP call 3756 | showdown: {'uo_monte_v34': 'Pair', 'trapper': 'Two Pair'} | hero net -9116"
+    }
+   ],
+   "worst_raised_back": [
+    {
+     "hand": 41,
+     "log": "seed337_order1.jsonl",
+     "net": -7325,
+     "text": "hole uo_monte_v34=9c/8c trapper=Jh/Ts | [preflop] | OPP call 150 | HERO raise 750 | OPP call 450 | [flop 9s 8d Qc] | HERO raise 900 | OPP call 900 | [turn 9s 8d Qc Ks] | HERO raise 1980 | OPP all_in 5675 | HERO call 3695 | showdown: {'uo_monte_v34': 'Two Pair', 'trapper': 'Straight'} | hero net -7325"
+    },
+    {
+     "hand": 18,
+     "log": "seed330_order1.jsonl",
+     "net": -7084,
+     "text": "hole uo_monte_v34=Qc/Qh trapper=Kc/Js | [preflop] | OPP call 50 | HERO raise 250 | OPP call 150 | [flop Jd 4s 7d] | HERO raise 300 | OPP call 300 | [turn Jd 4s 7d Jc] | HERO raise 660 | OPP raise 1980 | HERO call 1320 | [river Jd 4s 7d Jc 6h] | HERO check | OPP raise 4554 | HERO call 4554 | showdown: {'uo_monte_v34': 'Two Pair', 'trapper': 'Trips'} | hero net -7084"
+    },
+    {
+     "hand": 26,
+     "log": "seed337_order2.jsonl",
+     "net": -1725,
+     "text": "hole uo_monte_v34=8c/9c trapper=7c/7h | [preflop] | OPP call 75 | HERO raise 375 | OPP call 225 | [flop 2c 7s 5h] | HERO check | OPP check | [turn 2c 7s 5h 8d] | HERO raise 450 | OPP raise 1350 | HERO call 900 | [river 2c 7s 5h 8d Th] | HERO check | OPP raise 3105 | HERO fold | hero net -1725"
+    }
+   ],
+   "worst_river_calls": [
+    {
+     "hand": 55,
+     "log": "seed324_order2.jsonl",
+     "net": -9055,
+     "text": "hole uo_monte_v34=As/4s trapper=Ts/Th | [preflop] | OPP call 200 | HERO raise 1000 | OPP raise 3000 | HERO call 2000 | [flop 7c 6c 6s] | HERO check | OPP check | [turn 7c 6c 6s Kd] | HERO check | OPP raise 4256 | HERO call 4256 | [river 7c 6c 6s Kd 8d] | HERO check | OPP all_in 1759 | HERO call 1759 | showdown: {'trapper': 'Two Pair', 'uo_monte_v34': 'Pair'} | hero net -9055"
+    },
+    {
+     "hand": 54,
+     "log": "seed332_order1.jsonl",
+     "net": -7578,
+     "text": "hole uo_monte_v34=9c/8c trapper=9h/Ah | [preflop] | OPP call 200 | HERO raise 1000 | OPP call 600 | [flop 3s 4c 9d] | HERO raise 1248 | OPP call 1248 | [turn 3s 4c 9d 3d] | HERO raise 2746 | OPP call 2746 | [river 3s 4c 9d 3d Tc] | HERO check | OPP all_in 2544 | HERO call 2544 | showdown: {'uo_monte_v34': 'Two Pair', 'trapper': 'Two Pair'} | hero net -7578"
+    }
+   ]
+  },
+  "summary": {
+   "hands": 2968,
+   "hands_lost_by_fold": [
+    687,
+    -268516
+   ],
+   "hands_won_by_fold": [
+    1980,
+    572160
+   ],
+   "hero_bets_raised_back": {
+    "count": 6,
+    "hero_called_after": 6,
+    "hero_folded_after": 0,
+    "hero_net_in_those_hands": -8265,
+    "hero_reraised_after": 0
+   },
+   "hero_free_check_decisions": {
+    "flop:bet": 87,
+    "flop:check": 410,
+    "turn:bet": 59,
+    "turn:check": 311
+   },
+   "hero_net_chips_all_hands": 240000,
+   "hero_postflop_aggression": {
+    "flop:bet": 87,
+    "flop:opp_response_call": 23,
+    "flop:opp_response_fold": 65,
+    "flop:raise": 1,
+    "river:bet": 20,
+    "river:opp_response_all_in": 1,
+    "river:opp_response_call": 10,
+    "river:opp_response_fold": 9,
+    "river:opp_response_raise": 1,
+    "river:raise": 3,
+    "turn:bet": 59,
+    "turn:opp_response_all_in": 1,
+    "turn:opp_response_call": 27,
+    "turn:opp_response_fold": 32,
+    "turn:opp_response_raise": 3,
+    "turn:raise": 5
+   },
+   "hero_think_ms": {
+    "decisions": 1464,
+    "max": 17.646,
+    "mean": 4.758,
+    "p95": 9.413
+   },
+   "logs_read": 40,
+   "missed_steal_spots_opp_would_fold": {
+    "count": 607,
+    "pot_chips_sum": 741604,
+    "with_hero_air_or_weak": 573
+   },
+   "river_calls_that_lost_at_showdown": {
+    "chips": -57054,
+    "count": 14
+   },
+   "showdowns_lost": [
+    172,
+    -267683
+   ],
+   "showdowns_won": [
+    118,
+    204039
+   ]
+  }
+ },
+ "hold_turbo_trapper.out": {
+  "examples": {
+   "biggest_losing_hands": [],
+   "worst_raised_back": [],
+   "worst_river_calls": []
+  },
+  "summary": {
+   "hands": 0,
+   "hands_lost_by_fold": [
+    0,
+    0
+   ],
+   "hands_won_by_fold": [
+    0,
+    0
+   ],
+   "hero_bets_raised_back": {
+    "count": 0,
+    "hero_called_after": 0,
+    "hero_folded_after": 0,
+    "hero_net_in_those_hands": 0,
+    "hero_reraised_after": 0
+   },
+   "hero_free_check_decisions": {},
+   "hero_net_chips_all_hands": 0,
+   "hero_postflop_aggression": {},
+   "hero_think_ms": {
+    "decisions": 0,
+    "max": null,
+    "mean": null,
+    "p95": null
+   },
+   "logs_read": 0,
+   "missed_steal_spots_opp_would_fold": {
+    "count": 0,
+    "pot_chips_sum": 0,
+    "with_hero_air_or_weak": 0
+   },
+   "river_calls_that_lost_at_showdown": {
+    "chips": 0,
+    "count": 0
+   },
+   "showdowns_lost": [
+    0,
+    0
+   ],
+   "showdowns_won": [
+    0,
+    0
+   ]
+  }
+ }
+}

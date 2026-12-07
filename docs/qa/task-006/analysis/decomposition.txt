@@ -1,0 +1,61 @@
+net bb/hand for V3.4 by how hands ended (standard blinds, dev+hold):
+  adaptive      hero_folded@preflop        n= 2124  sum  -1912.9 bb  avg -0.90
+  adaptive      hero_folded@river          n=  456  sum  -2896.0 bb  avg -6.35
+  adaptive      hero_folded@turn           n=  100  sum   -442.4 bb  avg -4.42
+  adaptive      opp_folded@flop            n=  202  sum   +689.2 bb  avg +3.41
+  adaptive      opp_folded@preflop         n= 2367  sum  +1927.4 bb  avg +0.81
+  adaptive      opp_folded@river           n=   64  sum   +476.6 bb  avg +7.45
+  adaptive      opp_folded@turn            n=   98  sum   +347.3 bb  avg +3.54
+  adaptive      showdown/allin@river       n=  879  sum  +1369.9 bb  avg +1.56
+  bluffer_high  hero_folded@preflop        n= 1895  sum  -1709.1 bb  avg -0.90
+  bluffer_high  hero_folded@river          n=  490  sum  -3366.8 bb  avg -6.87
+  bluffer_high  hero_folded@turn           n=  101  sum   -459.7 bb  avg -4.55
+  bluffer_high  opp_folded@flop            n=  193  sum   +661.4 bb  avg +3.43
+  bluffer_high  opp_folded@preflop         n= 2128  sum  +1732.1 bb  avg +0.81
+  bluffer_high  opp_folded@river           n=   65  sum   +555.5 bb  avg +8.55
+  bluffer_high  opp_folded@turn            n=   90  sum   +401.3 bb  avg +4.46
+  bluffer_high  showdown/allin@river       n=  764  sum  +1249.4 bb  avg +1.64
+  bluffer_low   hero_folded@preflop        n= 2157  sum  -1950.1 bb  avg -0.90
+  bluffer_low   hero_folded@river          n=  472  sum  -2947.5 bb  avg -6.24
+  bluffer_low   hero_folded@turn           n=  113  sum   -468.7 bb  avg -4.15
+  bluffer_low   opp_folded@flop            n=  229  sum   +769.9 bb  avg +3.36
+  bluffer_low   opp_folded@preflop         n= 2519  sum  +2072.6 bb  avg +0.82
+  bluffer_low   opp_folded@river           n=   82  sum   +589.2 bb  avg +7.19
+  bluffer_low   opp_folded@turn            n=  108  sum   +382.3 bb  avg +3.54
+  bluffer_low   showdown/allin@river       n= 1003  sum  +1112.0 bb  avg +1.11
+  bluffer_mid   hero_folded@preflop        n= 2071  sum  -1851.5 bb  avg -0.89
+  bluffer_mid   hero_folded@river          n=  474  sum  -2942.3 bb  avg -6.21
+  bluffer_mid   hero_folded@turn           n=  108  sum   -480.9 bb  avg -4.45
+  bluffer_mid   opp_folded@flop            n=  207  sum   +691.9 bb  avg +3.34
+  bluffer_mid   opp_folded@preflop         n= 2356  sum  +1925.5 bb  avg +0.82
+  bluffer_mid   opp_folded@river           n=   69  sum   +496.5 bb  avg +7.20
+  bluffer_mid   opp_folded@turn            n=   96  sum   +354.9 bb  avg +3.70
+  bluffer_mid   showdown/allin@river       n=  898  sum  +1410.1 bb  avg +1.57
+  pressure      hero_folded@flop           n=   41  sum   -107.9 bb  avg -2.63
+  pressure      hero_folded@preflop        n= 2488  sum  -2461.9 bb  avg -0.99
+  pressure      hero_folded@river          n=  378  sum  -3104.3 bb  avg -8.21
+  pressure      hero_folded@turn           n=   94  sum   -405.3 bb  avg -4.31
+  pressure      opp_folded@flop            n=  360  sum  +1168.2 bb  avg +3.24
+  pressure      opp_folded@preflop         n= 1825  sum  +1631.3 bb  avg +0.89
+  pressure      opp_folded@river           n=   43  sum   +198.2 bb  avg +4.61
+  pressure      opp_folded@turn            n=  139  sum   +573.6 bb  avg +4.13
+  pressure      showdown/allin@river       n= 1015  sum  +1394.4 bb  avg +1.37
+
+net bb/hand by position:
+  adaptive      BB          n= 2002 avg -1.260 bb/hand
+  adaptive      SB(button)  n= 3152 avg +0.459 bb/hand
+  bluffer_high  BB          n= 1823 avg -1.587 bb/hand
+  bluffer_high  SB(button)  n= 2873 avg +0.480 bb/hand
+  bluffer_low   BB          n= 2123 avg -1.133 bb/hand
+  bluffer_low   SB(button)  n= 3354 avg +0.383 bb/hand
+  bluffer_mid   BB          n= 1983 avg -1.231 bb/hand
+  bluffer_mid   SB(button)  n= 3150 avg +0.448 bb/hand
+  pressure      BB          n= 2421 avg -0.886 bb/hand
+  pressure      SB(button)  n= 3193 avg +0.201 bb/hand
+
+flop call then later fold:
+  adaptive      flop calls  429  later folded  230 (54%)  net of those hands -2134 bb
+  bluffer_high  flop calls  509  later folded  288 (57%)  net of those hands -2749 bb
+  bluffer_low   flop calls  392  later folded  214 (55%)  net of those hands -2016 bb
+  bluffer_mid   flop calls  442  later folded  238 (54%)  net of those hands -2172 bb
+  pressure      flop calls  588  later folded  229 (39%)  net of those hands -2518 bb

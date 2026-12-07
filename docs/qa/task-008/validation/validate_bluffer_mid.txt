@@ -1,0 +1,11 @@
+/home/claude/kit/.venv/bin/python pokercore/validator.py benchmarks/opponents/bluffer_mid
+
+✅ PASSED  —  benchmarks/opponents/bluffer_mid
+
+
+Test results:
+  ✓ [0.001s] preflop_call_or_fold: {'action': 'raise', 'amount': 250}
+  ✓ [0.000s] postflop_can_check: {'action': 'check'}
+  ✓ [0.000s] river_facing_large_bet: {'action': 'fold'}
+  ✓ [0.000s] short_stack_all_in_decision: {'action': 'all_in'}
+

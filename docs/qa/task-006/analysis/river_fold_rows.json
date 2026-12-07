@@ -1,0 +1,10002 @@
+[
+ {
+  "opp": "adaptive",
+  "hand": 2,
+  "file": "seed601_order1.jsonl",
+  "hero": [
+   "Ad",
+   "3d"
+  ],
+  "opp_hand": [
+   "7s",
+   "7h"
+  ],
+  "board": [
+   "9c",
+   "Kc",
+   "Qs",
+   "4s",
+   "6d"
+  ],
+  "pot": 332,
+  "owed": 82,
+  "opp_type": "Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -1.64
+ },
+ {
+  "opp": "adaptive",
+  "hand": 11,
+  "file": "seed601_order1.jsonl",
+  "hero": [
+   "Ad",
+   "6s"
+  ],
+  "opp_hand": [
+   "5d",
+   "8d"
+  ],
+  "board": [
+   "9s",
+   "8c",
+   "9d",
+   "2c",
+   "6c"
+  ],
+  "pot": 1962,
+  "owed": 780,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -15.6
+ },
+ {
+  "opp": "adaptive",
+  "hand": 18,
+  "file": "seed601_order1.jsonl",
+  "hero": [
+   "Js",
+   "Qd"
+  ],
+  "opp_hand": [
+   "Tc",
+   "Th"
+  ],
+  "board": [
+   "5h",
+   "8s",
+   "8c",
+   "Ks",
+   "Kc"
+  ],
+  "pot": 2231,
+  "owed": 887,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -17.74
+ },
+ {
+  "opp": "adaptive",
+  "hand": 25,
+  "file": "seed601_order1.jsonl",
+  "hero": [
+   "6s",
+   "Td"
+  ],
+  "opp_hand": [
+   "As",
+   "7c"
+  ],
+  "board": [
+   "8s",
+   "3s",
+   "3c",
+   "2h",
+   "2c"
+  ],
+  "pot": 792,
+  "owed": 352,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -3.52
+ },
+ {
+  "opp": "adaptive",
+  "hand": 36,
+  "file": "seed601_order2.jsonl",
+  "hero": [
+   "Ts",
+   "Js"
+  ],
+  "opp_hand": [
+   "3h",
+   "3d"
+  ],
+  "board": [
+   "2h",
+   "4d",
+   "9s",
+   "Qd",
+   "Qh"
+  ],
+  "pot": 730,
+  "owed": 290,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -2.9
+ },
+ {
+  "opp": "adaptive",
+  "hand": 52,
+  "file": "seed601_order2.jsonl",
+  "hero": [
+   "9h",
+   "Ah"
+  ],
+  "opp_hand": [
+   "6c",
+   "Ac"
+  ],
+  "board": [
+   "Kh",
+   "5d",
+   "5s",
+   "Tc",
+   "6h"
+  ],
+  "pot": 1095,
+  "owed": 435,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -2.9
+ },
+ {
+  "opp": "adaptive",
+  "hand": 54,
+  "file": "seed601_order2.jsonl",
+  "hero": [
+   "Kc",
+   "Qs"
+  ],
+  "opp_hand": [
+   "8s",
+   "Th"
+  ],
+  "board": [
+   "Ad",
+   "9c",
+   "9s",
+   "2s",
+   "7c"
+  ],
+  "pot": 1188,
+  "owed": 528,
+  "opp_type": "Pair",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 7.92
+ },
+ {
+  "opp": "adaptive",
+  "hand": 57,
+  "file": "seed601_order2.jsonl",
+  "hero": [
+   "9h",
+   "Kc"
+  ],
+  "opp_hand": [
+   "Th",
+   "7s"
+  ],
+  "board": [
+   "4s",
+   "6s",
+   "6h",
+   "5s",
+   "4h"
+  ],
+  "pot": 2700,
+  "owed": 1200,
+  "opp_type": "Two Pair",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 18.0
+ },
+ {
+  "opp": "adaptive",
+  "hand": 60,
+  "file": "seed601_order2.jsonl",
+  "hero": [
+   "6c",
+   "Jh"
+  ],
+  "opp_hand": [
+   "Kd",
+   "6d"
+  ],
+  "board": [
+   "5h",
+   "4h",
+   "Ks",
+   "Tc",
+   "5s"
+  ],
+  "pot": 1460,
+  "owed": 580,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -2.9
+ },
+ {
+  "opp": "adaptive",
+  "hand": 5,
+  "file": "seed602_order1.jsonl",
+  "hero": [
+   "2h",
+   "Ks"
+  ],
+  "opp_hand": [
+   "7s",
+   "5d"
+  ],
+  "board": [
+   "8d",
+   "Ah",
+   "4d",
+   "5s",
+   "7h"
+  ],
+  "pot": 869,
+  "owed": 345,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -6.9
+ },
+ {
+  "opp": "adaptive",
+  "hand": 9,
+  "file": "seed602_order1.jsonl",
+  "hero": [
+   "Ad",
+   "2c"
+  ],
+  "opp_hand": [
+   "4c",
+   "6s"
+  ],
+  "board": [
+   "Kc",
+   "Th",
+   "Jd",
+   "Js",
+   "9d"
+  ],
+  "pot": 2088,
+  "owed": 928,
+  "opp_type": "Pair",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 41.76
+ },
+ {
+  "opp": "adaptive",
+  "hand": 85,
+  "file": "seed602_order1.jsonl",
+  "hero": [
+   "Jc",
+   "Kh"
+  ],
+  "opp_hand": [
+   "Ad",
+   "Qs"
+  ],
+  "board": [
+   "7d",
+   "5h",
+   "7c",
+   "8h",
+   "9c"
+  ],
+  "pot": 5400,
+  "owed": 2400,
+  "opp_type": "Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -8.0
+ },
+ {
+  "opp": "adaptive",
+  "hand": 4,
+  "file": "seed602_order2.jsonl",
+  "hero": [
+   "2c",
+   "Ad"
+  ],
+  "opp_hand": [
+   "8s",
+   "Ah"
+  ],
+  "board": [
+   "Ts",
+   "3s",
+   "Kh",
+   "3c",
+   "4d"
+  ],
+  "pot": 900,
+  "owed": 400,
+  "opp_type": "Pair",
+  "hero_would_win": 0.5,
+  "ev_call_bb": 5.0
+ },
+ {
+  "opp": "adaptive",
+  "hand": 28,
+  "file": "seed602_order2.jsonl",
+  "hero": [
+   "Th",
+   "Jd"
+  ],
+  "opp_hand": [
+   "Ac",
+   "7h"
+  ],
+  "board": [
+   "Qh",
+   "4h",
+   "4d",
+   "8h",
+   "2h"
+  ],
+  "pot": 1800,
+  "owed": 800,
+  "opp_type": "Flush",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 18.0
+ },
+ {
+  "opp": "adaptive",
+  "hand": 41,
+  "file": "seed602_order2.jsonl",
+  "hero": [
+   "2s",
+   "Ah"
+  ],
+  "opp_hand": [
+   "9d",
+   "Tc"
+  ],
+  "board": [
+   "8d",
+   "Kh",
+   "Qs",
+   "Th",
+   "Kc"
+  ],
+  "pot": 1095,
+  "owed": 435,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -2.9
+ },
+ {
+  "opp": "adaptive",
+  "hand": 43,
+  "file": "seed602_order2.jsonl",
+  "hero": [
+   "As",
+   "4d"
+  ],
+  "opp_hand": [
+   "Kd",
+   "Jc"
+  ],
+  "board": [
+   "Kc",
+   "8c",
+   "8d",
+   "2c",
+   "2h"
+  ],
+  "pot": 5538,
+  "owed": 1990,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -13.266666666666667
+ },
+ {
+  "opp": "adaptive",
+  "hand": 51,
+  "file": "seed602_order2.jsonl",
+  "hero": [
+   "Qc",
+   "4s"
+  ],
+  "opp_hand": [
+   "8d",
+   "Kd"
+  ],
+  "board": [
+   "8c",
+   "9c",
+   "5c",
+   "7h",
+   "6s"
+  ],
+  "pot": 1188,
+  "owed": 528,
+  "opp_type": "Straight",
+  "hero_would_win": 0.5,
+  "ev_call_bb": 2.2
+ },
+ {
+  "opp": "adaptive",
+  "hand": 60,
+  "file": "seed602_order2.jsonl",
+  "hero": [
+   "Kh",
+   "5c"
+  ],
+  "opp_hand": [
+   "As",
+   "9c"
+  ],
+  "board": [
+   "8h",
+   "Jd",
+   "Ts",
+   "Td",
+   "3c"
+  ],
+  "pot": 7953,
+  "owed": 3543,
+  "opp_type": "Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -17.715
+ },
+ {
+  "opp": "adaptive",
+  "hand": 7,
+  "file": "seed603_order1.jsonl",
+  "hero": [
+   "7h",
+   "Js"
+  ],
+  "opp_hand": [
+   "Kc",
+   "Qs"
+  ],
+  "board": [
+   "Qd",
+   "Qh",
+   "5d",
+   "6c",
+   "Ac"
+  ],
+  "pot": 1879,
+  "owed": 835,
+  "opp_type": "Trips",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -16.7
+ },
+ {
+  "opp": "adaptive",
+  "hand": 19,
+  "file": "seed603_order1.jsonl",
+  "hero": [
+   "6d",
+   "Kd"
+  ],
+  "opp_hand": [
+   "6s",
+   "4s"
+  ],
+  "board": [
+   "2d",
+   "5c",
+   "5d",
+   "Qh",
+   "Jc"
+  ],
+  "pot": 943,
+  "owed": 419,
+  "opp_type": "Pair",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 18.86
+ },
+ {
+  "opp": "adaptive",
+  "hand": 26,
+  "file": "seed603_order1.jsonl",
+  "hero": [
+   "Js",
+   "7h"
+  ],
+  "opp_hand": [
+   "Ah",
+   "9d"
+  ],
+  "board": [
+   "3h",
+   "7d",
+   "3d",
+   "9c",
+   "Qs"
+  ],
+  "pot": 1693,
+  "owed": 673,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -6.73
+ },
+ {
+  "opp": "adaptive",
+  "hand": 29,
+  "file": "seed603_order1.jsonl",
+  "hero": [
+   "2h",
+   "Kh"
+  ],
+  "opp_hand": [
+   "3d",
+   "Ah"
+  ],
+  "board": [
+   "9s",
+   "6h",
+   "8s",
+   "6d",
+   "Qc"
+  ],
+  "pot": 900,
+  "owed": 400,
+  "opp_type": "Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -4.0
+ },
+ {
+  "opp": "adaptive",
+  "hand": 39,
+  "file": "seed603_order1.jsonl",
+  "hero": [
+   "2d",
+   "2h"
+  ],
+  "opp_hand": [
+   "Kd",
+   "8d"
+  ],
+  "board": [
+   "3h",
+   "8c",
+   "9d",
+   "Jh",
+   "6c"
+  ],
+  "pot": 665,
+  "owed": 165,
+  "opp_type": "Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -1.65
+ },
+ {
+  "opp": "adaptive",
+  "hand": 43,
+  "file": "seed603_order1.jsonl",
+  "hero": [
+   "Qh",
+   "Js"
+  ],
+  "opp_hand": [
+   "Ts",
+   "8s"
+  ],
+  "board": [
+   "4s",
+   "8c",
+   "3d",
+   "Ks",
+   "7s"
+  ],
+  "pot": 2430,
+  "owed": 1080,
+  "opp_type": "Flush",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -7.2
+ },
+ {
+  "opp": "adaptive",
+  "hand": 54,
+  "file": "seed603_order1.jsonl",
+  "hero": [
+   "7d",
+   "7h"
+  ],
+  "opp_hand": [
+   "As",
+   "3h"
+  ],
+  "board": [
+   "Kh",
+   "Ac",
+   "6d",
+   "Ah",
+   "8s"
+  ],
+  "pot": 3848,
+  "owed": 1710,
+  "opp_type": "Trips",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -11.4
+ },
+ {
+  "opp": "adaptive",
+  "hand": 72,
+  "file": "seed603_order1.jsonl",
+  "hero": [
+   "5c",
+   "7c"
+  ],
+  "opp_hand": [
+   "4d",
+   "Qd"
+  ],
+  "board": [
+   "5h",
+   "8s",
+   "Qh",
+   "Td",
+   "9d"
+  ],
+  "pot": 2217,
+  "owed": 633,
+  "opp_type": "Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -3.165
+ },
+ {
+  "opp": "adaptive",
+  "hand": 0,
+  "file": "seed603_order2.jsonl",
+  "hero": [
+   "6c",
+   "Qd"
+  ],
+  "opp_hand": [
+   "7d",
+   "Th"
+  ],
+  "board": [
+   "4c",
+   "Jd",
+   "4h",
+   "8s",
+   "7c"
+  ],
+  "pot": 830,
+  "owed": 330,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -6.6
+ },
+ {
+  "opp": "adaptive",
+  "hand": 15,
+  "file": "seed603_order2.jsonl",
+  "hero": [
+   "Ks",
+   "2d"
+  ],
+  "opp_hand": [
+   "Jh",
+   "8h"
+  ],
+  "board": [
+   "5d",
+   "2h",
+   "Th",
+   "8s",
+   "8c"
+  ],
+  "pot": 396,
+  "owed": 176,
+  "opp_type": "Trips",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -3.52
+ },
+ {
+  "opp": "adaptive",
+  "hand": 11,
+  "file": "seed604_order1.jsonl",
+  "hero": [
+   "Ac",
+   "Jc"
+  ],
+  "opp_hand": [
+   "9h",
+   "Ks"
+  ],
+  "board": [
+   "Kh",
+   "7s",
+   "Kd",
+   "Jd",
+   "6c"
+  ],
+  "pot": 2718,
+  "owed": 1536,
+  "opp_type": "Trips",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -30.72
+ },
+ {
+  "opp": "adaptive",
+  "hand": 24,
+  "file": "seed604_order1.jsonl",
+  "hero": [
+   "Jc",
+   "7c"
+  ],
+  "opp_hand": [
+   "7s",
+   "4s"
+  ],
+  "board": [
+   "Qd",
+   "5s",
+   "Ac",
+   "2c",
+   "Kh"
+  ],
+  "pot": 1800,
+  "owed": 800,
+  "opp_type": "High Card",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 18.0
+ },
+ {
+  "opp": "adaptive",
+  "hand": 9,
+  "file": "seed604_order2.jsonl",
+  "hero": [
+   "Qs",
+   "9h"
+  ],
+  "opp_hand": [
+   "3s",
+   "Kh"
+  ],
+  "board": [
+   "9d",
+   "4h",
+   "3h",
+   "5h",
+   "2d"
+  ],
+  "pot": 1609,
+  "owed": 399,
+  "opp_type": "Pair",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 32.18
+ },
+ {
+  "opp": "adaptive",
+  "hand": 15,
+  "file": "seed604_order2.jsonl",
+  "hero": [
+   "5d",
+   "5c"
+  ],
+  "opp_hand": [
+   "3d",
+   "4c"
+  ],
+  "board": [
+   "8d",
+   "2d",
+   "Qd",
+   "8c",
+   "Qc"
+  ],
+  "pot": 1980,
+  "owed": 880,
+  "opp_type": "Two Pair",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 39.6
+ },
+ {
+  "opp": "adaptive",
+  "hand": 25,
+  "file": "seed604_order2.jsonl",
+  "hero": [
+   "5h",
+   "Kd"
+  ],
+  "opp_hand": [
+   "2c",
+   "3c"
+  ],
+  "board": [
+   "3s",
+   "Ah",
+   "6h",
+   "2d",
+   "5s"
+  ],
+  "pot": 830,
+  "owed": 330,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -3.3
+ },
+ {
+  "opp": "adaptive",
+  "hand": 1,
+  "file": "seed605_order1.jsonl",
+  "hero": [
+   "Kd",
+   "8h"
+  ],
+  "opp_hand": [
+   "Qh",
+   "Jh"
+  ],
+  "board": [
+   "7c",
+   "Js",
+   "6h",
+   "4c",
+   "8d"
+  ],
+  "pot": 2993,
+  "owed": 855,
+  "opp_type": "Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -17.1
+ },
+ {
+  "opp": "adaptive",
+  "hand": 22,
+  "file": "seed605_order1.jsonl",
+  "hero": [
+   "6d",
+   "Ac"
+  ],
+  "opp_hand": [
+   "Jh",
+   "Ts"
+  ],
+  "board": [
+   "7h",
+   "3s",
+   "3d",
+   "2d",
+   "Tc"
+  ],
+  "pot": 1660,
+  "owed": 660,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -6.6
+ },
+ {
+  "opp": "adaptive",
+  "hand": 27,
+  "file": "seed605_order1.jsonl",
+  "hero": [
+   "Jh",
+   "4d"
+  ],
+  "opp_hand": [
+   "6c",
+   "7d"
+  ],
+  "board": [
+   "6s",
+   "Ac",
+   "5c",
+   "Qd",
+   "6h"
+  ],
+  "pot": 792,
+  "owed": 352,
+  "opp_type": "Trips",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -3.52
+ },
+ {
+  "opp": "adaptive",
+  "hand": 35,
+  "file": "seed605_order1.jsonl",
+  "hero": [
+   "8c",
+   "Ah"
+  ],
+  "opp_hand": [
+   "Ts",
+   "Kd"
+  ],
+  "board": [
+   "3c",
+   "7s",
+   "4h",
+   "Th",
+   "9h"
+  ],
+  "pot": 1108,
+  "owed": 316,
+  "opp_type": "Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -3.16
+ },
+ {
+  "opp": "adaptive",
+  "hand": 5,
+  "file": "seed605_order2.jsonl",
+  "hero": [
+   "9h",
+   "As"
+  ],
+  "opp_hand": [
+   "2h",
+   "2c"
+  ],
+  "board": [
+   "7h",
+   "Th",
+   "3h",
+   "2s",
+   "7c"
+  ],
+  "pot": 1035,
+  "owed": 585,
+  "opp_type": "Full House",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -11.7
+ },
+ {
+  "opp": "adaptive",
+  "hand": 10,
+  "file": "seed605_order2.jsonl",
+  "hero": [
+   "Kh",
+   "6h"
+  ],
+  "opp_hand": [
+   "9s",
+   "8d"
+  ],
+  "board": [
+   "Tc",
+   "7c",
+   "8c",
+   "3c",
+   "6d"
+  ],
+  "pot": 506,
+  "owed": 286,
+  "opp_type": "Straight",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -5.72
+ },
+ {
+  "opp": "adaptive",
+  "hand": 40,
+  "file": "seed605_order2.jsonl",
+  "hero": [
+   "Kd",
+   "Qc"
+  ],
+  "opp_hand": [
+   "8c",
+   "5c"
+  ],
+  "board": [
+   "5h",
+   "5d",
+   "Ac",
+   "Js",
+   "Kc"
+  ],
+  "pot": 3848,
+  "owed": 1710,
+  "opp_type": "Trips",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -11.4
+ },
+ {
+  "opp": "adaptive",
+  "hand": 48,
+  "file": "seed605_order2.jsonl",
+  "hero": [
+   "Ac",
+   "7s"
+  ],
+  "opp_hand": [
+   "6c",
+   "4c"
+  ],
+  "board": [
+   "3s",
+   "5h",
+   "2d",
+   "9d",
+   "Qc"
+  ],
+  "pot": 1518,
+  "owed": 858,
+  "opp_type": "Straight",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -5.72
+ },
+ {
+  "opp": "adaptive",
+  "hand": 51,
+  "file": "seed605_order2.jsonl",
+  "hero": [
+   "Ac",
+   "2c"
+  ],
+  "opp_hand": [
+   "4d",
+   "5d"
+  ],
+  "board": [
+   "Td",
+   "2h",
+   "8s",
+   "Js",
+   "Tc"
+  ],
+  "pot": 6264,
+  "owed": 2784,
+  "opp_type": "Pair",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 41.76
+ },
+ {
+  "opp": "adaptive",
+  "hand": 9,
+  "file": "seed606_order1.jsonl",
+  "hero": [
+   "Ks",
+   "2c"
+  ],
+  "opp_hand": [
+   "Tc",
+   "7c"
+  ],
+  "board": [
+   "Jh",
+   "Ad",
+   "3c",
+   "5s",
+   "Ah"
+  ],
+  "pot": 396,
+  "owed": 176,
+  "opp_type": "Pair",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 7.92
+ },
+ {
+  "opp": "adaptive",
+  "hand": 12,
+  "file": "seed606_order1.jsonl",
+  "hero": [
+   "Qs",
+   "2s"
+  ],
+  "opp_hand": [
+   "Ad",
+   "6s"
+  ],
+  "board": [
+   "Tc",
+   "5c",
+   "6d",
+   "8h",
+   "4s"
+  ],
+  "pot": 332,
+  "owed": 82,
+  "opp_type": "Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -1.64
+ },
+ {
+  "opp": "adaptive",
+  "hand": 34,
+  "file": "seed606_order1.jsonl",
+  "hero": [
+   "9d",
+   "Jh"
+  ],
+  "opp_hand": [
+   "3h",
+   "2h"
+  ],
+  "board": [
+   "2c",
+   "8d",
+   "Qs",
+   "5s",
+   "8h"
+  ],
+  "pot": 830,
+  "owed": 330,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -3.3
+ },
+ {
+  "opp": "adaptive",
+  "hand": 0,
+  "file": "seed606_order2.jsonl",
+  "hero": [
+   "Qc",
+   "4h"
+  ],
+  "opp_hand": [
+   "9s",
+   "6s"
+  ],
+  "board": [
+   "Kh",
+   "6c",
+   "Ad",
+   "Kd",
+   "5c"
+  ],
+  "pot": 846,
+  "owed": 336,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -6.72
+ },
+ {
+  "opp": "adaptive",
+  "hand": 12,
+  "file": "seed606_order2.jsonl",
+  "hero": [
+   "Ad",
+   "6s"
+  ],
+  "opp_hand": [
+   "Qs",
+   "2s"
+  ],
+  "board": [
+   "Tc",
+   "5c",
+   "6d",
+   "8h",
+   "4s"
+  ],
+  "pot": 396,
+  "owed": 176,
+  "opp_type": "High Card",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 7.92
+ },
+ {
+  "opp": "adaptive",
+  "hand": 27,
+  "file": "seed606_order2.jsonl",
+  "hero": [
+   "Ts",
+   "Ac"
+  ],
+  "opp_hand": [
+   "Td",
+   "9s"
+  ],
+  "board": [
+   "6s",
+   "7d",
+   "Kd",
+   "Qd",
+   "3d"
+  ],
+  "pot": 3967,
+  "owed": 1763,
+  "opp_type": "Flush",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -17.63
+ },
+ {
+  "opp": "adaptive",
+  "hand": 33,
+  "file": "seed606_order2.jsonl",
+  "hero": [
+   "8s",
+   "Ks"
+  ],
+  "opp_hand": [
+   "Kd",
+   "4h"
+  ],
+  "board": [
+   "Js",
+   "Qc",
+   "8c",
+   "Tc",
+   "7c"
+  ],
+  "pot": 900,
+  "owed": 400,
+  "opp_type": "High Card",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 9.0
+ },
+ {
+  "opp": "adaptive",
+  "hand": 1,
+  "file": "seed607_order1.jsonl",
+  "hero": [
+   "4c",
+   "4h"
+  ],
+  "opp_hand": [
+   "Ah",
+   "Ad"
+  ],
+  "board": [
+   "2c",
+   "Kh",
+   "5h",
+   "5c",
+   "7s"
+  ],
+  "pot": 4574,
+  "owed": 1818,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -36.36
+ },
+ {
+  "opp": "adaptive",
+  "hand": 8,
+  "file": "seed607_order1.jsonl",
+  "hero": [
+   "8h",
+   "Kd"
+  ],
+  "opp_hand": [
+   "2d",
+   "2h"
+  ],
+  "board": [
+   "2c",
+   "Ac",
+   "3c",
+   "8d",
+   "4d"
+  ],
+  "pot": 1879,
+  "owed": 835,
+  "opp_type": "Trips",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -16.7
+ },
+ {
+  "opp": "adaptive",
+  "hand": 10,
+  "file": "seed607_order1.jsonl",
+  "hero": [
+   "Ac",
+   "6d"
+  ],
+  "opp_hand": [
+   "5c",
+   "6c"
+  ],
+  "board": [
+   "4s",
+   "8c",
+   "2c",
+   "2s",
+   "Qc"
+  ],
+  "pot": 2530,
+  "owed": 1430,
+  "opp_type": "Flush",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -28.6
+ },
+ {
+  "opp": "adaptive",
+  "hand": 2,
+  "file": "seed607_order2.jsonl",
+  "hero": [
+   "Kh",
+   "Ad"
+  ],
+  "opp_hand": [
+   "Qd",
+   "As"
+  ],
+  "board": [
+   "3s",
+   "4d",
+   "Qs",
+   "7s",
+   "3d"
+  ],
+  "pot": 1972,
+  "owed": 784,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -15.68
+ },
+ {
+  "opp": "adaptive",
+  "hand": 18,
+  "file": "seed607_order2.jsonl",
+  "hero": [
+   "Jh",
+   "6d"
+  ],
+  "opp_hand": [
+   "Js",
+   "8s"
+  ],
+  "board": [
+   "5c",
+   "4c",
+   "7h",
+   "9d",
+   "Qh"
+  ],
+  "pot": 396,
+  "owed": 176,
+  "opp_type": "High Card",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -3.52
+ },
+ {
+  "opp": "adaptive",
+  "hand": 29,
+  "file": "seed607_order2.jsonl",
+  "hero": [
+   "Kd",
+   "Qs"
+  ],
+  "opp_hand": [
+   "8d",
+   "7d"
+  ],
+  "board": [
+   "9c",
+   "4h",
+   "Th",
+   "Ah",
+   "4d"
+  ],
+  "pot": 1890,
+  "owed": 840,
+  "opp_type": "Pair",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 18.9
+ },
+ {
+  "opp": "adaptive",
+  "hand": 47,
+  "file": "seed607_order2.jsonl",
+  "hero": [
+   "4d",
+   "Qd"
+  ],
+  "opp_hand": [
+   "Td",
+   "9s"
+  ],
+  "board": [
+   "Ah",
+   "Kc",
+   "Th",
+   "7s",
+   "As"
+  ],
+  "pot": 1245,
+  "owed": 495,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -3.3
+ },
+ {
+  "opp": "adaptive",
+  "hand": 65,
+  "file": "seed607_order2.jsonl",
+  "hero": [
+   "Ad",
+   "3d"
+  ],
+  "opp_hand": [
+   "3c",
+   "4d"
+  ],
+  "board": [
+   "4h",
+   "Jh",
+   "5c",
+   "Qd",
+   "5h"
+  ],
+  "pot": 1660,
+  "owed": 660,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -3.3
+ },
+ {
+  "opp": "adaptive",
+  "hand": 74,
+  "file": "seed607_order2.jsonl",
+  "hero": [
+   "Ad",
+   "9s"
+  ],
+  "opp_hand": [
+   "6d",
+   "9d"
+  ],
+  "board": [
+   "6h",
+   "3s",
+   "Js",
+   "2c",
+   "2d"
+  ],
+  "pot": 1460,
+  "owed": 580,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -2.9
+ },
+ {
+  "opp": "adaptive",
+  "hand": 89,
+  "file": "seed607_order2.jsonl",
+  "hero": [
+   "Qd",
+   "8d"
+  ],
+  "opp_hand": [
+   "7s",
+   "9s"
+  ],
+  "board": [
+   "4s",
+   "Ah",
+   "Kc",
+   "5c",
+   "6d"
+  ],
+  "pot": 2700,
+  "owed": 1200,
+  "opp_type": "High Card",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 9.0
+ },
+ {
+  "opp": "adaptive",
+  "hand": 5,
+  "file": "seed608_order1.jsonl",
+  "hero": [
+   "4c",
+   "Kc"
+  ],
+  "opp_hand": [
+   "3c",
+   "3h"
+  ],
+  "board": [
+   "7d",
+   "7c",
+   "Qd",
+   "Qc",
+   "Qs"
+  ],
+  "pot": 3091,
+  "owed": 1747,
+  "opp_type": "Full House",
+  "hero_would_win": 0.5,
+  "ev_call_bb": 13.44
+ },
+ {
+  "opp": "adaptive",
+  "hand": 18,
+  "file": "seed608_order1.jsonl",
+  "hero": [
+   "4d",
+   "Ad"
+  ],
+  "opp_hand": [
+   "Jd",
+   "As"
+  ],
+  "board": [
+   "7s",
+   "3d",
+   "Tc",
+   "Th",
+   "9d"
+  ],
+  "pot": 1188,
+  "owed": 528,
+  "opp_type": "Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -10.56
+ },
+ {
+  "opp": "adaptive",
+  "hand": 37,
+  "file": "seed608_order1.jsonl",
+  "hero": [
+   "6c",
+   "Kd"
+  ],
+  "opp_hand": [
+   "8s",
+   "Ks"
+  ],
+  "board": [
+   "9d",
+   "Jd",
+   "9s",
+   "Ac",
+   "Jc"
+  ],
+  "pot": 1800,
+  "owed": 800,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.5,
+  "ev_call_bb": 5.0
+ },
+ {
+  "opp": "adaptive",
+  "hand": 44,
+  "file": "seed608_order1.jsonl",
+  "hero": [
+   "Kh",
+   "6s"
+  ],
+  "opp_hand": [
+   "8c",
+   "9s"
+  ],
+  "board": [
+   "Qs",
+   "Jd",
+   "Qh",
+   "8s",
+   "4c"
+  ],
+  "pot": 2539,
+  "owed": 1009,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -6.726666666666667
+ },
+ {
+  "opp": "adaptive",
+  "hand": 59,
+  "file": "seed608_order1.jsonl",
+  "hero": [
+   "3h",
+   "3s"
+  ],
+  "opp_hand": [
+   "5h",
+   "7s"
+  ],
+  "board": [
+   "8d",
+   "Ks",
+   "6s",
+   "8c",
+   "Ah"
+  ],
+  "pot": 5947,
+  "owed": 2643,
+  "opp_type": "Pair",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 39.64666666666667
+ },
+ {
+  "opp": "adaptive",
+  "hand": 69,
+  "file": "seed608_order1.jsonl",
+  "hero": [
+   "Js",
+   "Ah"
+  ],
+  "opp_hand": [
+   "2d",
+   "Kc"
+  ],
+  "board": [
+   "Th",
+   "4d",
+   "Qh",
+   "5d",
+   "Qs"
+  ],
+  "pot": 8352,
+  "owed": 3712,
+  "opp_type": "Pair",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 41.76
+ },
+ {
+  "opp": "adaptive",
+  "hand": 74,
+  "file": "seed608_order1.jsonl",
+  "hero": [
+   "9d",
+   "Kc"
+  ],
+  "opp_hand": [
+   "Ah",
+   "2s"
+  ],
+  "board": [
+   "6h",
+   "4h",
+   "Qc",
+   "6s",
+   "5s"
+  ],
+  "pot": 1584,
+  "owed": 704,
+  "opp_type": "Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -3.52
+ },
+ {
+  "opp": "adaptive",
+  "hand": 78,
+  "file": "seed608_order1.jsonl",
+  "hero": [
+   "Ah",
+   "9s"
+  ],
+  "opp_hand": [
+   "Qs",
+   "2s"
+  ],
+  "board": [
+   "2h",
+   "7h",
+   "7s",
+   "7c",
+   "Kc"
+  ],
+  "pot": 3643,
+  "owed": 2059,
+  "opp_type": "Full House",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -10.295
+ },
+ {
+  "opp": "adaptive",
+  "hand": 95,
+  "file": "seed608_order1.jsonl",
+  "hero": [
+   "Kh",
+   "9d"
+  ],
+  "opp_hand": [
+   "9c",
+   "7c"
+  ],
+  "board": [
+   "Ac",
+   "8h",
+   "2c",
+   "8c",
+   "8s"
+  ],
+  "pot": 10206,
+  "owed": 4536,
+  "opp_type": "Flush",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -15.12
+ },
+ {
+  "opp": "adaptive",
+  "hand": 4,
+  "file": "seed608_order2.jsonl",
+  "hero": [
+   "Kd",
+   "9c"
+  ],
+  "opp_hand": [
+   "5h",
+   "4d"
+  ],
+  "board": [
+   "2d",
+   "Tc",
+   "Qd",
+   "6d",
+   "Ah"
+  ],
+  "pot": 900,
+  "owed": 400,
+  "opp_type": "High Card",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 18.0
+ },
+ {
+  "opp": "adaptive",
+  "hand": 7,
+  "file": "seed608_order2.jsonl",
+  "hero": [
+   "5h",
+   "Kc"
+  ],
+  "opp_hand": [
+   "Ac",
+   "8c"
+  ],
+  "board": [
+   "Th",
+   "8s",
+   "6s",
+   "2s",
+   "6h"
+  ],
+  "pot": 365,
+  "owed": 145,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -2.9
+ },
+ {
+  "opp": "adaptive",
+  "hand": 10,
+  "file": "seed608_order2.jsonl",
+  "hero": [
+   "6h",
+   "As"
+  ],
+  "opp_hand": [
+   "8h",
+   "9h"
+  ],
+  "board": [
+   "7h",
+   "8s",
+   "9c",
+   "3c",
+   "2s"
+  ],
+  "pot": 2231,
+  "owed": 887,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -17.74
+ },
+ {
+  "opp": "adaptive",
+  "hand": 19,
+  "file": "seed608_order2.jsonl",
+  "hero": [
+   "Jh",
+   "5s"
+  ],
+  "opp_hand": [
+   "6s",
+   "7d"
+  ],
+  "board": [
+   "Qc",
+   "3h",
+   "7c",
+   "2d",
+   "3d"
+  ],
+  "pot": 365,
+  "owed": 145,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -2.9
+ },
+ {
+  "opp": "adaptive",
+  "hand": 12,
+  "file": "seed609_order1.jsonl",
+  "hero": [
+   "5d",
+   "Js"
+  ],
+  "opp_hand": [
+   "Ah",
+   "5h"
+  ],
+  "board": [
+   "4c",
+   "Qh",
+   "7s",
+   "7h",
+   "3c"
+  ],
+  "pot": 396,
+  "owed": 176,
+  "opp_type": "Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -3.52
+ },
+ {
+  "opp": "adaptive",
+  "hand": 13,
+  "file": "seed609_order1.jsonl",
+  "hero": [
+   "Ad",
+   "Qd"
+  ],
+  "opp_hand": [
+   "Qs",
+   "Ts"
+  ],
+  "board": [
+   "7c",
+   "9h",
+   "8h",
+   "9c",
+   "5c"
+  ],
+  "pot": 6944,
+  "owed": 3086,
+  "opp_type": "Pair",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 138.88
+ },
+ {
+  "opp": "adaptive",
+  "hand": 32,
+  "file": "seed609_order1.jsonl",
+  "hero": [
+   "8d",
+   "7d"
+  ],
+  "opp_hand": [
+   "7h",
+   "8h"
+  ],
+  "board": [
+   "8s",
+   "2s",
+   "Th",
+   "Ts",
+   "3c"
+  ],
+  "pot": 1693,
+  "owed": 673,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.5,
+  "ev_call_bb": 5.1
+ },
+ {
+  "opp": "adaptive",
+  "hand": 36,
+  "file": "seed609_order1.jsonl",
+  "hero": [
+   "3h",
+   "Ah"
+  ],
+  "opp_hand": [
+   "As",
+   "Kc"
+  ],
+  "board": [
+   "8d",
+   "Js",
+   "9c",
+   "4c",
+   "Kh"
+  ],
+  "pot": 1848,
+  "owed": 528,
+  "opp_type": "Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -5.28
+ },
+ {
+  "opp": "adaptive",
+  "hand": 39,
+  "file": "seed609_order1.jsonl",
+  "hero": [
+   "9c",
+   "Td"
+  ],
+  "opp_hand": [
+   "5c",
+   "4s"
+  ],
+  "board": [
+   "Js",
+   "8c",
+   "6d",
+   "3h",
+   "2h"
+  ],
+  "pot": 1150,
+  "owed": 650,
+  "opp_type": "Straight",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -6.5
+ },
+ {
+  "opp": "adaptive",
+  "hand": 40,
+  "file": "seed609_order1.jsonl",
+  "hero": [
+   "5c",
+   "As"
+  ],
+  "opp_hand": [
+   "4d",
+   "6d"
+  ],
+  "board": [
+   "5h",
+   "8d",
+   "7h",
+   "Tc",
+   "Kc"
+  ],
+  "pot": 2754,
+  "owed": 1224,
+  "opp_type": "Straight",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -8.16
+ },
+ {
+  "opp": "adaptive",
+  "hand": 43,
+  "file": "seed609_order1.jsonl",
+  "hero": [
+   "2c",
+   "Ad"
+  ],
+  "opp_hand": [
+   "As",
+   "8s"
+  ],
+  "board": [
+   "Js",
+   "6s",
+   "7c",
+   "Qh",
+   "Th"
+  ],
+  "pot": 5947,
+  "owed": 2643,
+  "opp_type": "High Card",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -17.62
+ },
+ {
+  "opp": "adaptive",
+  "hand": 49,
+  "file": "seed609_order1.jsonl",
+  "hero": [
+   "Jd",
+   "6d"
+  ],
+  "opp_hand": [
+   "Ah",
+   "2c"
+  ],
+  "board": [
+   "4h",
+   "5h",
+   "6c",
+   "3c",
+   "3h"
+  ],
+  "pot": 4002,
+  "owed": 2262,
+  "opp_type": "Straight",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -15.08
+ },
+ {
+  "opp": "adaptive",
+  "hand": 57,
+  "file": "seed609_order1.jsonl",
+  "hero": [
+   "Kd",
+   "7s"
+  ],
+  "opp_hand": [
+   "7h",
+   "6s"
+  ],
+  "board": [
+   "2s",
+   "8h",
+   "5c",
+   "3s",
+   "5s"
+  ],
+  "pot": 2833,
+  "owed": 1259,
+  "opp_type": "Pair",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 18.886666666666667
+ },
+ {
+  "opp": "adaptive",
+  "hand": 64,
+  "file": "seed609_order1.jsonl",
+  "hero": [
+   "Ad",
+   "2c"
+  ],
+  "opp_hand": [
+   "4c",
+   "6c"
+  ],
+  "board": [
+   "5s",
+   "Kd",
+   "2d",
+   "Jc",
+   "3c"
+  ],
+  "pot": 2024,
+  "owed": 1144,
+  "opp_type": "Straight",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -5.72
+ },
+ {
+  "opp": "adaptive",
+  "hand": 71,
+  "file": "seed609_order1.jsonl",
+  "hero": [
+   "Qs",
+   "6d"
+  ],
+  "opp_hand": [
+   "6s",
+   "8c"
+  ],
+  "board": [
+   "5s",
+   "As",
+   "Jd",
+   "Td",
+   "4s"
+  ],
+  "pot": 1800,
+  "owed": 800,
+  "opp_type": "High Card",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 9.0
+ },
+ {
+  "opp": "adaptive",
+  "hand": 73,
+  "file": "seed609_order1.jsonl",
+  "hero": [
+   "2s",
+   "Ac"
+  ],
+  "opp_hand": [
+   "5c",
+   "8c"
+  ],
+  "board": [
+   "Ts",
+   "5s",
+   "Qc",
+   "7h",
+   "Qh"
+  ],
+  "pot": 1660,
+  "owed": 660,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -3.3
+ },
+ {
+  "opp": "adaptive",
+  "hand": 74,
+  "file": "seed609_order1.jsonl",
+  "hero": [
+   "5h",
+   "9s"
+  ],
+  "opp_hand": [
+   "8s",
+   "Jc"
+  ],
+  "board": [
+   "4h",
+   "2s",
+   "Td",
+   "7c",
+   "3d"
+  ],
+  "pot": 1584,
+  "owed": 704,
+  "opp_type": "High Card",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -3.52
+ },
+ {
+  "opp": "adaptive",
+  "hand": 77,
+  "file": "seed609_order1.jsonl",
+  "hero": [
+   "Qc",
+   "6s"
+  ],
+  "opp_hand": [
+   "As",
+   "9s"
+  ],
+  "board": [
+   "Ad",
+   "Ah",
+   "Ks",
+   "8c",
+   "Qh"
+  ],
+  "pot": 12378,
+  "owed": 6996,
+  "opp_type": "Trips",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -34.98
+ },
+ {
+  "opp": "adaptive",
+  "hand": 17,
+  "file": "seed609_order2.jsonl",
+  "hero": [
+   "5h",
+   "Tc"
+  ],
+  "opp_hand": [
+   "5d",
+   "7h"
+  ],
+  "board": [
+   "Qh",
+   "7d",
+   "2c",
+   "8h",
+   "5s"
+  ],
+  "pot": 365,
+  "owed": 145,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -2.9
+ },
+ {
+  "opp": "adaptive",
+  "hand": 24,
+  "file": "seed609_order2.jsonl",
+  "hero": [
+   "Kd",
+   "2c"
+  ],
+  "opp_hand": [
+   "5h",
+   "3h"
+  ],
+  "board": [
+   "7h",
+   "8d",
+   "7s",
+   "7d",
+   "Ad"
+  ],
+  "pot": 900,
+  "owed": 400,
+  "opp_type": "Trips",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 9.0
+ },
+ {
+  "opp": "adaptive",
+  "hand": 33,
+  "file": "seed609_order2.jsonl",
+  "hero": [
+   "Qh",
+   "7d"
+  ],
+  "opp_hand": [
+   "Ad",
+   "8d"
+  ],
+  "board": [
+   "2d",
+   "6d",
+   "Td",
+   "Tc",
+   "2c"
+  ],
+  "pot": 1836,
+  "owed": 816,
+  "opp_type": "Flush",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -8.16
+ },
+ {
+  "opp": "adaptive",
+  "hand": 66,
+  "file": "seed609_order2.jsonl",
+  "hero": [
+   "3h",
+   "Ac"
+  ],
+  "opp_hand": [
+   "7s",
+   "6s"
+  ],
+  "board": [
+   "3d",
+   "9d",
+   "Td",
+   "7h",
+   "8s"
+  ],
+  "pot": 1800,
+  "owed": 800,
+  "opp_type": "Straight",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -4.0
+ },
+ {
+  "opp": "adaptive",
+  "hand": 95,
+  "file": "seed609_order2.jsonl",
+  "hero": [
+   "9s",
+   "Ad"
+  ],
+  "opp_hand": [
+   "Ah",
+   "Ts"
+  ],
+  "board": [
+   "3c",
+   "Jh",
+   "2d",
+   "2h",
+   "Ks"
+  ],
+  "pot": 2376,
+  "owed": 1056,
+  "opp_type": "Pair",
+  "hero_would_win": 0.5,
+  "ev_call_bb": 2.2
+ },
+ {
+  "opp": "adaptive",
+  "hand": 112,
+  "file": "seed609_order2.jsonl",
+  "hero": [
+   "Kd",
+   "7c"
+  ],
+  "opp_hand": [
+   "6c",
+   "Ks"
+  ],
+  "board": [
+   "Qc",
+   "3d",
+   "As",
+   "Ad",
+   "6h"
+  ],
+  "pot": 3452,
+  "owed": 1372,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -3.43
+ },
+ {
+  "opp": "adaptive",
+  "hand": 113,
+  "file": "seed609_order2.jsonl",
+  "hero": [
+   "7h",
+   "Td"
+  ],
+  "opp_hand": [
+   "3h",
+   "3d"
+  ],
+  "board": [
+   "2d",
+   "9d",
+   "Kh",
+   "Ac",
+   "Kc"
+  ],
+  "pot": 3054,
+  "owed": 1214,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -3.035
+ },
+ {
+  "opp": "adaptive",
+  "hand": 8,
+  "file": "seed610_order1.jsonl",
+  "hero": [
+   "6c",
+   "Ac"
+  ],
+  "opp_hand": [
+   "7d",
+   "4d"
+  ],
+  "board": [
+   "8d",
+   "Jh",
+   "Kc",
+   "Js",
+   "Tc"
+  ],
+  "pot": 396,
+  "owed": 176,
+  "opp_type": "Pair",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 7.92
+ },
+ {
+  "opp": "adaptive",
+  "hand": 13,
+  "file": "seed610_order1.jsonl",
+  "hero": [
+   "9s",
+   "Ac"
+  ],
+  "opp_hand": [
+   "4c",
+   "6h"
+  ],
+  "board": [
+   "3d",
+   "Qs",
+   "7c",
+   "3c",
+   "Kc"
+  ],
+  "pot": 943,
+  "owed": 419,
+  "opp_type": "Pair",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 18.86
+ },
+ {
+  "opp": "adaptive",
+  "hand": 26,
+  "file": "seed610_order1.jsonl",
+  "hero": [
+   "Ah",
+   "6d"
+  ],
+  "opp_hand": [
+   "9s",
+   "8s"
+  ],
+  "board": [
+   "4s",
+   "Td",
+   "2h",
+   "2d",
+   "Kc"
+  ],
+  "pot": 11023,
+  "owed": 4899,
+  "opp_type": "Pair",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 110.23
+ },
+ {
+  "opp": "adaptive",
+  "hand": 30,
+  "file": "seed610_order1.jsonl",
+  "hero": [
+   "4d",
+   "Jh"
+  ],
+  "opp_hand": [
+   "Kh",
+   "7h"
+  ],
+  "board": [
+   "9h",
+   "8s",
+   "Td",
+   "2h",
+   "8h"
+  ],
+  "pot": 792,
+  "owed": 352,
+  "opp_type": "Flush",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -3.52
+ },
+ {
+  "opp": "adaptive",
+  "hand": 38,
+  "file": "seed610_order1.jsonl",
+  "hero": [
+   "9s",
+   "5d"
+  ],
+  "opp_hand": [
+   "Ks",
+   "Jd"
+  ],
+  "board": [
+   "3c",
+   "Ts",
+   "Tc",
+   "4d",
+   "Kd"
+  ],
+  "pot": 730,
+  "owed": 290,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -2.9
+ },
+ {
+  "opp": "adaptive",
+  "hand": 50,
+  "file": "seed610_order1.jsonl",
+  "hero": [
+   "3s",
+   "As"
+  ],
+  "opp_hand": [
+   "7s",
+   "Ts"
+  ],
+  "board": [
+   "Jd",
+   "Tc",
+   "3c",
+   "Qs",
+   "7h"
+  ],
+  "pot": 1095,
+  "owed": 435,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -2.9
+ },
+ {
+  "opp": "adaptive",
+  "hand": 95,
+  "file": "seed610_order1.jsonl",
+  "hero": [
+   "3c",
+   "Ad"
+  ],
+  "opp_hand": [
+   "Jh",
+   "9c"
+  ],
+  "board": [
+   "2d",
+   "4d",
+   "4h",
+   "4s",
+   "Jd"
+  ],
+  "pot": 16171,
+  "owed": 9211,
+  "opp_type": "Full House",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -30.703333333333333
+ },
+ {
+  "opp": "adaptive",
+  "hand": 2,
+  "file": "seed610_order2.jsonl",
+  "hero": [
+   "Jh",
+   "9h"
+  ],
+  "opp_hand": [
+   "8s",
+   "9s"
+  ],
+  "board": [
+   "6h",
+   "6s",
+   "9c",
+   "3d",
+   "Qs"
+  ],
+  "pot": 2008,
+  "owed": 798,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.5,
+  "ev_call_bb": 12.1
+ },
+ {
+  "opp": "adaptive",
+  "hand": 6,
+  "file": "seed610_order2.jsonl",
+  "hero": [
+   "9h",
+   "Kc"
+  ],
+  "opp_hand": [
+   "4d",
+   "Ac"
+  ],
+  "board": [
+   "As",
+   "2s",
+   "Js",
+   "3h",
+   "Qd"
+  ],
+  "pot": 1134,
+  "owed": 324,
+  "opp_type": "Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -6.48
+ },
+ {
+  "opp": "adaptive",
+  "hand": 60,
+  "file": "seed610_order2.jsonl",
+  "hero": [
+   "Kh",
+   "4d"
+  ],
+  "opp_hand": [
+   "7c",
+   "7d"
+  ],
+  "board": [
+   "9h",
+   "Ad",
+   "Qc",
+   "5d",
+   "Qd"
+  ],
+  "pot": 1660,
+  "owed": 660,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -3.3
+ },
+ {
+  "opp": "adaptive",
+  "hand": 61,
+  "file": "seed610_order2.jsonl",
+  "hero": [
+   "5h",
+   "Ac"
+  ],
+  "opp_hand": [
+   "7h",
+   "8h"
+  ],
+  "board": [
+   "Th",
+   "5s",
+   "9d",
+   "6h",
+   "Td"
+  ],
+  "pot": 3643,
+  "owed": 2059,
+  "opp_type": "Straight",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -10.295
+ },
+ {
+  "opp": "adaptive",
+  "hand": 64,
+  "file": "seed610_order2.jsonl",
+  "hero": [
+   "5c",
+   "Kd"
+  ],
+  "opp_hand": [
+   "Ts",
+   "Ks"
+  ],
+  "board": [
+   "4h",
+   "Jc",
+   "2d",
+   "6d",
+   "2s"
+  ],
+  "pot": 1800,
+  "owed": 800,
+  "opp_type": "Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -4.0
+ },
+ {
+  "opp": "adaptive",
+  "hand": 0,
+  "file": "seed611_order1.jsonl",
+  "hero": [
+   "Tc",
+   "9s"
+  ],
+  "opp_hand": [
+   "7h",
+   "4h"
+  ],
+  "board": [
+   "3c",
+   "Js",
+   "Kd",
+   "6s",
+   "2h"
+  ],
+  "pot": 396,
+  "owed": 176,
+  "opp_type": "High Card",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 7.92
+ },
+ {
+  "opp": "adaptive",
+  "hand": 31,
+  "file": "seed611_order1.jsonl",
+  "hero": [
+   "Jh",
+   "9s"
+  ],
+  "opp_hand": [
+   "Ah",
+   "8c"
+  ],
+  "board": [
+   "Td",
+   "4s",
+   "8h",
+   "Ac",
+   "4c"
+  ],
+  "pot": 1925,
+  "owed": 765,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -7.65
+ },
+ {
+  "opp": "adaptive",
+  "hand": 17,
+  "file": "seed611_order2.jsonl",
+  "hero": [
+   "7d",
+   "As"
+  ],
+  "opp_hand": [
+   "Qc",
+   "Tc"
+  ],
+  "board": [
+   "Jc",
+   "Kd",
+   "2d",
+   "9d",
+   "6d"
+  ],
+  "pot": 5736,
+  "owed": 3242,
+  "opp_type": "Straight",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 114.72
+ },
+ {
+  "opp": "adaptive",
+  "hand": 13,
+  "file": "seed612_order1.jsonl",
+  "hero": [
+   "7h",
+   "Ah"
+  ],
+  "opp_hand": [
+   "Kd",
+   "Js"
+  ],
+  "board": [
+   "5c",
+   "Qd",
+   "8s",
+   "Qs",
+   "8h"
+  ],
+  "pot": 396,
+  "owed": 176,
+  "opp_type": "Two Pair",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 7.92
+ },
+ {
+  "opp": "adaptive",
+  "hand": 14,
+  "file": "seed612_order1.jsonl",
+  "hero": [
+   "Kd",
+   "Ad"
+  ],
+  "opp_hand": [
+   "8s",
+   "9d"
+  ],
+  "board": [
+   "5h",
+   "Td",
+   "2c",
+   "7d",
+   "Js"
+  ],
+  "pot": 3153,
+  "owed": 1401,
+  "opp_type": "Straight",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -28.02
+ },
+ {
+  "opp": "adaptive",
+  "hand": 16,
+  "file": "seed612_order1.jsonl",
+  "hero": [
+   "6s",
+   "Qc"
+  ],
+  "opp_hand": [
+   "5s",
+   "8s"
+  ],
+  "board": [
+   "Kd",
+   "9s",
+   "5h",
+   "Jh",
+   "Ks"
+  ],
+  "pot": 415,
+  "owed": 165,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -3.3
+ },
+ {
+  "opp": "adaptive",
+  "hand": 24,
+  "file": "seed612_order1.jsonl",
+  "hero": [
+   "Jh",
+   "4h"
+  ],
+  "opp_hand": [
+   "9c",
+   "9h"
+  ],
+  "board": [
+   "8s",
+   "Ks",
+   "7s",
+   "6d",
+   "Kd"
+  ],
+  "pot": 830,
+  "owed": 330,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -3.3
+ },
+ {
+  "opp": "adaptive",
+  "hand": 61,
+  "file": "seed612_order1.jsonl",
+  "hero": [
+   "8h",
+   "Jh"
+  ],
+  "opp_hand": [
+   "Tc",
+   "Qd"
+  ],
+  "board": [
+   "7c",
+   "2s",
+   "4h",
+   "2h",
+   "Qc"
+  ],
+  "pot": 1460,
+  "owed": 580,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -2.9
+ },
+ {
+  "opp": "adaptive",
+  "hand": 10,
+  "file": "seed612_order2.jsonl",
+  "hero": [
+   "Ah",
+   "6d"
+  ],
+  "opp_hand": [
+   "Qd",
+   "Th"
+  ],
+  "board": [
+   "8c",
+   "7s",
+   "2h",
+   "Tc",
+   "Qh"
+  ],
+  "pot": 657,
+  "owed": 261,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -5.22
+ },
+ {
+  "opp": "adaptive",
+  "hand": 13,
+  "file": "seed612_order2.jsonl",
+  "hero": [
+   "Kd",
+   "Js"
+  ],
+  "opp_hand": [
+   "7h",
+   "Ah"
+  ],
+  "board": [
+   "5c",
+   "Qd",
+   "8s",
+   "Qs",
+   "8h"
+  ],
+  "pot": 2088,
+  "owed": 928,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -18.56
+ },
+ {
+  "opp": "adaptive",
+  "hand": 15,
+  "file": "seed612_order2.jsonl",
+  "hero": [
+   "Kd",
+   "Qc"
+  ],
+  "opp_hand": [
+   "Kc",
+   "5s"
+  ],
+  "board": [
+   "7h",
+   "4d",
+   "Jc",
+   "3s",
+   "Ac"
+  ],
+  "pot": 943,
+  "owed": 419,
+  "opp_type": "High Card",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 18.86
+ },
+ {
+  "opp": "adaptive",
+  "hand": 21,
+  "file": "seed612_order2.jsonl",
+  "hero": [
+   "8c",
+   "Tc"
+  ],
+  "opp_hand": [
+   "5s",
+   "3c"
+  ],
+  "board": [
+   "2d",
+   "9d",
+   "Qd",
+   "3h",
+   "Qs"
+  ],
+  "pot": 2755,
+  "owed": 1095,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -10.95
+ },
+ {
+  "opp": "adaptive",
+  "hand": 38,
+  "file": "seed612_order2.jsonl",
+  "hero": [
+   "Qs",
+   "5h"
+  ],
+  "opp_hand": [
+   "Td",
+   "Jc"
+  ],
+  "board": [
+   "2d",
+   "3s",
+   "Js",
+   "9d",
+   "Ts"
+  ],
+  "pot": 1314,
+  "owed": 522,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -5.22
+ },
+ {
+  "opp": "adaptive",
+  "hand": 59,
+  "file": "seed612_order2.jsonl",
+  "hero": [
+   "2h",
+   "2s"
+  ],
+  "opp_hand": [
+   "Js",
+   "Jc"
+  ],
+  "board": [
+   "Tc",
+   "Qd",
+   "6c",
+   "9d",
+   "5h"
+  ],
+  "pot": 997,
+  "owed": 247,
+  "opp_type": "Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -1.6466666666666667
+ },
+ {
+  "opp": "adaptive",
+  "hand": 68,
+  "file": "seed612_order2.jsonl",
+  "hero": [
+   "9d",
+   "Th"
+  ],
+  "opp_hand": [
+   "Qd",
+   "2d"
+  ],
+  "board": [
+   "9h",
+   "2s",
+   "6h",
+   "Qs",
+   "4s"
+  ],
+  "pot": 7453,
+  "owed": 2963,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -14.815
+ },
+ {
+  "opp": "adaptive",
+  "hand": 2,
+  "file": "seed613_order1.jsonl",
+  "hero": [
+   "6h",
+   "Ks"
+  ],
+  "opp_hand": [
+   "7d",
+   "Th"
+  ],
+  "board": [
+   "4d",
+   "9h",
+   "8h",
+   "Qh",
+   "Kd"
+  ],
+  "pot": 943,
+  "owed": 419,
+  "opp_type": "High Card",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 18.86
+ },
+ {
+  "opp": "adaptive",
+  "hand": 7,
+  "file": "seed613_order1.jsonl",
+  "hero": [
+   "9h",
+   "8h"
+  ],
+  "opp_hand": [
+   "7h",
+   "Ad"
+  ],
+  "board": [
+   "5h",
+   "6d",
+   "4d",
+   "Qs",
+   "3s"
+  ],
+  "pot": 396,
+  "owed": 176,
+  "opp_type": "Straight",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -3.52
+ },
+ {
+  "opp": "adaptive",
+  "hand": 36,
+  "file": "seed613_order1.jsonl",
+  "hero": [
+   "Ad",
+   "3c"
+  ],
+  "opp_hand": [
+   "4d",
+   "7d"
+  ],
+  "board": [
+   "9d",
+   "5d",
+   "9h",
+   "Jd",
+   "3s"
+  ],
+  "pot": 4384,
+  "owed": 1948,
+  "opp_type": "Flush",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -19.48
+ },
+ {
+  "opp": "adaptive",
+  "hand": 43,
+  "file": "seed613_order1.jsonl",
+  "hero": [
+   "6d",
+   "Tc"
+  ],
+  "opp_hand": [
+   "4h",
+   "Ad"
+  ],
+  "board": [
+   "Qh",
+   "Kc",
+   "4d",
+   "4c",
+   "5d"
+  ],
+  "pot": 1188,
+  "owed": 528,
+  "opp_type": "Trips",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -3.52
+ },
+ {
+  "opp": "adaptive",
+  "hand": 58,
+  "file": "seed613_order1.jsonl",
+  "hero": [
+   "2h",
+   "Kc"
+  ],
+  "opp_hand": [
+   "Th",
+   "Ah"
+  ],
+  "board": [
+   "3c",
+   "7d",
+   "Jh",
+   "Qc",
+   "As"
+  ],
+  "pot": 1050,
+  "owed": 300,
+  "opp_type": "Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -2.0
+ },
+ {
+  "opp": "adaptive",
+  "hand": 63,
+  "file": "seed613_order1.jsonl",
+  "hero": [
+   "Td",
+   "6s"
+  ],
+  "opp_hand": [
+   "Tc",
+   "9h"
+  ],
+  "board": [
+   "Qh",
+   "8h",
+   "Ac",
+   "Kc",
+   "Ah"
+  ],
+  "pot": 1584,
+  "owed": 704,
+  "opp_type": "Pair",
+  "hero_would_win": 0.5,
+  "ev_call_bb": 2.2
+ },
+ {
+  "opp": "adaptive",
+  "hand": 99,
+  "file": "seed613_order1.jsonl",
+  "hero": [
+   "Qc",
+   "6s"
+  ],
+  "opp_hand": [
+   "9d",
+   "Tc"
+  ],
+  "board": [
+   "9h",
+   "8d",
+   "3s",
+   "Ts",
+   "As"
+  ],
+  "pot": 3944,
+  "owed": 1568,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -5.226666666666667
+ },
+ {
+  "opp": "adaptive",
+  "hand": 8,
+  "file": "seed613_order2.jsonl",
+  "hero": [
+   "4c",
+   "4s"
+  ],
+  "opp_hand": [
+   "9c",
+   "7s"
+  ],
+  "board": [
+   "5s",
+   "Qc",
+   "7h",
+   "2h",
+   "9s"
+  ],
+  "pot": 365,
+  "owed": 145,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -2.9
+ },
+ {
+  "opp": "adaptive",
+  "hand": 11,
+  "file": "seed613_order2.jsonl",
+  "hero": [
+   "7h",
+   "Ks"
+  ],
+  "opp_hand": [
+   "Kh",
+   "8s"
+  ],
+  "board": [
+   "9d",
+   "As",
+   "Ac",
+   "Js",
+   "Qs"
+  ],
+  "pot": 2088,
+  "owed": 928,
+  "opp_type": "Pair",
+  "hero_would_win": 0.5,
+  "ev_call_bb": 11.6
+ },
+ {
+  "opp": "adaptive",
+  "hand": 21,
+  "file": "seed613_order2.jsonl",
+  "hero": [
+   "5d",
+   "5h"
+  ],
+  "opp_hand": [
+   "Kh",
+   "4s"
+  ],
+  "board": [
+   "6h",
+   "Qc",
+   "7s",
+   "Ts",
+   "8h"
+  ],
+  "pot": 4176,
+  "owed": 1856,
+  "opp_type": "High Card",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 41.76
+ },
+ {
+  "opp": "adaptive",
+  "hand": 30,
+  "file": "seed613_order2.jsonl",
+  "hero": [
+   "9h",
+   "Kh"
+  ],
+  "opp_hand": [
+   "9c",
+   "Tc"
+  ],
+  "board": [
+   "Jd",
+   "Qd",
+   "6h",
+   "7c",
+   "6c"
+  ],
+  "pot": 4989,
+  "owed": 2217,
+  "opp_type": "Pair",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 49.89
+ },
+ {
+  "opp": "adaptive",
+  "hand": 40,
+  "file": "seed613_order2.jsonl",
+  "hero": [
+   "8s",
+   "Kh"
+  ],
+  "opp_hand": [
+   "Tc",
+   "8d"
+  ],
+  "board": [
+   "5s",
+   "4s",
+   "6c",
+   "3h",
+   "Qh"
+  ],
+  "pot": 1188,
+  "owed": 528,
+  "opp_type": "High Card",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 7.92
+ },
+ {
+  "opp": "adaptive",
+  "hand": 3,
+  "file": "seed614_order1.jsonl",
+  "hero": [
+   "Kc",
+   "9h"
+  ],
+  "opp_hand": [
+   "8h",
+   "8c"
+  ],
+  "board": [
+   "8s",
+   "4s",
+   "4h",
+   "6c",
+   "5d"
+  ],
+  "pot": 3848,
+  "owed": 1710,
+  "opp_type": "Full House",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -34.2
+ },
+ {
+  "opp": "adaptive",
+  "hand": 12,
+  "file": "seed614_order1.jsonl",
+  "hero": [
+   "Kd",
+   "4c"
+  ],
+  "opp_hand": [
+   "Ts",
+   "8c"
+  ],
+  "board": [
+   "4d",
+   "6d",
+   "Qs",
+   "9s",
+   "7h"
+  ],
+  "pot": 450,
+  "owed": 200,
+  "opp_type": "Straight",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -4.0
+ },
+ {
+  "opp": "adaptive",
+  "hand": 24,
+  "file": "seed614_order1.jsonl",
+  "hero": [
+   "2h",
+   "2s"
+  ],
+  "opp_hand": [
+   "Kh",
+   "6c"
+  ],
+  "board": [
+   "Ts",
+   "8s",
+   "Qh",
+   "5s",
+   "5d"
+  ],
+  "pot": 1800,
+  "owed": 800,
+  "opp_type": "Pair",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 18.0
+ },
+ {
+  "opp": "adaptive",
+  "hand": 53,
+  "file": "seed614_order1.jsonl",
+  "hero": [
+   "8c",
+   "6h"
+  ],
+  "opp_hand": [
+   "3c",
+   "4c"
+  ],
+  "board": [
+   "Kc",
+   "Td",
+   "5h",
+   "7c",
+   "8h"
+  ],
+  "pot": 1188,
+  "owed": 528,
+  "opp_type": "High Card",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 7.92
+ },
+ {
+  "opp": "adaptive",
+  "hand": 66,
+  "file": "seed614_order1.jsonl",
+  "hero": [
+   "6c",
+   "6h"
+  ],
+  "opp_hand": [
+   "6s",
+   "8c"
+  ],
+  "board": [
+   "Qs",
+   "9c",
+   "Qh",
+   "Kd",
+   "5h"
+  ],
+  "pot": 8352,
+  "owed": 3712,
+  "opp_type": "Pair",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 41.76
+ },
+ {
+  "opp": "adaptive",
+  "hand": 79,
+  "file": "seed614_order1.jsonl",
+  "hero": [
+   "As",
+   "3h"
+  ],
+  "opp_hand": [
+   "Ts",
+   "8s"
+  ],
+  "board": [
+   "9d",
+   "5s",
+   "3d",
+   "7h",
+   "6c"
+  ],
+  "pot": 1584,
+  "owed": 704,
+  "opp_type": "Straight",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -3.52
+ },
+ {
+  "opp": "adaptive",
+  "hand": 88,
+  "file": "seed614_order1.jsonl",
+  "hero": [
+   "9c",
+   "Jh"
+  ],
+  "opp_hand": [
+   "Qs",
+   "6s"
+  ],
+  "board": [
+   "Ac",
+   "As",
+   "6d",
+   "6h",
+   "4s"
+  ],
+  "pot": 13642,
+  "owed": 5570,
+  "opp_type": "Full House",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -18.566666666666666
+ },
+ {
+  "opp": "adaptive",
+  "hand": 6,
+  "file": "seed614_order2.jsonl",
+  "hero": [
+   "7d",
+   "Kc"
+  ],
+  "opp_hand": [
+   "2d",
+   "Ac"
+  ],
+  "board": [
+   "2s",
+   "Ad",
+   "Ks",
+   "Qc",
+   "5c"
+  ],
+  "pot": 1962,
+  "owed": 780,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -15.6
+ },
+ {
+  "opp": "adaptive",
+  "hand": 13,
+  "file": "seed614_order2.jsonl",
+  "hero": [
+   "Ts",
+   "Jh"
+  ],
+  "opp_hand": [
+   "3c",
+   "Qc"
+  ],
+  "board": [
+   "5h",
+   "Jc",
+   "7c",
+   "6c",
+   "Kh"
+  ],
+  "pot": 2296,
+  "owed": 1020,
+  "opp_type": "Flush",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -20.4
+ },
+ {
+  "opp": "adaptive",
+  "hand": 16,
+  "file": "seed614_order2.jsonl",
+  "hero": [
+   "Ks",
+   "3s"
+  ],
+  "opp_hand": [
+   "4s",
+   "Ah"
+  ],
+  "board": [
+   "Tc",
+   "6c",
+   "9s",
+   "2c",
+   "3h"
+  ],
+  "pot": 396,
+  "owed": 176,
+  "opp_type": "High Card",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 7.92
+ },
+ {
+  "opp": "adaptive",
+  "hand": 17,
+  "file": "seed614_order2.jsonl",
+  "hero": [
+   "6c",
+   "Jc"
+  ],
+  "opp_hand": [
+   "4s",
+   "Js"
+  ],
+  "board": [
+   "Kh",
+   "8c",
+   "7s",
+   "6s",
+   "5s"
+  ],
+  "pot": 450,
+  "owed": 200,
+  "opp_type": "Flush",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -4.0
+ },
+ {
+  "opp": "adaptive",
+  "hand": 24,
+  "file": "seed614_order2.jsonl",
+  "hero": [
+   "Kh",
+   "6c"
+  ],
+  "opp_hand": [
+   "2h",
+   "2s"
+  ],
+  "board": [
+   "Ts",
+   "8s",
+   "Qh",
+   "5s",
+   "5d"
+  ],
+  "pot": 730,
+  "owed": 290,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -2.9
+ },
+ {
+  "opp": "adaptive",
+  "hand": 49,
+  "file": "seed614_order2.jsonl",
+  "hero": [
+   "6d",
+   "Jd"
+  ],
+  "opp_hand": [
+   "Qs",
+   "5s"
+  ],
+  "board": [
+   "5h",
+   "4s",
+   "Ks",
+   "Td",
+   "Qh"
+  ],
+  "pot": 2065,
+  "owed": 821,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -5.473333333333334
+ },
+ {
+  "opp": "adaptive",
+  "hand": 54,
+  "file": "seed614_order2.jsonl",
+  "hero": [
+   "8s",
+   "9c"
+  ],
+  "opp_hand": [
+   "Ts",
+   "9h"
+  ],
+  "board": [
+   "Kh",
+   "3d",
+   "Kc",
+   "4h",
+   "7c"
+  ],
+  "pot": 1188,
+  "owed": 528,
+  "opp_type": "Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -3.52
+ },
+ {
+  "opp": "adaptive",
+  "hand": 56,
+  "file": "seed614_order2.jsonl",
+  "hero": [
+   "Kh",
+   "4s"
+  ],
+  "opp_hand": [
+   "2s",
+   "Ah"
+  ],
+  "board": [
+   "8c",
+   "6h",
+   "7c",
+   "6s",
+   "8h"
+  ],
+  "pot": 1188,
+  "owed": 528,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -3.52
+ },
+ {
+  "opp": "adaptive",
+  "hand": 73,
+  "file": "seed614_order2.jsonl",
+  "hero": [
+   "6d",
+   "Kh"
+  ],
+  "opp_hand": [
+   "8h",
+   "7d"
+  ],
+  "board": [
+   "7h",
+   "8c",
+   "9d",
+   "5d",
+   "6c"
+  ],
+  "pot": 9187,
+  "owed": 4083,
+  "opp_type": "Straight",
+  "hero_would_win": 0.5,
+  "ev_call_bb": 12.76
+ },
+ {
+  "opp": "adaptive",
+  "hand": 76,
+  "file": "seed614_order2.jsonl",
+  "hero": [
+   "Kd",
+   "4d"
+  ],
+  "opp_hand": [
+   "Ad",
+   "7s"
+  ],
+  "board": [
+   "2d",
+   "3c",
+   "Qh",
+   "Jh",
+   "5s"
+  ],
+  "pot": 1584,
+  "owed": 704,
+  "opp_type": "High Card",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -3.52
+ },
+ {
+  "opp": "adaptive",
+  "hand": 3,
+  "file": "seed615_order1.jsonl",
+  "hero": [
+   "Ts",
+   "Kc"
+  ],
+  "opp_hand": [
+   "6h",
+   "Th"
+  ],
+  "board": [
+   "Ac",
+   "5c",
+   "Qh",
+   "5h",
+   "Td"
+  ],
+  "pot": 830,
+  "owed": 330,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.5,
+  "ev_call_bb": 5.0
+ },
+ {
+  "opp": "adaptive",
+  "hand": 6,
+  "file": "seed615_order1.jsonl",
+  "hero": [
+   "4h",
+   "Kd"
+  ],
+  "opp_hand": [
+   "Kc",
+   "7c"
+  ],
+  "board": [
+   "9s",
+   "Qd",
+   "8d",
+   "5h",
+   "Js"
+  ],
+  "pot": 396,
+  "owed": 176,
+  "opp_type": "High Card",
+  "hero_would_win": 0.5,
+  "ev_call_bb": 2.2
+ },
+ {
+  "opp": "adaptive",
+  "hand": 36,
+  "file": "seed615_order1.jsonl",
+  "hero": [
+   "5s",
+   "Ad"
+  ],
+  "opp_hand": [
+   "Kd",
+   "Jc"
+  ],
+  "board": [
+   "6h",
+   "7s",
+   "9h",
+   "Qc",
+   "6s"
+  ],
+  "pot": 792,
+  "owed": 352,
+  "opp_type": "Pair",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 7.92
+ },
+ {
+  "opp": "adaptive",
+  "hand": 55,
+  "file": "seed615_order1.jsonl",
+  "hero": [
+   "Kh",
+   "3h"
+  ],
+  "opp_hand": [
+   "2s",
+   "2h"
+  ],
+  "board": [
+   "Ad",
+   "3c",
+   "Qd",
+   "Ac",
+   "4c"
+  ],
+  "pot": 2888,
+  "owed": 1148,
+  "opp_type": "Two Pair",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 19.253333333333334
+ },
+ {
+  "opp": "adaptive",
+  "hand": 61,
+  "file": "seed615_order1.jsonl",
+  "hero": [
+   "3c",
+   "3d"
+  ],
+  "opp_hand": [
+   "Th",
+   "9d"
+  ],
+  "board": [
+   "6d",
+   "5h",
+   "Qh",
+   "Kd",
+   "Kc"
+  ],
+  "pot": 7560,
+  "owed": 3360,
+  "opp_type": "Pair",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 37.8
+ },
+ {
+  "opp": "adaptive",
+  "hand": 65,
+  "file": "seed615_order1.jsonl",
+  "hero": [
+   "9c",
+   "Td"
+  ],
+  "opp_hand": [
+   "5s",
+   "7d"
+  ],
+  "board": [
+   "Ac",
+   "5d",
+   "4h",
+   "3d",
+   "5h"
+  ],
+  "pot": 2300,
+  "owed": 1300,
+  "opp_type": "Trips",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -6.5
+ },
+ {
+  "opp": "adaptive",
+  "hand": 74,
+  "file": "seed615_order1.jsonl",
+  "hero": [
+   "3c",
+   "Kc"
+  ],
+  "opp_hand": [
+   "9c",
+   "Jh"
+  ],
+  "board": [
+   "2c",
+   "9d",
+   "Ad",
+   "4d",
+   "Js"
+  ],
+  "pot": 1460,
+  "owed": 580,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -2.9
+ },
+ {
+  "opp": "adaptive",
+  "hand": 3,
+  "file": "seed615_order2.jsonl",
+  "hero": [
+   "6h",
+   "Th"
+  ],
+  "opp_hand": [
+   "Ts",
+   "Kc"
+  ],
+  "board": [
+   "Ac",
+   "5c",
+   "Qh",
+   "5h",
+   "Td"
+  ],
+  "pot": 365,
+  "owed": 145,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.5,
+  "ev_call_bb": 2.2
+ },
+ {
+  "opp": "adaptive",
+  "hand": 6,
+  "file": "seed615_order2.jsonl",
+  "hero": [
+   "Kc",
+   "7c"
+  ],
+  "opp_hand": [
+   "4h",
+   "Kd"
+  ],
+  "board": [
+   "9s",
+   "Qd",
+   "8d",
+   "5h",
+   "Js"
+  ],
+  "pot": 900,
+  "owed": 400,
+  "opp_type": "High Card",
+  "hero_would_win": 0.5,
+  "ev_call_bb": 5.0
+ },
+ {
+  "opp": "adaptive",
+  "hand": 14,
+  "file": "seed615_order2.jsonl",
+  "hero": [
+   "Qs",
+   "Kh"
+  ],
+  "opp_hand": [
+   "Kd",
+   "9s"
+  ],
+  "board": [
+   "9c",
+   "Ad",
+   "Ah",
+   "Jh",
+   "8c"
+  ],
+  "pot": 2231,
+  "owed": 887,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -17.74
+ },
+ {
+  "opp": "adaptive",
+  "hand": 28,
+  "file": "seed615_order2.jsonl",
+  "hero": [
+   "9s",
+   "Ad"
+  ],
+  "opp_hand": [
+   "Kc",
+   "Kd"
+  ],
+  "board": [
+   "5h",
+   "5d",
+   "3h",
+   "Qd",
+   "Jc"
+  ],
+  "pot": 4465,
+  "owed": 1775,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -17.75
+ },
+ {
+  "opp": "adaptive",
+  "hand": 33,
+  "file": "seed615_order2.jsonl",
+  "hero": [
+   "Th",
+   "3c"
+  ],
+  "opp_hand": [
+   "5c",
+   "5h"
+  ],
+  "board": [
+   "3d",
+   "6c",
+   "Qs",
+   "9s",
+   "5s"
+  ],
+  "pot": 792,
+  "owed": 352,
+  "opp_type": "Trips",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -3.52
+ },
+ {
+  "opp": "adaptive",
+  "hand": 36,
+  "file": "seed615_order2.jsonl",
+  "hero": [
+   "Kd",
+   "Jc"
+  ],
+  "opp_hand": [
+   "5s",
+   "Ad"
+  ],
+  "board": [
+   "6h",
+   "7s",
+   "9h",
+   "Qc",
+   "6s"
+  ],
+  "pot": 3967,
+  "owed": 1763,
+  "opp_type": "Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -17.63
+ },
+ {
+  "opp": "adaptive",
+  "hand": 39,
+  "file": "seed615_order2.jsonl",
+  "hero": [
+   "3h",
+   "Js"
+  ],
+  "opp_hand": [
+   "4c",
+   "2c"
+  ],
+  "board": [
+   "Kd",
+   "5s",
+   "2h",
+   "5h",
+   "Td"
+  ],
+  "pot": 1693,
+  "owed": 673,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -6.73
+ },
+ {
+  "opp": "adaptive",
+  "hand": 0,
+  "file": "seed616_order1.jsonl",
+  "hero": [
+   "Tc",
+   "4c"
+  ],
+  "opp_hand": [
+   "3d",
+   "4d"
+  ],
+  "board": [
+   "5c",
+   "2h",
+   "Qh",
+   "Td",
+   "6s"
+  ],
+  "pot": 396,
+  "owed": 176,
+  "opp_type": "Straight",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -3.52
+ },
+ {
+  "opp": "adaptive",
+  "hand": 9,
+  "file": "seed616_order1.jsonl",
+  "hero": [
+   "5h",
+   "Ad"
+  ],
+  "opp_hand": [
+   "9d",
+   "Ac"
+  ],
+  "board": [
+   "4d",
+   "4c",
+   "Js",
+   "9c",
+   "3c"
+  ],
+  "pot": 962,
+  "owed": 382,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -7.64
+ },
+ {
+  "opp": "adaptive",
+  "hand": 39,
+  "file": "seed616_order1.jsonl",
+  "hero": [
+   "Qh",
+   "Js"
+  ],
+  "opp_hand": [
+   "As",
+   "2s"
+  ],
+  "board": [
+   "3c",
+   "6d",
+   "8c",
+   "8h",
+   "Kc"
+  ],
+  "pot": 900,
+  "owed": 400,
+  "opp_type": "Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -4.0
+ },
+ {
+  "opp": "adaptive",
+  "hand": 41,
+  "file": "seed616_order1.jsonl",
+  "hero": [
+   "9h",
+   "Kd"
+  ],
+  "opp_hand": [
+   "7s",
+   "7h"
+  ],
+  "board": [
+   "3c",
+   "5d",
+   "As",
+   "Qc",
+   "4c"
+  ],
+  "pot": 997,
+  "owed": 247,
+  "opp_type": "Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -1.6466666666666667
+ },
+ {
+  "opp": "adaptive",
+  "hand": 22,
+  "file": "seed616_order2.jsonl",
+  "hero": [
+   "Qh",
+   "9h"
+  ],
+  "opp_hand": [
+   "Ad",
+   "6c"
+  ],
+  "board": [
+   "4c",
+   "3s",
+   "As",
+   "8c",
+   "Tc"
+  ],
+  "pot": 1260,
+  "owed": 360,
+  "opp_type": "Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -3.6
+ },
+ {
+  "opp": "adaptive",
+  "hand": 29,
+  "file": "seed617_order1.jsonl",
+  "hero": [
+   "Kd",
+   "3s"
+  ],
+  "opp_hand": [
+   "4s",
+   "5s"
+  ],
+  "board": [
+   "Qs",
+   "3d",
+   "7s",
+   "Qc",
+   "Qh"
+  ],
+  "pot": 1890,
+  "owed": 840,
+  "opp_type": "Trips",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 18.9
+ },
+ {
+  "opp": "adaptive",
+  "hand": 30,
+  "file": "seed617_order1.jsonl",
+  "hero": [
+   "Jc",
+   "9c"
+  ],
+  "opp_hand": [
+   "As",
+   "Ts"
+  ],
+  "board": [
+   "4s",
+   "6d",
+   "4c",
+   "3d",
+   "Ah"
+  ],
+  "pot": 2191,
+  "owed": 871,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -8.71
+ },
+ {
+  "opp": "adaptive",
+  "hand": 32,
+  "file": "seed617_order1.jsonl",
+  "hero": [
+   "Td",
+   "Jh"
+  ],
+  "opp_hand": [
+   "5c",
+   "Ac"
+  ],
+  "board": [
+   "Ad",
+   "6s",
+   "3d",
+   "6c",
+   "5s"
+  ],
+  "pot": 730,
+  "owed": 290,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -2.9
+ },
+ {
+  "opp": "adaptive",
+  "hand": 41,
+  "file": "seed617_order1.jsonl",
+  "hero": [
+   "5h",
+   "Kd"
+  ],
+  "opp_hand": [
+   "5d",
+   "Ac"
+  ],
+  "board": [
+   "2d",
+   "Tc",
+   "8h",
+   "Ad",
+   "2c"
+  ],
+  "pot": 2490,
+  "owed": 990,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -6.6
+ },
+ {
+  "opp": "adaptive",
+  "hand": 49,
+  "file": "seed617_order1.jsonl",
+  "hero": [
+   "Tc",
+   "Th"
+  ],
+  "opp_hand": [
+   "Jd",
+   "Qs"
+  ],
+  "board": [
+   "Qd",
+   "Ad",
+   "6d",
+   "4h",
+   "9d"
+  ],
+  "pot": 9515,
+  "owed": 5161,
+  "opp_type": "Flush",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -34.406666666666666
+ },
+ {
+  "opp": "adaptive",
+  "hand": 54,
+  "file": "seed617_order1.jsonl",
+  "hero": [
+   "Kh",
+   "9d"
+  ],
+  "opp_hand": [
+   "Jd",
+   "9s"
+  ],
+  "board": [
+   "5d",
+   "5s",
+   "9h",
+   "3s",
+   "Ts"
+  ],
+  "pot": 5889,
+  "owed": 2341,
+  "opp_type": "Two Pair",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 39.26
+ },
+ {
+  "opp": "adaptive",
+  "hand": 57,
+  "file": "seed617_order1.jsonl",
+  "hero": [
+   "3d",
+   "As"
+  ],
+  "opp_hand": [
+   "9c",
+   "9d"
+  ],
+  "board": [
+   "6c",
+   "7s",
+   "6h",
+   "4h",
+   "Js"
+  ],
+  "pot": 6699,
+  "owed": 2663,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -17.753333333333334
+ },
+ {
+  "opp": "adaptive",
+  "hand": 59,
+  "file": "seed617_order1.jsonl",
+  "hero": [
+   "Ac",
+   "Th"
+  ],
+  "opp_hand": [
+   "Td",
+   "Qs"
+  ],
+  "board": [
+   "7h",
+   "4c",
+   "6c",
+   "Jh",
+   "Qd"
+  ],
+  "pot": 1050,
+  "owed": 300,
+  "opp_type": "Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -2.0
+ },
+ {
+  "opp": "adaptive",
+  "hand": 62,
+  "file": "seed617_order1.jsonl",
+  "hero": [
+   "8c",
+   "7c"
+  ],
+  "opp_hand": [
+   "Ac",
+   "2h"
+  ],
+  "board": [
+   "Qh",
+   "2d",
+   "Kh",
+   "6d",
+   "Qs"
+  ],
+  "pot": 1460,
+  "owed": 580,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -2.9
+ },
+ {
+  "opp": "adaptive",
+  "hand": 67,
+  "file": "seed617_order1.jsonl",
+  "hero": [
+   "2d",
+   "Qd"
+  ],
+  "opp_hand": [
+   "Js",
+   "Kd"
+  ],
+  "board": [
+   "5d",
+   "As",
+   "7h",
+   "8c",
+   "6d"
+  ],
+  "pot": 1800,
+  "owed": 800,
+  "opp_type": "High Card",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -4.0
+ },
+ {
+  "opp": "adaptive",
+  "hand": 81,
+  "file": "seed617_order1.jsonl",
+  "hero": [
+   "Qs",
+   "Ah"
+  ],
+  "opp_hand": [
+   "5s",
+   "4d"
+  ],
+  "board": [
+   "3s",
+   "7s",
+   "7d",
+   "Jc",
+   "6d"
+  ],
+  "pot": 11905,
+  "owed": 5291,
+  "opp_type": "Straight",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -17.636666666666667
+ },
+ {
+  "opp": "adaptive",
+  "hand": 101,
+  "file": "seed617_order1.jsonl",
+  "hero": [
+   "9d",
+   "Qh"
+  ],
+  "opp_hand": [
+   "8c",
+   "9h"
+  ],
+  "board": [
+   "Tc",
+   "Kh",
+   "6c",
+   "2h",
+   "7h"
+  ],
+  "pot": 7862,
+  "owed": 3494,
+  "opp_type": "Straight",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -8.735
+ },
+ {
+  "opp": "adaptive",
+  "hand": 0,
+  "file": "seed617_order2.jsonl",
+  "hero": [
+   "6c",
+   "Kc"
+  ],
+  "opp_hand": [
+   "4s",
+   "4h"
+  ],
+  "board": [
+   "Tc",
+   "Jh",
+   "9d",
+   "7h",
+   "4d"
+  ],
+  "pot": 450,
+  "owed": 200,
+  "opp_type": "Trips",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -4.0
+ },
+ {
+  "opp": "adaptive",
+  "hand": 14,
+  "file": "seed617_order2.jsonl",
+  "hero": [
+   "Ad",
+   "9s"
+  ],
+  "opp_hand": [
+   "6c",
+   "8d"
+  ],
+  "board": [
+   "7d",
+   "6h",
+   "Jc",
+   "5c",
+   "Jd"
+  ],
+  "pot": 687,
+  "owed": 273,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -5.46
+ },
+ {
+  "opp": "adaptive",
+  "hand": 24,
+  "file": "seed617_order2.jsonl",
+  "hero": [
+   "Jc",
+   "9s"
+  ],
+  "opp_hand": [
+   "Kh",
+   "4d"
+  ],
+  "board": [
+   "Qh",
+   "Qc",
+   "4c",
+   "Ks",
+   "5d"
+  ],
+  "pot": 1925,
+  "owed": 765,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -7.65
+ },
+ {
+  "opp": "adaptive",
+  "hand": 26,
+  "file": "seed617_order2.jsonl",
+  "hero": [
+   "Kh",
+   "8s"
+  ],
+  "opp_hand": [
+   "Kd",
+   "5h"
+  ],
+  "board": [
+   "7h",
+   "4c",
+   "7s",
+   "4d",
+   "Ad"
+  ],
+  "pot": 4176,
+  "owed": 1856,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.5,
+  "ev_call_bb": 11.6
+ },
+ {
+  "opp": "adaptive",
+  "hand": 28,
+  "file": "seed617_order2.jsonl",
+  "hero": [
+   "Qd",
+   "2d"
+  ],
+  "opp_hand": [
+   "Ac",
+   "9s"
+  ],
+  "board": [
+   "7d",
+   "7c",
+   "7s",
+   "Ks",
+   "Js"
+  ],
+  "pot": 4176,
+  "owed": 1856,
+  "opp_type": "Trips",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -18.56
+ },
+ {
+  "opp": "adaptive",
+  "hand": 54,
+  "file": "seed617_order2.jsonl",
+  "hero": [
+   "Jd",
+   "9s"
+  ],
+  "opp_hand": [
+   "Kh",
+   "9d"
+  ],
+  "board": [
+   "5d",
+   "5s",
+   "9h",
+   "3s",
+   "Ts"
+  ],
+  "pot": 6025,
+  "owed": 2395,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -15.966666666666667
+ },
+ {
+  "opp": "adaptive",
+  "hand": 55,
+  "file": "seed617_order2.jsonl",
+  "hero": [
+   "Jc",
+   "Tc"
+  ],
+  "opp_hand": [
+   "Kc",
+   "9c"
+  ],
+  "board": [
+   "3s",
+   "Ks",
+   "Ac",
+   "7d",
+   "3c"
+  ],
+  "pot": 1095,
+  "owed": 435,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -2.9
+ },
+ {
+  "opp": "adaptive",
+  "hand": 60,
+  "file": "seed617_order2.jsonl",
+  "hero": [
+   "As",
+   "8s"
+  ],
+  "opp_hand": [
+   "8c",
+   "6s"
+  ],
+  "board": [
+   "9s",
+   "Tc",
+   "6d",
+   "Th",
+   "Ts"
+  ],
+  "pot": 4176,
+  "owed": 1856,
+  "opp_type": "Full House",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -9.28
+ },
+ {
+  "opp": "adaptive",
+  "hand": 62,
+  "file": "seed617_order2.jsonl",
+  "hero": [
+   "Ac",
+   "2h"
+  ],
+  "opp_hand": [
+   "8c",
+   "7c"
+  ],
+  "board": [
+   "Qh",
+   "2d",
+   "Kh",
+   "6d",
+   "Qs"
+  ],
+  "pot": 3600,
+  "owed": 1600,
+  "opp_type": "Pair",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 18.0
+ },
+ {
+  "opp": "adaptive",
+  "hand": 68,
+  "file": "seed617_order2.jsonl",
+  "hero": [
+   "8c",
+   "Jc"
+  ],
+  "opp_hand": [
+   "9h",
+   "Qh"
+  ],
+  "board": [
+   "Ks",
+   "Ad",
+   "3d",
+   "Kh",
+   "Qc"
+  ],
+  "pot": 3320,
+  "owed": 1320,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -6.6
+ },
+ {
+  "opp": "adaptive",
+  "hand": 86,
+  "file": "seed617_order2.jsonl",
+  "hero": [
+   "9h",
+   "Ts"
+  ],
+  "opp_hand": [
+   "Kh",
+   "8c"
+  ],
+  "board": [
+   "Kd",
+   "5h",
+   "Qc",
+   "3c",
+   "Tc"
+  ],
+  "pot": 6804,
+  "owed": 1944,
+  "opp_type": "Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -6.48
+ },
+ {
+  "opp": "adaptive",
+  "hand": 90,
+  "file": "seed617_order2.jsonl",
+  "hero": [
+   "Ah",
+   "7s"
+  ],
+  "opp_hand": [
+   "7c",
+   "8d"
+  ],
+  "board": [
+   "3c",
+   "8c",
+   "2d",
+   "8h",
+   "Kc"
+  ],
+  "pot": 11275,
+  "owed": 5011,
+  "opp_type": "Trips",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -16.703333333333333
+ },
+ {
+  "opp": "adaptive",
+  "hand": 91,
+  "file": "seed617_order2.jsonl",
+  "hero": [
+   "Ks",
+   "9c"
+  ],
+  "opp_hand": [
+   "As",
+   "7h"
+  ],
+  "board": [
+   "Ts",
+   "5c",
+   "Js",
+   "8h",
+   "2h"
+  ],
+  "pot": 2376,
+  "owed": 1056,
+  "opp_type": "High Card",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -3.52
+ },
+ {
+  "opp": "adaptive",
+  "hand": 3,
+  "file": "seed618_order1.jsonl",
+  "hero": [
+   "Ac",
+   "Jh"
+  ],
+  "opp_hand": [
+   "Kc",
+   "Td"
+  ],
+  "board": [
+   "7d",
+   "Kd",
+   "8h",
+   "Ts",
+   "4h"
+  ],
+  "pot": 846,
+  "owed": 336,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -6.72
+ },
+ {
+  "opp": "adaptive",
+  "hand": 5,
+  "file": "seed618_order1.jsonl",
+  "hero": [
+   "8d",
+   "8s"
+  ],
+  "opp_hand": [
+   "Ad",
+   "Ks"
+  ],
+  "board": [
+   "6d",
+   "Ac",
+   "Js",
+   "6c",
+   "Qd"
+  ],
+  "pot": 2539,
+  "owed": 1009,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -20.18
+ },
+ {
+  "opp": "adaptive",
+  "hand": 33,
+  "file": "seed618_order1.jsonl",
+  "hero": [
+   "Jc",
+   "4h"
+  ],
+  "opp_hand": [
+   "2c",
+   "4c"
+  ],
+  "board": [
+   "3c",
+   "2h",
+   "6c",
+   "9s",
+   "Qc"
+  ],
+  "pot": 792,
+  "owed": 352,
+  "opp_type": "Flush",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -3.52
+ },
+ {
+  "opp": "adaptive",
+  "hand": 34,
+  "file": "seed618_order1.jsonl",
+  "hero": [
+   "Jd",
+   "As"
+  ],
+  "opp_hand": [
+   "9d",
+   "Kc"
+  ],
+  "board": [
+   "Qs",
+   "Kd",
+   "8c",
+   "Js",
+   "8d"
+  ],
+  "pot": 1494,
+  "owed": 594,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -5.94
+ },
+ {
+  "opp": "adaptive",
+  "hand": 41,
+  "file": "seed618_order1.jsonl",
+  "hero": [
+   "9s",
+   "7h"
+  ],
+  "opp_hand": [
+   "8d",
+   "As"
+  ],
+  "board": [
+   "4s",
+   "Tc",
+   "Qh",
+   "Kc",
+   "4h"
+  ],
+  "pot": 1188,
+  "owed": 528,
+  "opp_type": "Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -3.52
+ },
+ {
+  "opp": "adaptive",
+  "hand": 48,
+  "file": "seed618_order1.jsonl",
+  "hero": [
+   "9s",
+   "Ts"
+  ],
+  "opp_hand": [
+   "5d",
+   "Qh"
+  ],
+  "board": [
+   "Kh",
+   "8s",
+   "6c",
+   "8d",
+   "4s"
+  ],
+  "pot": 1350,
+  "owed": 600,
+  "opp_type": "Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -4.0
+ },
+ {
+  "opp": "adaptive",
+  "hand": 50,
+  "file": "seed618_order1.jsonl",
+  "hero": [
+   "Js",
+   "Qh"
+  ],
+  "opp_hand": [
+   "Jh",
+   "Qs"
+  ],
+  "board": [
+   "3s",
+   "Kh",
+   "5s",
+   "2h",
+   "4d"
+  ],
+  "pot": 1350,
+  "owed": 600,
+  "opp_type": "High Card",
+  "hero_would_win": 0.5,
+  "ev_call_bb": 2.5
+ },
+ {
+  "opp": "adaptive",
+  "hand": 58,
+  "file": "seed618_order1.jsonl",
+  "hero": [
+   "8s",
+   "Js"
+  ],
+  "opp_hand": [
+   "As",
+   "Jc"
+  ],
+  "board": [
+   "5c",
+   "Kc",
+   "Ah",
+   "7s",
+   "3h"
+  ],
+  "pot": 3402,
+  "owed": 972,
+  "opp_type": "Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -6.48
+ },
+ {
+  "opp": "adaptive",
+  "hand": 71,
+  "file": "seed618_order1.jsonl",
+  "hero": [
+   "9s",
+   "Qd"
+  ],
+  "opp_hand": [
+   "3d",
+   "5d"
+  ],
+  "board": [
+   "4s",
+   "Ac",
+   "6d",
+   "3h",
+   "6s"
+  ],
+  "pot": 1460,
+  "owed": 580,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -2.9
+ },
+ {
+  "opp": "adaptive",
+  "hand": 72,
+  "file": "seed618_order1.jsonl",
+  "hero": [
+   "4h",
+   "Jh"
+  ],
+  "opp_hand": [
+   "7s",
+   "Tc"
+  ],
+  "board": [
+   "6d",
+   "Qd",
+   "Js",
+   "8d",
+   "Ah"
+  ],
+  "pot": 3600,
+  "owed": 1600,
+  "opp_type": "High Card",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 18.0
+ },
+ {
+  "opp": "adaptive",
+  "hand": 11,
+  "file": "seed618_order2.jsonl",
+  "hero": [
+   "Kd",
+   "8d"
+  ],
+  "opp_hand": [
+   "9d",
+   "Qs"
+  ],
+  "board": [
+   "3h",
+   "7d",
+   "6h",
+   "9h",
+   "Jh"
+  ],
+  "pot": 1197,
+  "owed": 297,
+  "opp_type": "Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -5.94
+ },
+ {
+  "opp": "adaptive",
+  "hand": 55,
+  "file": "seed618_order2.jsonl",
+  "hero": [
+   "8d",
+   "9d"
+  ],
+  "opp_hand": [
+   "6c",
+   "7c"
+  ],
+  "board": [
+   "2c",
+   "Kh",
+   "Jc",
+   "Tc",
+   "Jd"
+  ],
+  "pot": 5082,
+  "owed": 2250,
+  "opp_type": "Flush",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -15.0
+ },
+ {
+  "opp": "adaptive",
+  "hand": 60,
+  "file": "seed618_order2.jsonl",
+  "hero": [
+   "4s",
+   "Qs"
+  ],
+  "opp_hand": [
+   "3s",
+   "Ks"
+  ],
+  "board": [
+   "7s",
+   "3d",
+   "Td",
+   "3c",
+   "Kh"
+  ],
+  "pot": 1584,
+  "owed": 704,
+  "opp_type": "Full House",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -3.52
+ },
+ {
+  "opp": "adaptive",
+  "hand": 62,
+  "file": "seed618_order2.jsonl",
+  "hero": [
+   "Jd",
+   "Ac"
+  ],
+  "opp_hand": [
+   "Td",
+   "9c"
+  ],
+  "board": [
+   "Ks",
+   "9s",
+   "8s",
+   "5h",
+   "5c"
+  ],
+  "pot": 1460,
+  "owed": 580,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -2.9
+ },
+ {
+  "opp": "adaptive",
+  "hand": 67,
+  "file": "seed618_order2.jsonl",
+  "hero": [
+   "Qd",
+   "4d"
+  ],
+  "opp_hand": [
+   "As",
+   "3d"
+  ],
+  "board": [
+   "Ad",
+   "4s",
+   "7c",
+   "Jh",
+   "Kc"
+  ],
+  "pot": 4536,
+  "owed": 1296,
+  "opp_type": "Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -6.48
+ },
+ {
+  "opp": "adaptive",
+  "hand": 12,
+  "file": "seed619_order1.jsonl",
+  "hero": [
+   "9h",
+   "Js"
+  ],
+  "opp_hand": [
+   "Th",
+   "Ac"
+  ],
+  "board": [
+   "8c",
+   "4c",
+   "2d",
+   "Ks",
+   "2c"
+  ],
+  "pot": 450,
+  "owed": 200,
+  "opp_type": "Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -4.0
+ },
+ {
+  "opp": "adaptive",
+  "hand": 23,
+  "file": "seed619_order1.jsonl",
+  "hero": [
+   "4s",
+   "Ac"
+  ],
+  "opp_hand": [
+   "5c",
+   "Ad"
+  ],
+  "board": [
+   "9c",
+   "9d",
+   "Jh",
+   "8s",
+   "5s"
+  ],
+  "pot": 730,
+  "owed": 290,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -2.9
+ },
+ {
+  "opp": "adaptive",
+  "hand": 35,
+  "file": "seed619_order1.jsonl",
+  "hero": [
+   "Th",
+   "7d"
+  ],
+  "opp_hand": [
+   "Ac",
+   "6s"
+  ],
+  "board": [
+   "3h",
+   "5c",
+   "Qc",
+   "Jh",
+   "Ad"
+  ],
+  "pot": 616,
+  "owed": 176,
+  "opp_type": "Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -1.76
+ },
+ {
+  "opp": "adaptive",
+  "hand": 3,
+  "file": "seed619_order2.jsonl",
+  "hero": [
+   "5d",
+   "Ad"
+  ],
+  "opp_hand": [
+   "9h",
+   "7d"
+  ],
+  "board": [
+   "5s",
+   "2s",
+   "4s",
+   "6c",
+   "Td"
+  ],
+  "pot": 900,
+  "owed": 400,
+  "opp_type": "High Card",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 18.0
+ },
+ {
+  "opp": "adaptive",
+  "hand": 4,
+  "file": "seed619_order2.jsonl",
+  "hero": [
+   "Ts",
+   "Qh"
+  ],
+  "opp_hand": [
+   "4s",
+   "4c"
+  ],
+  "board": [
+   "5c",
+   "3h",
+   "Jd",
+   "5d",
+   "Js"
+  ],
+  "pot": 846,
+  "owed": 336,
+  "opp_type": "Two Pair",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 16.92
+ },
+ {
+  "opp": "adaptive",
+  "hand": 12,
+  "file": "seed619_order2.jsonl",
+  "hero": [
+   "Th",
+   "Ac"
+  ],
+  "opp_hand": [
+   "9h",
+   "Js"
+  ],
+  "board": [
+   "8c",
+   "4c",
+   "2d",
+   "Ks",
+   "2c"
+  ],
+  "pot": 396,
+  "owed": 176,
+  "opp_type": "Pair",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 7.92
+ },
+ {
+  "opp": "adaptive",
+  "hand": 69,
+  "file": "seed619_order2.jsonl",
+  "hero": [
+   "Ac",
+   "Qh"
+  ],
+  "opp_hand": [
+   "4s",
+   "3h"
+  ],
+  "board": [
+   "9s",
+   "5s",
+   "8c",
+   "7c",
+   "6c"
+  ],
+  "pot": 7492,
+  "owed": 3292,
+  "opp_type": "Straight",
+  "hero_would_win": 0.5,
+  "ev_call_bb": 10.5
+ },
+ {
+  "opp": "adaptive",
+  "hand": 70,
+  "file": "seed619_order2.jsonl",
+  "hero": [
+   "Jd",
+   "7d"
+  ],
+  "opp_hand": [
+   "Js",
+   "9h"
+  ],
+  "board": [
+   "2s",
+   "2d",
+   "Qc",
+   "6d",
+   "9s"
+  ],
+  "pot": 1460,
+  "owed": 580,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -2.9
+ },
+ {
+  "opp": "adaptive",
+  "hand": 3,
+  "file": "seed620_order1.jsonl",
+  "hero": [
+   "Ad",
+   "8d"
+  ],
+  "opp_hand": [
+   "Qs",
+   "Ac"
+  ],
+  "board": [
+   "Jh",
+   "7c",
+   "6c",
+   "Qc",
+   "5h"
+  ],
+  "pot": 3326,
+  "owed": 950,
+  "opp_type": "Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -19.0
+ },
+ {
+  "opp": "adaptive",
+  "hand": 5,
+  "file": "seed620_order1.jsonl",
+  "hero": [
+   "6d",
+   "Qd"
+  ],
+  "opp_hand": [
+   "Jh",
+   "Jc"
+  ],
+  "board": [
+   "2h",
+   "7s",
+   "Qs",
+   "2s",
+   "4s"
+  ],
+  "pot": 5590,
+  "owed": 2222,
+  "opp_type": "Two Pair",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 111.8
+ },
+ {
+  "opp": "adaptive",
+  "hand": 14,
+  "file": "seed620_order1.jsonl",
+  "hero": [
+   "4c",
+   "4h"
+  ],
+  "opp_hand": [
+   "Tc",
+   "7s"
+  ],
+  "board": [
+   "7h",
+   "Ad",
+   "Ts",
+   "Th",
+   "9d"
+  ],
+  "pot": 2401,
+  "owed": 1357,
+  "opp_type": "Full House",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -27.14
+ },
+ {
+  "opp": "adaptive",
+  "hand": 33,
+  "file": "seed620_order1.jsonl",
+  "hero": [
+   "8d",
+   "Qd"
+  ],
+  "opp_hand": [
+   "4d",
+   "Ah"
+  ],
+  "board": [
+   "3h",
+   "4c",
+   "3c",
+   "3d",
+   "7s"
+  ],
+  "pot": 4222,
+  "owed": 2386,
+  "opp_type": "Full House",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -23.86
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 2,
+  "file": "seed601_order1.jsonl",
+  "hero": [
+   "Ad",
+   "3d"
+  ],
+  "opp_hand": [
+   "7s",
+   "7h"
+  ],
+  "board": [
+   "9c",
+   "Kc",
+   "Qs",
+   "4s",
+   "6d"
+  ],
+  "pot": 332,
+  "owed": 82,
+  "opp_type": "Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -1.64
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 11,
+  "file": "seed601_order1.jsonl",
+  "hero": [
+   "Ad",
+   "6s"
+  ],
+  "opp_hand": [
+   "5d",
+   "8d"
+  ],
+  "board": [
+   "9s",
+   "8c",
+   "9d",
+   "2c",
+   "6c"
+  ],
+  "pot": 1962,
+  "owed": 780,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -15.6
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 18,
+  "file": "seed601_order1.jsonl",
+  "hero": [
+   "Js",
+   "Qd"
+  ],
+  "opp_hand": [
+   "Tc",
+   "Th"
+  ],
+  "board": [
+   "5h",
+   "8s",
+   "8c",
+   "Ks",
+   "Kc"
+  ],
+  "pot": 2231,
+  "owed": 887,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -17.74
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 25,
+  "file": "seed601_order1.jsonl",
+  "hero": [
+   "6s",
+   "Td"
+  ],
+  "opp_hand": [
+   "As",
+   "7c"
+  ],
+  "board": [
+   "8s",
+   "3s",
+   "3c",
+   "2h",
+   "2c"
+  ],
+  "pot": 792,
+  "owed": 352,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -3.52
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 36,
+  "file": "seed601_order2.jsonl",
+  "hero": [
+   "Ts",
+   "Js"
+  ],
+  "opp_hand": [
+   "3h",
+   "3d"
+  ],
+  "board": [
+   "2h",
+   "4d",
+   "9s",
+   "Qd",
+   "Qh"
+  ],
+  "pot": 730,
+  "owed": 290,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -2.9
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 52,
+  "file": "seed601_order2.jsonl",
+  "hero": [
+   "9h",
+   "Ah"
+  ],
+  "opp_hand": [
+   "6c",
+   "Ac"
+  ],
+  "board": [
+   "Kh",
+   "5d",
+   "5s",
+   "Tc",
+   "6h"
+  ],
+  "pot": 1095,
+  "owed": 435,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -2.9
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 54,
+  "file": "seed601_order2.jsonl",
+  "hero": [
+   "Kc",
+   "Qs"
+  ],
+  "opp_hand": [
+   "8s",
+   "Th"
+  ],
+  "board": [
+   "Ad",
+   "9c",
+   "9s",
+   "2s",
+   "7c"
+  ],
+  "pot": 1188,
+  "owed": 528,
+  "opp_type": "Pair",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 7.92
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 57,
+  "file": "seed601_order2.jsonl",
+  "hero": [
+   "9h",
+   "Kc"
+  ],
+  "opp_hand": [
+   "Th",
+   "7s"
+  ],
+  "board": [
+   "4s",
+   "6s",
+   "6h",
+   "5s",
+   "4h"
+  ],
+  "pot": 2700,
+  "owed": 1200,
+  "opp_type": "Two Pair",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 18.0
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 59,
+  "file": "seed601_order2.jsonl",
+  "hero": [
+   "Jh",
+   "As"
+  ],
+  "opp_hand": [
+   "Jc",
+   "7c"
+  ],
+  "board": [
+   "6s",
+   "3c",
+   "Kc",
+   "3h",
+   "Th"
+  ],
+  "pot": 1725,
+  "owed": 975,
+  "opp_type": "Pair",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 11.5
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 60,
+  "file": "seed601_order2.jsonl",
+  "hero": [
+   "6c",
+   "Jh"
+  ],
+  "opp_hand": [
+   "Kd",
+   "6d"
+  ],
+  "board": [
+   "5h",
+   "4h",
+   "Ks",
+   "Tc",
+   "5s"
+  ],
+  "pot": 1460,
+  "owed": 580,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -2.9
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 5,
+  "file": "seed602_order1.jsonl",
+  "hero": [
+   "2h",
+   "Ks"
+  ],
+  "opp_hand": [
+   "7s",
+   "5d"
+  ],
+  "board": [
+   "8d",
+   "Ah",
+   "4d",
+   "5s",
+   "7h"
+  ],
+  "pot": 869,
+  "owed": 345,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -6.9
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 9,
+  "file": "seed602_order1.jsonl",
+  "hero": [
+   "Ad",
+   "2c"
+  ],
+  "opp_hand": [
+   "4c",
+   "6s"
+  ],
+  "board": [
+   "Kc",
+   "Th",
+   "Jd",
+   "Js",
+   "9d"
+  ],
+  "pot": 2088,
+  "owed": 928,
+  "opp_type": "Pair",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 41.76
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 13,
+  "file": "seed602_order1.jsonl",
+  "hero": [
+   "As",
+   "3s"
+  ],
+  "opp_hand": [
+   "Tc",
+   "7s"
+  ],
+  "board": [
+   "Ks",
+   "3d",
+   "2c",
+   "8d",
+   "5d"
+  ],
+  "pot": 2668,
+  "owed": 1508,
+  "opp_type": "High Card",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 53.36
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 20,
+  "file": "seed602_order1.jsonl",
+  "hero": [
+   "Kc",
+   "Qh"
+  ],
+  "opp_hand": [
+   "7s",
+   "7d"
+  ],
+  "board": [
+   "9c",
+   "7c",
+   "8h",
+   "4s",
+   "7h"
+  ],
+  "pot": 4258,
+  "owed": 1892,
+  "opp_type": "Quads",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -18.92
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 28,
+  "file": "seed602_order2.jsonl",
+  "hero": [
+   "Th",
+   "Jd"
+  ],
+  "opp_hand": [
+   "Ac",
+   "7h"
+  ],
+  "board": [
+   "Qh",
+   "4h",
+   "4d",
+   "8h",
+   "2h"
+  ],
+  "pot": 1800,
+  "owed": 800,
+  "opp_type": "Flush",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 18.0
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 41,
+  "file": "seed602_order2.jsonl",
+  "hero": [
+   "2s",
+   "Ah"
+  ],
+  "opp_hand": [
+   "9d",
+   "Tc"
+  ],
+  "board": [
+   "8d",
+   "Kh",
+   "Qs",
+   "Th",
+   "Kc"
+  ],
+  "pot": 1095,
+  "owed": 435,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -2.9
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 7,
+  "file": "seed603_order1.jsonl",
+  "hero": [
+   "7h",
+   "Js"
+  ],
+  "opp_hand": [
+   "Kc",
+   "Qs"
+  ],
+  "board": [
+   "Qd",
+   "Qh",
+   "5d",
+   "6c",
+   "Ac"
+  ],
+  "pot": 1879,
+  "owed": 835,
+  "opp_type": "Trips",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -16.7
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 19,
+  "file": "seed603_order1.jsonl",
+  "hero": [
+   "6d",
+   "Kd"
+  ],
+  "opp_hand": [
+   "6s",
+   "4s"
+  ],
+  "board": [
+   "2d",
+   "5c",
+   "5d",
+   "Qh",
+   "Jc"
+  ],
+  "pot": 943,
+  "owed": 419,
+  "opp_type": "Pair",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 18.86
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 26,
+  "file": "seed603_order1.jsonl",
+  "hero": [
+   "Js",
+   "7h"
+  ],
+  "opp_hand": [
+   "Ah",
+   "9d"
+  ],
+  "board": [
+   "3h",
+   "7d",
+   "3d",
+   "9c",
+   "Qs"
+  ],
+  "pot": 1693,
+  "owed": 673,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -6.73
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 29,
+  "file": "seed603_order1.jsonl",
+  "hero": [
+   "2h",
+   "Kh"
+  ],
+  "opp_hand": [
+   "3d",
+   "Ah"
+  ],
+  "board": [
+   "9s",
+   "6h",
+   "8s",
+   "6d",
+   "Qc"
+  ],
+  "pot": 1800,
+  "owed": 800,
+  "opp_type": "Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -8.0
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 39,
+  "file": "seed603_order1.jsonl",
+  "hero": [
+   "2d",
+   "2h"
+  ],
+  "opp_hand": [
+   "Kd",
+   "8d"
+  ],
+  "board": [
+   "3h",
+   "8c",
+   "9d",
+   "Jh",
+   "6c"
+  ],
+  "pot": 665,
+  "owed": 165,
+  "opp_type": "Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -1.65
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 43,
+  "file": "seed603_order1.jsonl",
+  "hero": [
+   "Qh",
+   "Js"
+  ],
+  "opp_hand": [
+   "Ts",
+   "8s"
+  ],
+  "board": [
+   "4s",
+   "8c",
+   "3d",
+   "Ks",
+   "7s"
+  ],
+  "pot": 2430,
+  "owed": 1080,
+  "opp_type": "Flush",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -7.2
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 48,
+  "file": "seed603_order1.jsonl",
+  "hero": [
+   "2c",
+   "2h"
+  ],
+  "opp_hand": [
+   "As",
+   "Qs"
+  ],
+  "board": [
+   "5s",
+   "Jc",
+   "Js",
+   "Jh",
+   "3c"
+  ],
+  "pot": 9563,
+  "owed": 5405,
+  "opp_type": "Trips",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 63.75333333333333
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 54,
+  "file": "seed603_order1.jsonl",
+  "hero": [
+   "7d",
+   "7h"
+  ],
+  "opp_hand": [
+   "As",
+   "3h"
+  ],
+  "board": [
+   "Kh",
+   "Ac",
+   "6d",
+   "Ah",
+   "8s"
+  ],
+  "pot": 3848,
+  "owed": 1710,
+  "opp_type": "Trips",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -11.4
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 56,
+  "file": "seed603_order1.jsonl",
+  "hero": [
+   "2d",
+   "Kd"
+  ],
+  "opp_hand": [
+   "Jc",
+   "8c"
+  ],
+  "board": [
+   "7d",
+   "6c",
+   "7s",
+   "Ac",
+   "3d"
+  ],
+  "pot": 1188,
+  "owed": 528,
+  "opp_type": "Pair",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 7.92
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 0,
+  "file": "seed603_order2.jsonl",
+  "hero": [
+   "6c",
+   "Qd"
+  ],
+  "opp_hand": [
+   "7d",
+   "Th"
+  ],
+  "board": [
+   "4c",
+   "Jd",
+   "4h",
+   "8s",
+   "7c"
+  ],
+  "pot": 830,
+  "owed": 330,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -6.6
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 15,
+  "file": "seed603_order2.jsonl",
+  "hero": [
+   "Ks",
+   "2d"
+  ],
+  "opp_hand": [
+   "Jh",
+   "8h"
+  ],
+  "board": [
+   "5d",
+   "2h",
+   "Th",
+   "8s",
+   "8c"
+  ],
+  "pot": 396,
+  "owed": 176,
+  "opp_type": "Trips",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -3.52
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 41,
+  "file": "seed603_order2.jsonl",
+  "hero": [
+   "2c",
+   "Jd"
+  ],
+  "opp_hand": [
+   "7s",
+   "6c"
+  ],
+  "board": [
+   "Kc",
+   "Ts",
+   "Ad",
+   "5h",
+   "3c"
+  ],
+  "pot": 1188,
+  "owed": 528,
+  "opp_type": "High Card",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 7.92
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 11,
+  "file": "seed604_order1.jsonl",
+  "hero": [
+   "Ac",
+   "Jc"
+  ],
+  "opp_hand": [
+   "9h",
+   "Ks"
+  ],
+  "board": [
+   "Kh",
+   "7s",
+   "Kd",
+   "Jd",
+   "6c"
+  ],
+  "pot": 2718,
+  "owed": 1536,
+  "opp_type": "Trips",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -30.72
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 24,
+  "file": "seed604_order1.jsonl",
+  "hero": [
+   "Jc",
+   "7c"
+  ],
+  "opp_hand": [
+   "7s",
+   "4s"
+  ],
+  "board": [
+   "Qd",
+   "5s",
+   "Ac",
+   "2c",
+   "Kh"
+  ],
+  "pot": 1800,
+  "owed": 800,
+  "opp_type": "High Card",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 18.0
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 9,
+  "file": "seed604_order2.jsonl",
+  "hero": [
+   "Qs",
+   "9h"
+  ],
+  "opp_hand": [
+   "3s",
+   "Kh"
+  ],
+  "board": [
+   "9d",
+   "4h",
+   "3h",
+   "5h",
+   "2d"
+  ],
+  "pot": 1609,
+  "owed": 399,
+  "opp_type": "Pair",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 32.18
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 15,
+  "file": "seed604_order2.jsonl",
+  "hero": [
+   "5d",
+   "5c"
+  ],
+  "opp_hand": [
+   "3d",
+   "4c"
+  ],
+  "board": [
+   "8d",
+   "2d",
+   "Qd",
+   "8c",
+   "Qc"
+  ],
+  "pot": 1980,
+  "owed": 880,
+  "opp_type": "Two Pair",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 39.6
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 22,
+  "file": "seed604_order2.jsonl",
+  "hero": [
+   "Jh",
+   "Td"
+  ],
+  "opp_hand": [
+   "3c",
+   "5h"
+  ],
+  "board": [
+   "Kd",
+   "6s",
+   "Ac",
+   "Ah",
+   "6c"
+  ],
+  "pot": 6072,
+  "owed": 3432,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.5,
+  "ev_call_bb": 13.2
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 29,
+  "file": "seed604_order2.jsonl",
+  "hero": [
+   "Qh",
+   "7h"
+  ],
+  "opp_hand": [
+   "As",
+   "Kd"
+  ],
+  "board": [
+   "6c",
+   "Th",
+   "7c",
+   "2c",
+   "9d"
+  ],
+  "pot": 4383,
+  "owed": 2063,
+  "opp_type": "High Card",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 43.83
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 1,
+  "file": "seed605_order1.jsonl",
+  "hero": [
+   "Kd",
+   "8h"
+  ],
+  "opp_hand": [
+   "Qh",
+   "Jh"
+  ],
+  "board": [
+   "7c",
+   "Js",
+   "6h",
+   "4c",
+   "8d"
+  ],
+  "pot": 2993,
+  "owed": 855,
+  "opp_type": "Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -17.1
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 4,
+  "file": "seed605_order1.jsonl",
+  "hero": [
+   "Ac",
+   "7d"
+  ],
+  "opp_hand": [
+   "9d",
+   "Kc"
+  ],
+  "board": [
+   "2d",
+   "2c",
+   "Jd",
+   "3c",
+   "7h"
+  ],
+  "pot": 2668,
+  "owed": 1508,
+  "opp_type": "Pair",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 53.36
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 12,
+  "file": "seed605_order1.jsonl",
+  "hero": [
+   "3h",
+   "Ad"
+  ],
+  "opp_hand": [
+   "Kc",
+   "4h"
+  ],
+  "board": [
+   "Jc",
+   "8s",
+   "6h",
+   "3c",
+   "Qc"
+  ],
+  "pot": 2668,
+  "owed": 1508,
+  "opp_type": "High Card",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 53.36
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 22,
+  "file": "seed605_order1.jsonl",
+  "hero": [
+   "6d",
+   "Ac"
+  ],
+  "opp_hand": [
+   "Jh",
+   "Ts"
+  ],
+  "board": [
+   "7h",
+   "3s",
+   "3d",
+   "2d",
+   "Tc"
+  ],
+  "pot": 3851,
+  "owed": 1531,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -15.31
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 27,
+  "file": "seed605_order1.jsonl",
+  "hero": [
+   "Jh",
+   "4d"
+  ],
+  "opp_hand": [
+   "6c",
+   "7d"
+  ],
+  "board": [
+   "6s",
+   "Ac",
+   "5c",
+   "Qd",
+   "6h"
+  ],
+  "pot": 792,
+  "owed": 352,
+  "opp_type": "Trips",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -3.52
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 35,
+  "file": "seed605_order1.jsonl",
+  "hero": [
+   "8c",
+   "Ah"
+  ],
+  "opp_hand": [
+   "Ts",
+   "Kd"
+  ],
+  "board": [
+   "3c",
+   "7s",
+   "4h",
+   "Th",
+   "9h"
+  ],
+  "pot": 1108,
+  "owed": 316,
+  "opp_type": "Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -3.16
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 63,
+  "file": "seed605_order1.jsonl",
+  "hero": [
+   "Kc",
+   "7s"
+  ],
+  "opp_hand": [
+   "Ad",
+   "5d"
+  ],
+  "board": [
+   "Td",
+   "4d",
+   "Qd",
+   "4h",
+   "4s"
+  ],
+  "pot": 1584,
+  "owed": 704,
+  "opp_type": "Flush",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -3.52
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 5,
+  "file": "seed605_order2.jsonl",
+  "hero": [
+   "9h",
+   "As"
+  ],
+  "opp_hand": [
+   "2h",
+   "2c"
+  ],
+  "board": [
+   "7h",
+   "Th",
+   "3h",
+   "2s",
+   "7c"
+  ],
+  "pot": 1035,
+  "owed": 585,
+  "opp_type": "Full House",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -11.7
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 9,
+  "file": "seed605_order2.jsonl",
+  "hero": [
+   "Td",
+   "8c"
+  ],
+  "opp_hand": [
+   "7h",
+   "Ad"
+  ],
+  "board": [
+   "Jd",
+   "9h",
+   "3s",
+   "6h",
+   "8h"
+  ],
+  "pot": 2668,
+  "owed": 1508,
+  "opp_type": "High Card",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 53.36
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 10,
+  "file": "seed605_order2.jsonl",
+  "hero": [
+   "Kh",
+   "6h"
+  ],
+  "opp_hand": [
+   "9s",
+   "8d"
+  ],
+  "board": [
+   "Tc",
+   "7c",
+   "8c",
+   "3c",
+   "6d"
+  ],
+  "pot": 506,
+  "owed": 286,
+  "opp_type": "Straight",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -5.72
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 48,
+  "file": "seed605_order2.jsonl",
+  "hero": [
+   "Ac",
+   "7s"
+  ],
+  "opp_hand": [
+   "6c",
+   "4c"
+  ],
+  "board": [
+   "3s",
+   "5h",
+   "2d",
+   "9d",
+   "Qc"
+  ],
+  "pot": 1518,
+  "owed": 858,
+  "opp_type": "Straight",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -5.72
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 51,
+  "file": "seed605_order2.jsonl",
+  "hero": [
+   "Ac",
+   "2c"
+  ],
+  "opp_hand": [
+   "4d",
+   "5d"
+  ],
+  "board": [
+   "Td",
+   "2h",
+   "8s",
+   "Js",
+   "Tc"
+  ],
+  "pot": 6264,
+  "owed": 2784,
+  "opp_type": "Pair",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 41.76
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 9,
+  "file": "seed606_order1.jsonl",
+  "hero": [
+   "Ks",
+   "2c"
+  ],
+  "opp_hand": [
+   "Tc",
+   "7c"
+  ],
+  "board": [
+   "Jh",
+   "Ad",
+   "3c",
+   "5s",
+   "Ah"
+  ],
+  "pot": 396,
+  "owed": 176,
+  "opp_type": "Pair",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 7.92
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 12,
+  "file": "seed606_order1.jsonl",
+  "hero": [
+   "Qs",
+   "2s"
+  ],
+  "opp_hand": [
+   "Ad",
+   "6s"
+  ],
+  "board": [
+   "Tc",
+   "5c",
+   "6d",
+   "8h",
+   "4s"
+  ],
+  "pot": 332,
+  "owed": 82,
+  "opp_type": "Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -1.64
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 25,
+  "file": "seed606_order1.jsonl",
+  "hero": [
+   "As",
+   "5d"
+  ],
+  "opp_hand": [
+   "Qs",
+   "8c"
+  ],
+  "board": [
+   "Td",
+   "Tc",
+   "2d",
+   "4h",
+   "Kd"
+  ],
+  "pot": 6072,
+  "owed": 3432,
+  "opp_type": "Pair",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 60.72
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 34,
+  "file": "seed606_order1.jsonl",
+  "hero": [
+   "9d",
+   "Jh"
+  ],
+  "opp_hand": [
+   "3h",
+   "2h"
+  ],
+  "board": [
+   "2c",
+   "8d",
+   "Qs",
+   "5s",
+   "8h"
+  ],
+  "pot": 830,
+  "owed": 330,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -3.3
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 36,
+  "file": "seed606_order1.jsonl",
+  "hero": [
+   "Qh",
+   "4d"
+  ],
+  "opp_hand": [
+   "5s",
+   "Kh"
+  ],
+  "board": [
+   "As",
+   "4h",
+   "2h",
+   "2s",
+   "6h"
+  ],
+  "pot": 2415,
+  "owed": 1365,
+  "opp_type": "Pair",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 24.15
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 71,
+  "file": "seed606_order1.jsonl",
+  "hero": [
+   "Jh",
+   "Ts"
+  ],
+  "opp_hand": [
+   "Jc",
+   "Th"
+  ],
+  "board": [
+   "4d",
+   "4c",
+   "5s",
+   "9d",
+   "Qc"
+  ],
+  "pot": 1584,
+  "owed": 704,
+  "opp_type": "Pair",
+  "hero_would_win": 0.5,
+  "ev_call_bb": 2.2
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 103,
+  "file": "seed606_order1.jsonl",
+  "hero": [
+   "Js",
+   "8s"
+  ],
+  "opp_hand": [
+   "9h",
+   "Ts"
+  ],
+  "board": [
+   "9s",
+   "6s",
+   "5h",
+   "6d",
+   "8h"
+  ],
+  "pot": 12752,
+  "owed": 5070,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -12.675
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 0,
+  "file": "seed606_order2.jsonl",
+  "hero": [
+   "Qc",
+   "4h"
+  ],
+  "opp_hand": [
+   "9s",
+   "6s"
+  ],
+  "board": [
+   "Kh",
+   "6c",
+   "Ad",
+   "Kd",
+   "5c"
+  ],
+  "pot": 846,
+  "owed": 336,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -6.72
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 11,
+  "file": "seed606_order2.jsonl",
+  "hero": [
+   "5s",
+   "5h"
+  ],
+  "opp_hand": [
+   "Ts",
+   "7h"
+  ],
+  "board": [
+   "6d",
+   "4d",
+   "4s",
+   "2s",
+   "9d"
+  ],
+  "pot": 2668,
+  "owed": 1508,
+  "opp_type": "Pair",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 53.36
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 12,
+  "file": "seed606_order2.jsonl",
+  "hero": [
+   "Ad",
+   "6s"
+  ],
+  "opp_hand": [
+   "Qs",
+   "2s"
+  ],
+  "board": [
+   "Tc",
+   "5c",
+   "6d",
+   "8h",
+   "4s"
+  ],
+  "pot": 396,
+  "owed": 176,
+  "opp_type": "High Card",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 7.92
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 25,
+  "file": "seed606_order2.jsonl",
+  "hero": [
+   "Qs",
+   "8c"
+  ],
+  "opp_hand": [
+   "As",
+   "5d"
+  ],
+  "board": [
+   "Td",
+   "Tc",
+   "2d",
+   "4h",
+   "Kd"
+  ],
+  "pot": 2415,
+  "owed": 1365,
+  "opp_type": "Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -13.65
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 27,
+  "file": "seed606_order2.jsonl",
+  "hero": [
+   "Ts",
+   "Ac"
+  ],
+  "opp_hand": [
+   "Td",
+   "9s"
+  ],
+  "board": [
+   "6s",
+   "7d",
+   "Kd",
+   "Qd",
+   "3d"
+  ],
+  "pot": 3967,
+  "owed": 1763,
+  "opp_type": "Flush",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -17.63
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 33,
+  "file": "seed606_order2.jsonl",
+  "hero": [
+   "8s",
+   "Ks"
+  ],
+  "opp_hand": [
+   "Kd",
+   "4h"
+  ],
+  "board": [
+   "Js",
+   "Qc",
+   "8c",
+   "Tc",
+   "7c"
+  ],
+  "pot": 900,
+  "owed": 400,
+  "opp_type": "High Card",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 9.0
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 65,
+  "file": "seed606_order2.jsonl",
+  "hero": [
+   "Kd",
+   "4h"
+  ],
+  "opp_hand": [
+   "4d",
+   "5h"
+  ],
+  "board": [
+   "Jh",
+   "As",
+   "7s",
+   "8c",
+   "2h"
+  ],
+  "pot": 2627,
+  "owed": 627,
+  "opp_type": "High Card",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 13.135
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 1,
+  "file": "seed607_order1.jsonl",
+  "hero": [
+   "4c",
+   "4h"
+  ],
+  "opp_hand": [
+   "Ah",
+   "Ad"
+  ],
+  "board": [
+   "2c",
+   "Kh",
+   "5h",
+   "5c",
+   "7s"
+  ],
+  "pot": 4574,
+  "owed": 1818,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -36.36
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 10,
+  "file": "seed607_order1.jsonl",
+  "hero": [
+   "Ac",
+   "6d"
+  ],
+  "opp_hand": [
+   "5c",
+   "6c"
+  ],
+  "board": [
+   "4s",
+   "8c",
+   "2c",
+   "2s",
+   "Qc"
+  ],
+  "pot": 2530,
+  "owed": 1430,
+  "opp_type": "Flush",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -28.6
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 2,
+  "file": "seed607_order2.jsonl",
+  "hero": [
+   "Kh",
+   "Ad"
+  ],
+  "opp_hand": [
+   "Qd",
+   "As"
+  ],
+  "board": [
+   "3s",
+   "4d",
+   "Qs",
+   "7s",
+   "3d"
+  ],
+  "pot": 1972,
+  "owed": 784,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -15.68
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 6,
+  "file": "seed607_order2.jsonl",
+  "hero": [
+   "4h",
+   "As"
+  ],
+  "opp_hand": [
+   "Kh",
+   "Qc"
+  ],
+  "board": [
+   "7h",
+   "9d",
+   "7d",
+   "9c",
+   "Qh"
+  ],
+  "pot": 2191,
+  "owed": 871,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -17.42
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 18,
+  "file": "seed607_order2.jsonl",
+  "hero": [
+   "Jh",
+   "6d"
+  ],
+  "opp_hand": [
+   "Js",
+   "8s"
+  ],
+  "board": [
+   "5c",
+   "4c",
+   "7h",
+   "9d",
+   "Qh"
+  ],
+  "pot": 396,
+  "owed": 176,
+  "opp_type": "High Card",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -3.52
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 27,
+  "file": "seed607_order2.jsonl",
+  "hero": [
+   "Ac",
+   "Kh"
+  ],
+  "opp_hand": [
+   "As",
+   "9h"
+  ],
+  "board": [
+   "7h",
+   "3s",
+   "Jd",
+   "2h",
+   "Jc"
+  ],
+  "pot": 15873,
+  "owed": 7825,
+  "opp_type": "Pair",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 158.73
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 29,
+  "file": "seed607_order2.jsonl",
+  "hero": [
+   "Kd",
+   "Qs"
+  ],
+  "opp_hand": [
+   "8d",
+   "7d"
+  ],
+  "board": [
+   "9c",
+   "4h",
+   "Th",
+   "Ah",
+   "4d"
+  ],
+  "pot": 1890,
+  "owed": 840,
+  "opp_type": "Pair",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 18.9
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 40,
+  "file": "seed607_order2.jsonl",
+  "hero": [
+   "Jh",
+   "7h"
+  ],
+  "opp_hand": [
+   "3s",
+   "3c"
+  ],
+  "board": [
+   "4h",
+   "5c",
+   "4d",
+   "Kh",
+   "Tc"
+  ],
+  "pot": 5889,
+  "owed": 2341,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -15.606666666666667
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 5,
+  "file": "seed608_order1.jsonl",
+  "hero": [
+   "4c",
+   "Kc"
+  ],
+  "opp_hand": [
+   "3c",
+   "3h"
+  ],
+  "board": [
+   "7d",
+   "7c",
+   "Qd",
+   "Qc",
+   "Qs"
+  ],
+  "pot": 3091,
+  "owed": 1747,
+  "opp_type": "Full House",
+  "hero_would_win": 0.5,
+  "ev_call_bb": 13.44
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 37,
+  "file": "seed608_order1.jsonl",
+  "hero": [
+   "6c",
+   "Kd"
+  ],
+  "opp_hand": [
+   "8s",
+   "Ks"
+  ],
+  "board": [
+   "9d",
+   "Jd",
+   "9s",
+   "Ac",
+   "Jc"
+  ],
+  "pot": 4176,
+  "owed": 1856,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.5,
+  "ev_call_bb": 11.6
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 44,
+  "file": "seed608_order1.jsonl",
+  "hero": [
+   "Kh",
+   "6s"
+  ],
+  "opp_hand": [
+   "8c",
+   "9s"
+  ],
+  "board": [
+   "Qs",
+   "Jd",
+   "Qh",
+   "8s",
+   "4c"
+  ],
+  "pot": 2539,
+  "owed": 1009,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -6.726666666666667
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 4,
+  "file": "seed608_order2.jsonl",
+  "hero": [
+   "Kd",
+   "9c"
+  ],
+  "opp_hand": [
+   "5h",
+   "4d"
+  ],
+  "board": [
+   "2d",
+   "Tc",
+   "Qd",
+   "6d",
+   "Ah"
+  ],
+  "pot": 900,
+  "owed": 400,
+  "opp_type": "High Card",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 18.0
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 7,
+  "file": "seed608_order2.jsonl",
+  "hero": [
+   "5h",
+   "Kc"
+  ],
+  "opp_hand": [
+   "Ac",
+   "8c"
+  ],
+  "board": [
+   "Th",
+   "8s",
+   "6s",
+   "2s",
+   "6h"
+  ],
+  "pot": 365,
+  "owed": 145,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -2.9
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 10,
+  "file": "seed608_order2.jsonl",
+  "hero": [
+   "6h",
+   "As"
+  ],
+  "opp_hand": [
+   "8h",
+   "9h"
+  ],
+  "board": [
+   "7h",
+   "8s",
+   "9c",
+   "3c",
+   "2s"
+  ],
+  "pot": 2231,
+  "owed": 887,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -17.74
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 19,
+  "file": "seed608_order2.jsonl",
+  "hero": [
+   "Jh",
+   "5s"
+  ],
+  "opp_hand": [
+   "6s",
+   "7d"
+  ],
+  "board": [
+   "Qc",
+   "3h",
+   "7c",
+   "2d",
+   "3d"
+  ],
+  "pot": 365,
+  "owed": 145,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -2.9
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 12,
+  "file": "seed609_order1.jsonl",
+  "hero": [
+   "5d",
+   "Js"
+  ],
+  "opp_hand": [
+   "Ah",
+   "5h"
+  ],
+  "board": [
+   "4c",
+   "Qh",
+   "7s",
+   "7h",
+   "3c"
+  ],
+  "pot": 396,
+  "owed": 176,
+  "opp_type": "Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -3.52
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 13,
+  "file": "seed609_order1.jsonl",
+  "hero": [
+   "Ad",
+   "Qd"
+  ],
+  "opp_hand": [
+   "Qs",
+   "Ts"
+  ],
+  "board": [
+   "7c",
+   "9h",
+   "8h",
+   "9c",
+   "5c"
+  ],
+  "pot": 6944,
+  "owed": 3086,
+  "opp_type": "Pair",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 138.88
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 32,
+  "file": "seed609_order1.jsonl",
+  "hero": [
+   "8d",
+   "7d"
+  ],
+  "opp_hand": [
+   "7h",
+   "8h"
+  ],
+  "board": [
+   "8s",
+   "2s",
+   "Th",
+   "Ts",
+   "3c"
+  ],
+  "pot": 1693,
+  "owed": 673,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.5,
+  "ev_call_bb": 5.1
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 36,
+  "file": "seed609_order1.jsonl",
+  "hero": [
+   "3h",
+   "Ah"
+  ],
+  "opp_hand": [
+   "As",
+   "Kc"
+  ],
+  "board": [
+   "8d",
+   "Js",
+   "9c",
+   "4c",
+   "Kh"
+  ],
+  "pot": 1848,
+  "owed": 528,
+  "opp_type": "Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -5.28
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 39,
+  "file": "seed609_order1.jsonl",
+  "hero": [
+   "9c",
+   "Td"
+  ],
+  "opp_hand": [
+   "5c",
+   "4s"
+  ],
+  "board": [
+   "Js",
+   "8c",
+   "6d",
+   "3h",
+   "2h"
+  ],
+  "pot": 1150,
+  "owed": 650,
+  "opp_type": "Straight",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -6.5
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 40,
+  "file": "seed609_order1.jsonl",
+  "hero": [
+   "5c",
+   "As"
+  ],
+  "opp_hand": [
+   "4d",
+   "6d"
+  ],
+  "board": [
+   "5h",
+   "8d",
+   "7h",
+   "Tc",
+   "Kc"
+  ],
+  "pot": 2754,
+  "owed": 1224,
+  "opp_type": "Straight",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -8.16
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 43,
+  "file": "seed609_order1.jsonl",
+  "hero": [
+   "2c",
+   "Ad"
+  ],
+  "opp_hand": [
+   "As",
+   "8s"
+  ],
+  "board": [
+   "Js",
+   "6s",
+   "7c",
+   "Qh",
+   "Th"
+  ],
+  "pot": 5947,
+  "owed": 2643,
+  "opp_type": "High Card",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -17.62
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 49,
+  "file": "seed609_order1.jsonl",
+  "hero": [
+   "Jd",
+   "6d"
+  ],
+  "opp_hand": [
+   "Ah",
+   "2c"
+  ],
+  "board": [
+   "4h",
+   "5h",
+   "6c",
+   "3c",
+   "3h"
+  ],
+  "pot": 4002,
+  "owed": 2262,
+  "opp_type": "Straight",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -15.08
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 57,
+  "file": "seed609_order1.jsonl",
+  "hero": [
+   "Kd",
+   "7s"
+  ],
+  "opp_hand": [
+   "7h",
+   "6s"
+  ],
+  "board": [
+   "2s",
+   "8h",
+   "5c",
+   "3s",
+   "5s"
+  ],
+  "pot": 2833,
+  "owed": 1259,
+  "opp_type": "Pair",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 18.886666666666667
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 64,
+  "file": "seed609_order1.jsonl",
+  "hero": [
+   "Ad",
+   "2c"
+  ],
+  "opp_hand": [
+   "4c",
+   "6c"
+  ],
+  "board": [
+   "5s",
+   "Kd",
+   "2d",
+   "Jc",
+   "3c"
+  ],
+  "pot": 2024,
+  "owed": 1144,
+  "opp_type": "Straight",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -5.72
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 71,
+  "file": "seed609_order1.jsonl",
+  "hero": [
+   "Qs",
+   "6d"
+  ],
+  "opp_hand": [
+   "6s",
+   "8c"
+  ],
+  "board": [
+   "5s",
+   "As",
+   "Jd",
+   "Td",
+   "4s"
+  ],
+  "pot": 8352,
+  "owed": 3712,
+  "opp_type": "High Card",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 41.76
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 73,
+  "file": "seed609_order1.jsonl",
+  "hero": [
+   "2s",
+   "Ac"
+  ],
+  "opp_hand": [
+   "5c",
+   "8c"
+  ],
+  "board": [
+   "Ts",
+   "5s",
+   "Qc",
+   "7h",
+   "Qh"
+  ],
+  "pot": 1660,
+  "owed": 660,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -3.3
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 74,
+  "file": "seed609_order1.jsonl",
+  "hero": [
+   "5h",
+   "9s"
+  ],
+  "opp_hand": [
+   "8s",
+   "Jc"
+  ],
+  "board": [
+   "4h",
+   "2s",
+   "Td",
+   "7c",
+   "3d"
+  ],
+  "pot": 1584,
+  "owed": 704,
+  "opp_type": "High Card",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -3.52
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 13,
+  "file": "seed609_order2.jsonl",
+  "hero": [
+   "Qs",
+   "Ts"
+  ],
+  "opp_hand": [
+   "Ad",
+   "Qd"
+  ],
+  "board": [
+   "7c",
+   "9h",
+   "8h",
+   "9c",
+   "5c"
+  ],
+  "pot": 5511,
+  "owed": 2449,
+  "opp_type": "Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -48.98
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 17,
+  "file": "seed609_order2.jsonl",
+  "hero": [
+   "5h",
+   "Tc"
+  ],
+  "opp_hand": [
+   "5d",
+   "7h"
+  ],
+  "board": [
+   "Qh",
+   "7d",
+   "2c",
+   "8h",
+   "5s"
+  ],
+  "pot": 365,
+  "owed": 145,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -2.9
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 24,
+  "file": "seed609_order2.jsonl",
+  "hero": [
+   "Kd",
+   "2c"
+  ],
+  "opp_hand": [
+   "5h",
+   "3h"
+  ],
+  "board": [
+   "7h",
+   "8d",
+   "7s",
+   "7d",
+   "Ad"
+  ],
+  "pot": 1800,
+  "owed": 800,
+  "opp_type": "Trips",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 18.0
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 27,
+  "file": "seed609_order2.jsonl",
+  "hero": [
+   "Kh",
+   "8c"
+  ],
+  "opp_hand": [
+   "As",
+   "5c"
+  ],
+  "board": [
+   "Qs",
+   "9h",
+   "Td",
+   "8d",
+   "7d"
+  ],
+  "pot": 792,
+  "owed": 352,
+  "opp_type": "High Card",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 7.92
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 28,
+  "file": "seed609_order2.jsonl",
+  "hero": [
+   "Kh",
+   "2h"
+  ],
+  "opp_hand": [
+   "Kd",
+   "8s"
+  ],
+  "board": [
+   "6s",
+   "Td",
+   "3h",
+   "5d",
+   "2s"
+  ],
+  "pot": 1150,
+  "owed": 650,
+  "opp_type": "High Card",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 11.5
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 33,
+  "file": "seed609_order2.jsonl",
+  "hero": [
+   "Qh",
+   "7d"
+  ],
+  "opp_hand": [
+   "Ad",
+   "8d"
+  ],
+  "board": [
+   "2d",
+   "6d",
+   "Td",
+   "Tc",
+   "2c"
+  ],
+  "pot": 1836,
+  "owed": 816,
+  "opp_type": "Flush",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -8.16
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 43,
+  "file": "seed609_order2.jsonl",
+  "hero": [
+   "As",
+   "8s"
+  ],
+  "opp_hand": [
+   "2c",
+   "Ad"
+  ],
+  "board": [
+   "Js",
+   "6s",
+   "7c",
+   "Qh",
+   "Th"
+  ],
+  "pot": 1188,
+  "owed": 528,
+  "opp_type": "High Card",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 7.92
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 66,
+  "file": "seed609_order2.jsonl",
+  "hero": [
+   "3h",
+   "Ac"
+  ],
+  "opp_hand": [
+   "7s",
+   "6s"
+  ],
+  "board": [
+   "3d",
+   "9d",
+   "Td",
+   "7h",
+   "8s"
+  ],
+  "pot": 1800,
+  "owed": 800,
+  "opp_type": "Straight",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -4.0
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 95,
+  "file": "seed609_order2.jsonl",
+  "hero": [
+   "9s",
+   "Ad"
+  ],
+  "opp_hand": [
+   "Ah",
+   "Ts"
+  ],
+  "board": [
+   "3c",
+   "Jh",
+   "2d",
+   "2h",
+   "Ks"
+  ],
+  "pot": 2376,
+  "owed": 1056,
+  "opp_type": "Pair",
+  "hero_would_win": 0.5,
+  "ev_call_bb": 2.2
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 112,
+  "file": "seed609_order2.jsonl",
+  "hero": [
+   "Kd",
+   "7c"
+  ],
+  "opp_hand": [
+   "6c",
+   "Ks"
+  ],
+  "board": [
+   "Qc",
+   "3d",
+   "As",
+   "Ad",
+   "6h"
+  ],
+  "pot": 6905,
+  "owed": 2745,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -6.8625
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 113,
+  "file": "seed609_order2.jsonl",
+  "hero": [
+   "7h",
+   "Td"
+  ],
+  "opp_hand": [
+   "3h",
+   "3d"
+  ],
+  "board": [
+   "2d",
+   "9d",
+   "Kh",
+   "Ac",
+   "Kc"
+  ],
+  "pot": 3054,
+  "owed": 1214,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -3.035
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 129,
+  "file": "seed609_order2.jsonl",
+  "hero": [
+   "As",
+   "7c"
+  ],
+  "opp_hand": [
+   "Ad",
+   "2d"
+  ],
+  "board": [
+   "Qs",
+   "2c",
+   "9c",
+   "Ts",
+   "9s"
+  ],
+  "pot": 4581,
+  "owed": 1821,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -3.035
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 133,
+  "file": "seed609_order2.jsonl",
+  "hero": [
+   "5h",
+   "Kd"
+  ],
+  "opp_hand": [
+   "9s",
+   "Qh"
+  ],
+  "board": [
+   "Qc",
+   "Th",
+   "6s",
+   "7h",
+   "7c"
+  ],
+  "pot": 4581,
+  "owed": 1821,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -3.035
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 8,
+  "file": "seed610_order1.jsonl",
+  "hero": [
+   "6c",
+   "Ac"
+  ],
+  "opp_hand": [
+   "7d",
+   "4d"
+  ],
+  "board": [
+   "8d",
+   "Jh",
+   "Kc",
+   "Js",
+   "Tc"
+  ],
+  "pot": 396,
+  "owed": 176,
+  "opp_type": "Pair",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 7.92
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 13,
+  "file": "seed610_order1.jsonl",
+  "hero": [
+   "9s",
+   "Ac"
+  ],
+  "opp_hand": [
+   "4c",
+   "6h"
+  ],
+  "board": [
+   "3d",
+   "Qs",
+   "7c",
+   "3c",
+   "Kc"
+  ],
+  "pot": 943,
+  "owed": 419,
+  "opp_type": "Pair",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 18.86
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 24,
+  "file": "seed610_order1.jsonl",
+  "hero": [
+   "7c",
+   "Tc"
+  ],
+  "opp_hand": [
+   "9s",
+   "Th"
+  ],
+  "board": [
+   "8c",
+   "Kh",
+   "6c",
+   "Ah",
+   "Ad"
+  ],
+  "pot": 792,
+  "owed": 352,
+  "opp_type": "Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -3.52
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 26,
+  "file": "seed610_order1.jsonl",
+  "hero": [
+   "Ah",
+   "6d"
+  ],
+  "opp_hand": [
+   "9s",
+   "8s"
+  ],
+  "board": [
+   "4s",
+   "Td",
+   "2h",
+   "2d",
+   "Kc"
+  ],
+  "pot": 11023,
+  "owed": 4899,
+  "opp_type": "Pair",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 110.23
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 30,
+  "file": "seed610_order1.jsonl",
+  "hero": [
+   "4d",
+   "Jh"
+  ],
+  "opp_hand": [
+   "Kh",
+   "7h"
+  ],
+  "board": [
+   "9h",
+   "8s",
+   "Td",
+   "2h",
+   "8h"
+  ],
+  "pot": 792,
+  "owed": 352,
+  "opp_type": "Flush",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -3.52
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 38,
+  "file": "seed610_order1.jsonl",
+  "hero": [
+   "9s",
+   "5d"
+  ],
+  "opp_hand": [
+   "Ks",
+   "Jd"
+  ],
+  "board": [
+   "3c",
+   "Ts",
+   "Tc",
+   "4d",
+   "Kd"
+  ],
+  "pot": 730,
+  "owed": 290,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -2.9
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 40,
+  "file": "seed610_order1.jsonl",
+  "hero": [
+   "4s",
+   "Kc"
+  ],
+  "opp_hand": [
+   "7s",
+   "6h"
+  ],
+  "board": [
+   "Ts",
+   "2d",
+   "3s",
+   "3c",
+   "Ad"
+  ],
+  "pot": 1188,
+  "owed": 528,
+  "opp_type": "Pair",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 7.92
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 88,
+  "file": "seed610_order1.jsonl",
+  "hero": [
+   "Kh",
+   "9c"
+  ],
+  "opp_hand": [
+   "Ad",
+   "Th"
+  ],
+  "board": [
+   "4d",
+   "Qd",
+   "4s",
+   "3h",
+   "9h"
+  ],
+  "pot": 2376,
+  "owed": 1056,
+  "opp_type": "Pair",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 7.92
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 92,
+  "file": "seed610_order1.jsonl",
+  "hero": [
+   "5s",
+   "Js"
+  ],
+  "opp_hand": [
+   "7s",
+   "Qs"
+  ],
+  "board": [
+   "8d",
+   "Kh",
+   "2c",
+   "9s",
+   "3c"
+  ],
+  "pot": 2376,
+  "owed": 1056,
+  "opp_type": "High Card",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -3.52
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 95,
+  "file": "seed610_order1.jsonl",
+  "hero": [
+   "3c",
+   "Ad"
+  ],
+  "opp_hand": [
+   "Jh",
+   "9c"
+  ],
+  "board": [
+   "2d",
+   "4d",
+   "4h",
+   "4s",
+   "Jd"
+  ],
+  "pot": 16008,
+  "owed": 9048,
+  "opp_type": "Full House",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -30.16
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 143,
+  "file": "seed610_order1.jsonl",
+  "hero": [
+   "Kd",
+   "Th"
+  ],
+  "opp_hand": [
+   "5s",
+   "Ad"
+  ],
+  "board": [
+   "8c",
+   "2s",
+   "6s",
+   "5h",
+   "6d"
+  ],
+  "pot": 6905,
+  "owed": 2745,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -3.43125
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 2,
+  "file": "seed610_order2.jsonl",
+  "hero": [
+   "Jh",
+   "9h"
+  ],
+  "opp_hand": [
+   "8s",
+   "9s"
+  ],
+  "board": [
+   "6h",
+   "6s",
+   "9c",
+   "3d",
+   "Qs"
+  ],
+  "pot": 2008,
+  "owed": 798,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.5,
+  "ev_call_bb": 12.1
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 6,
+  "file": "seed610_order2.jsonl",
+  "hero": [
+   "9h",
+   "Kc"
+  ],
+  "opp_hand": [
+   "4d",
+   "Ac"
+  ],
+  "board": [
+   "As",
+   "2s",
+   "Js",
+   "3h",
+   "Qd"
+  ],
+  "pot": 1134,
+  "owed": 324,
+  "opp_type": "Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -6.48
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 34,
+  "file": "seed610_order2.jsonl",
+  "hero": [
+   "Qd",
+   "5d"
+  ],
+  "opp_hand": [
+   "3s",
+   "Kc"
+  ],
+  "board": [
+   "4s",
+   "7d",
+   "Ah",
+   "6h",
+   "2d"
+  ],
+  "pot": 1150,
+  "owed": 650,
+  "opp_type": "High Card",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -6.5
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 60,
+  "file": "seed610_order2.jsonl",
+  "hero": [
+   "Kh",
+   "4d"
+  ],
+  "opp_hand": [
+   "7c",
+   "7d"
+  ],
+  "board": [
+   "9h",
+   "Ad",
+   "Qc",
+   "5d",
+   "Qd"
+  ],
+  "pot": 1660,
+  "owed": 660,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -3.3
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 61,
+  "file": "seed610_order2.jsonl",
+  "hero": [
+   "5h",
+   "Ac"
+  ],
+  "opp_hand": [
+   "7h",
+   "8h"
+  ],
+  "board": [
+   "Th",
+   "5s",
+   "9d",
+   "6h",
+   "Td"
+  ],
+  "pot": 3643,
+  "owed": 2059,
+  "opp_type": "Straight",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -10.295
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 64,
+  "file": "seed610_order2.jsonl",
+  "hero": [
+   "5c",
+   "Kd"
+  ],
+  "opp_hand": [
+   "Ts",
+   "Ks"
+  ],
+  "board": [
+   "4h",
+   "Jc",
+   "2d",
+   "6d",
+   "2s"
+  ],
+  "pot": 1800,
+  "owed": 800,
+  "opp_type": "Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -4.0
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 0,
+  "file": "seed611_order1.jsonl",
+  "hero": [
+   "Tc",
+   "9s"
+  ],
+  "opp_hand": [
+   "7h",
+   "4h"
+  ],
+  "board": [
+   "3c",
+   "Js",
+   "Kd",
+   "6s",
+   "2h"
+  ],
+  "pot": 396,
+  "owed": 176,
+  "opp_type": "High Card",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 7.92
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 31,
+  "file": "seed611_order1.jsonl",
+  "hero": [
+   "Jh",
+   "9s"
+  ],
+  "opp_hand": [
+   "Ah",
+   "8c"
+  ],
+  "board": [
+   "Td",
+   "4s",
+   "8h",
+   "Ac",
+   "4c"
+  ],
+  "pot": 1925,
+  "owed": 765,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -7.65
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 17,
+  "file": "seed611_order2.jsonl",
+  "hero": [
+   "7d",
+   "As"
+  ],
+  "opp_hand": [
+   "Qc",
+   "Tc"
+  ],
+  "board": [
+   "Jc",
+   "Kd",
+   "2d",
+   "9d",
+   "6d"
+  ],
+  "pot": 5736,
+  "owed": 3242,
+  "opp_type": "Straight",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 114.72
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 45,
+  "file": "seed611_order2.jsonl",
+  "hero": [
+   "Qh",
+   "6h"
+  ],
+  "opp_hand": [
+   "8d",
+   "Jh"
+  ],
+  "board": [
+   "Js",
+   "9s",
+   "9c",
+   "Th",
+   "7h"
+  ],
+  "pot": 2754,
+  "owed": 1224,
+  "opp_type": "Straight",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -8.16
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 55,
+  "file": "seed611_order2.jsonl",
+  "hero": [
+   "Js",
+   "Qh"
+  ],
+  "opp_hand": [
+   "8h",
+   "6h"
+  ],
+  "board": [
+   "3s",
+   "2c",
+   "Tc",
+   "9h",
+   "Ac"
+  ],
+  "pot": 1188,
+  "owed": 528,
+  "opp_type": "High Card",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 7.92
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 13,
+  "file": "seed612_order1.jsonl",
+  "hero": [
+   "7h",
+   "Ah"
+  ],
+  "opp_hand": [
+   "Kd",
+   "Js"
+  ],
+  "board": [
+   "5c",
+   "Qd",
+   "8s",
+   "Qs",
+   "8h"
+  ],
+  "pot": 396,
+  "owed": 176,
+  "opp_type": "Two Pair",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 7.92
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 14,
+  "file": "seed612_order1.jsonl",
+  "hero": [
+   "Kd",
+   "Ad"
+  ],
+  "opp_hand": [
+   "8s",
+   "9d"
+  ],
+  "board": [
+   "5h",
+   "Td",
+   "2c",
+   "7d",
+   "Js"
+  ],
+  "pot": 3153,
+  "owed": 1401,
+  "opp_type": "Straight",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -28.02
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 16,
+  "file": "seed612_order1.jsonl",
+  "hero": [
+   "6s",
+   "Qc"
+  ],
+  "opp_hand": [
+   "5s",
+   "8s"
+  ],
+  "board": [
+   "Kd",
+   "9s",
+   "5h",
+   "Jh",
+   "Ks"
+  ],
+  "pot": 415,
+  "owed": 165,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -3.3
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 24,
+  "file": "seed612_order1.jsonl",
+  "hero": [
+   "Jh",
+   "4h"
+  ],
+  "opp_hand": [
+   "9c",
+   "9h"
+  ],
+  "board": [
+   "8s",
+   "Ks",
+   "7s",
+   "6d",
+   "Kd"
+  ],
+  "pot": 830,
+  "owed": 330,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -3.3
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 56,
+  "file": "seed612_order1.jsonl",
+  "hero": [
+   "5c",
+   "Kh"
+  ],
+  "opp_hand": [
+   "8s",
+   "8h"
+  ],
+  "board": [
+   "4d",
+   "3c",
+   "7d",
+   "9s",
+   "3d"
+  ],
+  "pot": 1245,
+  "owed": 495,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -3.3
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 10,
+  "file": "seed612_order2.jsonl",
+  "hero": [
+   "Ah",
+   "6d"
+  ],
+  "opp_hand": [
+   "Qd",
+   "Th"
+  ],
+  "board": [
+   "8c",
+   "7s",
+   "2h",
+   "Tc",
+   "Qh"
+  ],
+  "pot": 657,
+  "owed": 261,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -5.22
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 13,
+  "file": "seed612_order2.jsonl",
+  "hero": [
+   "Kd",
+   "Js"
+  ],
+  "opp_hand": [
+   "7h",
+   "Ah"
+  ],
+  "board": [
+   "5c",
+   "Qd",
+   "8s",
+   "Qs",
+   "8h"
+  ],
+  "pot": 2088,
+  "owed": 928,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -18.56
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 15,
+  "file": "seed612_order2.jsonl",
+  "hero": [
+   "Kd",
+   "Qc"
+  ],
+  "opp_hand": [
+   "Kc",
+   "5s"
+  ],
+  "board": [
+   "7h",
+   "4d",
+   "Jc",
+   "3s",
+   "Ac"
+  ],
+  "pot": 943,
+  "owed": 419,
+  "opp_type": "High Card",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 18.86
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 38,
+  "file": "seed612_order2.jsonl",
+  "hero": [
+   "Qs",
+   "5h"
+  ],
+  "opp_hand": [
+   "Td",
+   "Jc"
+  ],
+  "board": [
+   "2d",
+   "3s",
+   "Js",
+   "9d",
+   "Ts"
+  ],
+  "pot": 1314,
+  "owed": 522,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -5.22
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 59,
+  "file": "seed612_order2.jsonl",
+  "hero": [
+   "2h",
+   "2s"
+  ],
+  "opp_hand": [
+   "Js",
+   "Jc"
+  ],
+  "board": [
+   "Tc",
+   "Qd",
+   "6c",
+   "9d",
+   "5h"
+  ],
+  "pot": 997,
+  "owed": 247,
+  "opp_type": "Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -1.6466666666666667
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 2,
+  "file": "seed613_order1.jsonl",
+  "hero": [
+   "6h",
+   "Ks"
+  ],
+  "opp_hand": [
+   "7d",
+   "Th"
+  ],
+  "board": [
+   "4d",
+   "9h",
+   "8h",
+   "Qh",
+   "Kd"
+  ],
+  "pot": 943,
+  "owed": 419,
+  "opp_type": "High Card",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 18.86
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 7,
+  "file": "seed613_order1.jsonl",
+  "hero": [
+   "9h",
+   "8h"
+  ],
+  "opp_hand": [
+   "7h",
+   "Ad"
+  ],
+  "board": [
+   "5h",
+   "6d",
+   "4d",
+   "Qs",
+   "3s"
+  ],
+  "pot": 396,
+  "owed": 176,
+  "opp_type": "Straight",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -3.52
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 30,
+  "file": "seed613_order1.jsonl",
+  "hero": [
+   "9c",
+   "Tc"
+  ],
+  "opp_hand": [
+   "9h",
+   "Kh"
+  ],
+  "board": [
+   "Jd",
+   "Qd",
+   "6h",
+   "7c",
+   "6c"
+  ],
+  "pot": 2415,
+  "owed": 1365,
+  "opp_type": "Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -13.65
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 36,
+  "file": "seed613_order1.jsonl",
+  "hero": [
+   "Ad",
+   "3c"
+  ],
+  "opp_hand": [
+   "4d",
+   "7d"
+  ],
+  "board": [
+   "9d",
+   "5d",
+   "9h",
+   "Jd",
+   "3s"
+  ],
+  "pot": 4384,
+  "owed": 1948,
+  "opp_type": "Flush",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -19.48
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 43,
+  "file": "seed613_order1.jsonl",
+  "hero": [
+   "6d",
+   "Tc"
+  ],
+  "opp_hand": [
+   "4h",
+   "Ad"
+  ],
+  "board": [
+   "Qh",
+   "Kc",
+   "4d",
+   "4c",
+   "5d"
+  ],
+  "pot": 1188,
+  "owed": 528,
+  "opp_type": "Trips",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -3.52
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 63,
+  "file": "seed613_order1.jsonl",
+  "hero": [
+   "Td",
+   "6s"
+  ],
+  "opp_hand": [
+   "Tc",
+   "9h"
+  ],
+  "board": [
+   "Qh",
+   "8h",
+   "Ac",
+   "Kc",
+   "Ah"
+  ],
+  "pot": 1584,
+  "owed": 704,
+  "opp_type": "Pair",
+  "hero_would_win": 0.5,
+  "ev_call_bb": 2.2
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 99,
+  "file": "seed613_order1.jsonl",
+  "hero": [
+   "Qc",
+   "6s"
+  ],
+  "opp_hand": [
+   "9d",
+   "Tc"
+  ],
+  "board": [
+   "9h",
+   "8d",
+   "3s",
+   "Ts",
+   "As"
+  ],
+  "pot": 3944,
+  "owed": 1568,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -5.226666666666667
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 106,
+  "file": "seed613_order1.jsonl",
+  "hero": [
+   "2h",
+   "2s"
+  ],
+  "opp_hand": [
+   "Ks",
+   "2d"
+  ],
+  "board": [
+   "5d",
+   "7d",
+   "9c",
+   "3c",
+   "Kh"
+  ],
+  "pot": 5824,
+  "owed": 1664,
+  "opp_type": "Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -4.16
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 8,
+  "file": "seed613_order2.jsonl",
+  "hero": [
+   "4c",
+   "4s"
+  ],
+  "opp_hand": [
+   "9c",
+   "7s"
+  ],
+  "board": [
+   "5s",
+   "Qc",
+   "7h",
+   "2h",
+   "9s"
+  ],
+  "pot": 365,
+  "owed": 145,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -2.9
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 11,
+  "file": "seed613_order2.jsonl",
+  "hero": [
+   "7h",
+   "Ks"
+  ],
+  "opp_hand": [
+   "Kh",
+   "8s"
+  ],
+  "board": [
+   "9d",
+   "As",
+   "Ac",
+   "Js",
+   "Qs"
+  ],
+  "pot": 2088,
+  "owed": 928,
+  "opp_type": "Pair",
+  "hero_would_win": 0.5,
+  "ev_call_bb": 11.6
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 16,
+  "file": "seed613_order2.jsonl",
+  "hero": [
+   "6c",
+   "Th"
+  ],
+  "opp_hand": [
+   "3h",
+   "4h"
+  ],
+  "board": [
+   "5s",
+   "Tc",
+   "Jd",
+   "Kh",
+   "7s"
+  ],
+  "pot": 396,
+  "owed": 176,
+  "opp_type": "High Card",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 7.92
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 21,
+  "file": "seed613_order2.jsonl",
+  "hero": [
+   "5d",
+   "5h"
+  ],
+  "opp_hand": [
+   "Kh",
+   "4s"
+  ],
+  "board": [
+   "6h",
+   "Qc",
+   "7s",
+   "Ts",
+   "8h"
+  ],
+  "pot": 4176,
+  "owed": 1856,
+  "opp_type": "High Card",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 41.76
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 30,
+  "file": "seed613_order2.jsonl",
+  "hero": [
+   "9h",
+   "Kh"
+  ],
+  "opp_hand": [
+   "9c",
+   "Tc"
+  ],
+  "board": [
+   "Jd",
+   "Qd",
+   "6h",
+   "7c",
+   "6c"
+  ],
+  "pot": 4989,
+  "owed": 2217,
+  "opp_type": "Pair",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 49.89
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 40,
+  "file": "seed613_order2.jsonl",
+  "hero": [
+   "8s",
+   "Kh"
+  ],
+  "opp_hand": [
+   "Tc",
+   "8d"
+  ],
+  "board": [
+   "5s",
+   "4s",
+   "6c",
+   "3h",
+   "Qh"
+  ],
+  "pot": 1188,
+  "owed": 528,
+  "opp_type": "High Card",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 7.92
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 3,
+  "file": "seed614_order1.jsonl",
+  "hero": [
+   "Kc",
+   "9h"
+  ],
+  "opp_hand": [
+   "8h",
+   "8c"
+  ],
+  "board": [
+   "8s",
+   "4s",
+   "4h",
+   "6c",
+   "5d"
+  ],
+  "pot": 3848,
+  "owed": 1710,
+  "opp_type": "Full House",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -34.2
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 12,
+  "file": "seed614_order1.jsonl",
+  "hero": [
+   "Kd",
+   "4c"
+  ],
+  "opp_hand": [
+   "Ts",
+   "8c"
+  ],
+  "board": [
+   "4d",
+   "6d",
+   "Qs",
+   "9s",
+   "7h"
+  ],
+  "pot": 900,
+  "owed": 400,
+  "opp_type": "Straight",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -8.0
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 24,
+  "file": "seed614_order1.jsonl",
+  "hero": [
+   "2h",
+   "2s"
+  ],
+  "opp_hand": [
+   "Kh",
+   "6c"
+  ],
+  "board": [
+   "Ts",
+   "8s",
+   "Qh",
+   "5s",
+   "5d"
+  ],
+  "pot": 4176,
+  "owed": 1856,
+  "opp_type": "Pair",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 41.76
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 46,
+  "file": "seed614_order1.jsonl",
+  "hero": [
+   "9h",
+   "Th"
+  ],
+  "opp_hand": [
+   "Qd",
+   "Ac"
+  ],
+  "board": [
+   "Kc",
+   "3d",
+   "4c",
+   "9s",
+   "6d"
+  ],
+  "pot": 1725,
+  "owed": 975,
+  "opp_type": "High Card",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 11.5
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 53,
+  "file": "seed614_order1.jsonl",
+  "hero": [
+   "8c",
+   "6h"
+  ],
+  "opp_hand": [
+   "3c",
+   "4c"
+  ],
+  "board": [
+   "Kc",
+   "Td",
+   "5h",
+   "7c",
+   "8h"
+  ],
+  "pot": 1188,
+  "owed": 528,
+  "opp_type": "High Card",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 7.92
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 66,
+  "file": "seed614_order1.jsonl",
+  "hero": [
+   "6c",
+   "6h"
+  ],
+  "opp_hand": [
+   "6s",
+   "8c"
+  ],
+  "board": [
+   "Qs",
+   "9c",
+   "Qh",
+   "Kd",
+   "5h"
+  ],
+  "pot": 8352,
+  "owed": 3712,
+  "opp_type": "Pair",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 41.76
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 76,
+  "file": "seed614_order1.jsonl",
+  "hero": [
+   "Ad",
+   "7s"
+  ],
+  "opp_hand": [
+   "Kd",
+   "4d"
+  ],
+  "board": [
+   "2d",
+   "3c",
+   "Qh",
+   "Jh",
+   "5s"
+  ],
+  "pot": 2300,
+  "owed": 1300,
+  "opp_type": "High Card",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 11.5
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 79,
+  "file": "seed614_order1.jsonl",
+  "hero": [
+   "As",
+   "3h"
+  ],
+  "opp_hand": [
+   "Ts",
+   "8s"
+  ],
+  "board": [
+   "9d",
+   "5s",
+   "3d",
+   "7h",
+   "6c"
+  ],
+  "pot": 1584,
+  "owed": 704,
+  "opp_type": "Straight",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -3.52
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 6,
+  "file": "seed614_order2.jsonl",
+  "hero": [
+   "7d",
+   "Kc"
+  ],
+  "opp_hand": [
+   "2d",
+   "Ac"
+  ],
+  "board": [
+   "2s",
+   "Ad",
+   "Ks",
+   "Qc",
+   "5c"
+  ],
+  "pot": 1962,
+  "owed": 780,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -15.6
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 13,
+  "file": "seed614_order2.jsonl",
+  "hero": [
+   "Ts",
+   "Jh"
+  ],
+  "opp_hand": [
+   "3c",
+   "Qc"
+  ],
+  "board": [
+   "5h",
+   "Jc",
+   "7c",
+   "6c",
+   "Kh"
+  ],
+  "pot": 2296,
+  "owed": 1020,
+  "opp_type": "Flush",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -20.4
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 16,
+  "file": "seed614_order2.jsonl",
+  "hero": [
+   "Ks",
+   "3s"
+  ],
+  "opp_hand": [
+   "4s",
+   "Ah"
+  ],
+  "board": [
+   "Tc",
+   "6c",
+   "9s",
+   "2c",
+   "3h"
+  ],
+  "pot": 396,
+  "owed": 176,
+  "opp_type": "High Card",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 7.92
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 24,
+  "file": "seed614_order2.jsonl",
+  "hero": [
+   "Kh",
+   "6c"
+  ],
+  "opp_hand": [
+   "2h",
+   "2s"
+  ],
+  "board": [
+   "Ts",
+   "8s",
+   "Qh",
+   "5s",
+   "5d"
+  ],
+  "pot": 730,
+  "owed": 290,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -2.9
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 33,
+  "file": "seed614_order2.jsonl",
+  "hero": [
+   "6c",
+   "6d"
+  ],
+  "opp_hand": [
+   "Js",
+   "9h"
+  ],
+  "board": [
+   "5s",
+   "Ac",
+   "4h",
+   "Th",
+   "Qd"
+  ],
+  "pot": 5336,
+  "owed": 3016,
+  "opp_type": "High Card",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 53.36
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 49,
+  "file": "seed614_order2.jsonl",
+  "hero": [
+   "6d",
+   "Jd"
+  ],
+  "opp_hand": [
+   "Qs",
+   "5s"
+  ],
+  "board": [
+   "5h",
+   "4s",
+   "Ks",
+   "Td",
+   "Qh"
+  ],
+  "pot": 2065,
+  "owed": 821,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -5.473333333333334
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 54,
+  "file": "seed614_order2.jsonl",
+  "hero": [
+   "8s",
+   "9c"
+  ],
+  "opp_hand": [
+   "Ts",
+   "9h"
+  ],
+  "board": [
+   "Kh",
+   "3d",
+   "Kc",
+   "4h",
+   "7c"
+  ],
+  "pot": 1188,
+  "owed": 528,
+  "opp_type": "Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -3.52
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 56,
+  "file": "seed614_order2.jsonl",
+  "hero": [
+   "Kh",
+   "4s"
+  ],
+  "opp_hand": [
+   "2s",
+   "Ah"
+  ],
+  "board": [
+   "8c",
+   "6h",
+   "7c",
+   "6s",
+   "8h"
+  ],
+  "pot": 1188,
+  "owed": 528,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -3.52
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 73,
+  "file": "seed614_order2.jsonl",
+  "hero": [
+   "6d",
+   "Kh"
+  ],
+  "opp_hand": [
+   "8h",
+   "7d"
+  ],
+  "board": [
+   "7h",
+   "8c",
+   "9d",
+   "5d",
+   "6c"
+  ],
+  "pot": 9187,
+  "owed": 4083,
+  "opp_type": "Straight",
+  "hero_would_win": 0.5,
+  "ev_call_bb": 12.76
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 76,
+  "file": "seed614_order2.jsonl",
+  "hero": [
+   "Kd",
+   "4d"
+  ],
+  "opp_hand": [
+   "Ad",
+   "7s"
+  ],
+  "board": [
+   "2d",
+   "3c",
+   "Qh",
+   "Jh",
+   "5s"
+  ],
+  "pot": 1584,
+  "owed": 704,
+  "opp_type": "High Card",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -3.52
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 3,
+  "file": "seed615_order1.jsonl",
+  "hero": [
+   "Ts",
+   "Kc"
+  ],
+  "opp_hand": [
+   "6h",
+   "Th"
+  ],
+  "board": [
+   "Ac",
+   "5c",
+   "Qh",
+   "5h",
+   "Td"
+  ],
+  "pot": 830,
+  "owed": 330,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.5,
+  "ev_call_bb": 5.0
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 6,
+  "file": "seed615_order1.jsonl",
+  "hero": [
+   "4h",
+   "Kd"
+  ],
+  "opp_hand": [
+   "Kc",
+   "7c"
+  ],
+  "board": [
+   "9s",
+   "Qd",
+   "8d",
+   "5h",
+   "Js"
+  ],
+  "pot": 396,
+  "owed": 176,
+  "opp_type": "High Card",
+  "hero_would_win": 0.5,
+  "ev_call_bb": 2.2
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 36,
+  "file": "seed615_order1.jsonl",
+  "hero": [
+   "5s",
+   "Ad"
+  ],
+  "opp_hand": [
+   "Kd",
+   "Jc"
+  ],
+  "board": [
+   "6h",
+   "7s",
+   "9h",
+   "Qc",
+   "6s"
+  ],
+  "pot": 792,
+  "owed": 352,
+  "opp_type": "Pair",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 7.92
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 55,
+  "file": "seed615_order1.jsonl",
+  "hero": [
+   "Kh",
+   "3h"
+  ],
+  "opp_hand": [
+   "2s",
+   "2h"
+  ],
+  "board": [
+   "Ad",
+   "3c",
+   "Qd",
+   "Ac",
+   "4c"
+  ],
+  "pot": 2888,
+  "owed": 1148,
+  "opp_type": "Two Pair",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 19.253333333333334
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 61,
+  "file": "seed615_order1.jsonl",
+  "hero": [
+   "3c",
+   "3d"
+  ],
+  "opp_hand": [
+   "Th",
+   "9d"
+  ],
+  "board": [
+   "6d",
+   "5h",
+   "Qh",
+   "Kd",
+   "Kc"
+  ],
+  "pot": 7560,
+  "owed": 3360,
+  "opp_type": "Pair",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 37.8
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 65,
+  "file": "seed615_order1.jsonl",
+  "hero": [
+   "9c",
+   "Td"
+  ],
+  "opp_hand": [
+   "5s",
+   "7d"
+  ],
+  "board": [
+   "Ac",
+   "5d",
+   "4h",
+   "3d",
+   "5h"
+  ],
+  "pot": 2300,
+  "owed": 1300,
+  "opp_type": "Trips",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -6.5
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 74,
+  "file": "seed615_order1.jsonl",
+  "hero": [
+   "3c",
+   "Kc"
+  ],
+  "opp_hand": [
+   "9c",
+   "Jh"
+  ],
+  "board": [
+   "2c",
+   "9d",
+   "Ad",
+   "4d",
+   "Js"
+  ],
+  "pot": 1460,
+  "owed": 580,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -2.9
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 3,
+  "file": "seed615_order2.jsonl",
+  "hero": [
+   "6h",
+   "Th"
+  ],
+  "opp_hand": [
+   "Ts",
+   "Kc"
+  ],
+  "board": [
+   "Ac",
+   "5c",
+   "Qh",
+   "5h",
+   "Td"
+  ],
+  "pot": 365,
+  "owed": 145,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.5,
+  "ev_call_bb": 2.2
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 7,
+  "file": "seed615_order2.jsonl",
+  "hero": [
+   "Qc",
+   "9c"
+  ],
+  "opp_hand": [
+   "7s",
+   "Tc"
+  ],
+  "board": [
+   "2s",
+   "Ks",
+   "4h",
+   "Qs",
+   "Jh"
+  ],
+  "pot": 2376,
+  "owed": 1056,
+  "opp_type": "High Card",
+  "hero_would_win": 1.0,
+  "ev_call_bb": 47.52
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 14,
+  "file": "seed615_order2.jsonl",
+  "hero": [
+   "Qs",
+   "Kh"
+  ],
+  "opp_hand": [
+   "Kd",
+   "9s"
+  ],
+  "board": [
+   "9c",
+   "Ad",
+   "Ah",
+   "Jh",
+   "8c"
+  ],
+  "pot": 2231,
+  "owed": 887,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -17.74
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 0,
+  "file": "seed616_order1.jsonl",
+  "hero": [
+   "Tc",
+   "4c"
+  ],
+  "opp_hand": [
+   "3d",
+   "4d"
+  ],
+  "board": [
+   "5c",
+   "2h",
+   "Qh",
+   "Td",
+   "6s"
+  ],
+  "pot": 396,
+  "owed": 176,
+  "opp_type": "Straight",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -3.52
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 9,
+  "file": "seed616_order1.jsonl",
+  "hero": [
+   "5h",
+   "Ad"
+  ],
+  "opp_hand": [
+   "9d",
+   "Ac"
+  ],
+  "board": [
+   "4d",
+   "4c",
+   "Js",
+   "9c",
+   "3c"
+  ],
+  "pot": 1925,
+  "owed": 765,
+  "opp_type": "Two Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -15.3
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 39,
+  "file": "seed616_order1.jsonl",
+  "hero": [
+   "Qh",
+   "Js"
+  ],
+  "opp_hand": [
+   "As",
+   "2s"
+  ],
+  "board": [
+   "3c",
+   "6d",
+   "8c",
+   "8h",
+   "Kc"
+  ],
+  "pot": 900,
+  "owed": 400,
+  "opp_type": "Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -4.0
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 41,
+  "file": "seed616_order1.jsonl",
+  "hero": [
+   "9h",
+   "Kd"
+  ],
+  "opp_hand": [
+   "7s",
+   "7h"
+  ],
+  "board": [
+   "3c",
+   "5d",
+   "As",
+   "Qc",
+   "4c"
+  ],
+  "pot": 997,
+  "owed": 247,
+  "opp_type": "Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -1.6466666666666667
+ },
+ {
+  "opp": "bluffer_high",
+  "hand": 22,
+  "file": "seed616_order2.jsonl",
+  "hero": [
+   "Qh",
+   "9h"
+  ],
+  "opp_hand": [
+   "Ad",
+   "6c"
+  ],
+  "board": [
+   "4c",
+   "3s",
+   "As",
+   "8c",
+   "Tc"
+  ],
+  "pot": 1260,
+  "owed": 360,
+  "opp_type": "Pair",
+  "hero_would_win": 0.0,
+  "ev_call_bb": -3.6
+ }
+]
